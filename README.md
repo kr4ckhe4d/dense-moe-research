@@ -14,6 +14,63 @@ Negative results are reported as negative results. None of the methods is new: e
 published or shipped elsewhere first, and this repo's numbers are independent measurements
 ([docs/prior_work.md](docs/prior_work.md)).
 
+## Quick start: run the model
+
+One command builds llama.cpp, downloads Qwen3.8-27B and serves it with the fastest settings
+measured here for the cards in the machine:
+
+```bash
+git clone https://github.com/kr4ckhe4d/dense-moe-research && cd dense-moe-research
+./run.sh                 # first run: build llama.cpp, choose and download a model, serve
+```
+
+Then open http://127.0.0.1:8080 (web UI), or point a client at the OpenAI API (`/v1`) or the
+Anthropic API (`/v1/messages`):
+
+```bash
+curl http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' \
+  -d '{"messages":[{"role":"user","content":"Write a Python function that merges two sorted lists."}]}'
+```
+
+**Needs:** Linux, an AMD card with 16 GB or more, ROCm 7.x in `/opt/rocm`, `git`, `cmake`, `curl`,
+and about 25 GB of disk. Everything goes under `cache/`; later runs start the server at once.
+
+On the first run the script lists these files with the context each one fits in the machine's
+VRAM, marks the recommended one and asks which to download. All are Qwen3.8-27B from
+[unsloth/Qwen3.8-27B-GGUF](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF), with the MTP head:
+
+| File (download link) | Size | Notes |
+|---|---:|---|
+| [UD-IQ4_XS](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-UD-IQ4_XS.gguf) | 14.4 GB | Smallest. Recommended on 16 GB (8K context) |
+| [UD-Q4_K_XL](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-UD-Q4_K_XL.gguf) | 17.7 GB | KLD 0.0062 vs Q8_0; faster than Q6_K |
+| [UD-Q5_K_M](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-UD-Q5_K_M.gguf) | 19.9 GB | Between Q4_K_XL and Q6_K |
+| [UD-Q6_K](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-UD-Q6_K.gguf) | 22.0 GB | Near-lossless, KLD 0.0018 vs Q8_0. Recommended from 24 GB up |
+| [Q8_0](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main/Qwen3.8-27B-Q8_0.gguf) | 29.0 GB | Reference quality. Slower than Q6_K, so never the recommendation |
+
+- **Recommendation:** the highest quality up to UD-Q6_K that leaves at least 32K of context,
+  else the highest that fits. VRAM needed is estimated as file + KV cache (34,816 bytes per
+  token) + 1.7 GiB, which matches the measured 26.3 GiB for UD-Q6_K at 131K.
+- **Context:** the largest of 8K to 128K that fits the chosen file.
+- **Cards:** two cards with 46 GiB or more in total are both used, with `-sm tensor` on stock
+  llama.cpp (UD-Q6_K: 78 tok/s here, 58 with the layer split,
+  [docs/tensor_split.md](docs/tensor_split.md)). Otherwise the largest card is used, with both
+  RDNA4 kernel patches (UD-Q6_K on 32 GB: 58 tok/s at 2K, 45 at 120K,
+  [docs/depth.md](docs/depth.md); UD-IQ4_XS on 16 GB: 71 tok/s,
+  [docs/conclusions.md](docs/conclusions.md)).
+- **Every setup:** MTP drafting, q8_0 KV cache, flash attention, thinking off (`THINK=1` turns it
+  on), llama.cpp pinned to `4b77dee05` (b12164+1).
+- The choice is remembered: `./run.sh --choose` asks again, `QUANT=UD-Q6_K ./run.sh` skips the
+  question. A file already in `MODEL_DIR` under its Hugging Face name is reused. Without a
+  terminal the script takes the recommendation.
+- Measured on an RX 9070 XT (16 GB) + Radeon AI PRO R9700 (32 GB). Other cards and other
+  file / card combinations are estimates. The Q6_K numbers were measured on Unsloth's earlier
+  upload of the same name.
+- Other settings are environment variables, listed by `./run.sh --help`: `PORT`, `HOST`, `CTX`,
+  `THINK`, `PATCHES`, `TS`, `MODEL_DIR`, `LLAMA_DIR`, `LLAMA_BIN` (use an existing build),
+  `GPU_TARGET` (`gfx1100` for an RX 7900). `./run.sh --dry-run` prints the plan and the
+  `llama-server` command without running it.
+- To use one card of two: `HIP_VISIBLE_DEVICES=1 PATCHES=1 ./run.sh`.
+
 ## Bottom line
 
 The original project is finished. Closing summary: [docs/conclusions.md](docs/conclusions.md).
