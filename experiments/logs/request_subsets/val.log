@@ -1,0 +1,164 @@
+(null): Success
+(null): Success
+(null): Success
+(null): Success
+(null): Success
+(null): Success
+Using the latest cached version of the dataset since databricks/databricks-dolly-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-12-09 08:58:04,140 Using the latest cached version of the dataset since databricks/databricks-dolly-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /home/nipuna/.cache/huggingface/datasets/databricks___databricks-dolly-15k/default/0.0.0/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a (last modified on Thu Oct 22 16:00:11 2026).
+2026-12-09 08:58:04,141 Found the latest cached dataset configuration 'default' at /home/nipuna/.cache/huggingface/datasets/databricks___databricks-dolly-15k/default/0.0.0/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a (last modified on Thu Oct 22 16:00:11 2026).
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-12-09 08:58:04,280 Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-103-raw-v1' at /home/nipuna/.cache/huggingface/datasets/Salesforce___wikitext/wikitext-103-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Thu Oct 22 16:01:12 2026).
+2026-12-09 08:58:04,280 Found the latest cached dataset configuration 'wikitext-103-raw-v1' at /home/nipuna/.cache/huggingface/datasets/Salesforce___wikitext/wikitext-103-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Thu Oct 22 16:01:12 2026).
+Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-12-09 08:58:04,544 Using the latest cached version of the dataset since openai/gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at /home/nipuna/.cache/huggingface/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Thu Oct 22 16:01:26 2026).
+2026-12-09 08:58:04,544 Found the latest cached dataset configuration 'main' at /home/nipuna/.cache/huggingface/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Thu Oct 22 16:01:26 2026).
+2026-12-09 08:58:05,659 val: 54 sequences, 108 chunks
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   0%|          | 1/427 [00:08<58:46,  8.28s/it]Loading weights:   0%|          | 2/427 [00:16<59:05,  8.34s/it]Loading weights:   2%|▏         | 9/427 [00:17<08:48,  1.26s/it]Loading weights:   3%|▎         | 12/427 [00:17<05:51,  1.18it/s]Loading weights:   3%|▎         | 14/427 [00:18<05:30,  1.25it/s]Loading weights:   5%|▌         | 23/427 [00:18<02:12,  3.05it/s]Loading weights:   6%|▌         | 25/427 [00:19<01:59,  3.36it/s]Loading weights:   6%|▋         | 27/427 [00:19<01:51,  3.57it/s]Loading weights:   7%|▋         | 29/427 [00:20<02:02,  3.24it/s]Loading weights:   9%|▊         | 37/427 [00:20<01:02,  6.27it/s]Loading weights:   9%|▉         | 39/427 [00:20<01:00,  6.42it/s]Loading weights:  10%|▉         | 41/427 [00:21<01:04,  6.02it/s]Loading weights:  10%|▉         | 42/427 [00:21<01:16,  5.01it/s]Loading weights:  10%|█         | 43/427 [00:22<01:29,  4.28it/s]Loading weights:  11%|█         | 46/427 [00:23<01:35,  3.98it/s]Loading weights:  11%|█         | 48/427 [00:23<01:30,  4.19it/s]Loading weights:  12%|█▏        | 52/427 [00:23<00:58,  6.41it/s]Loading weights:  13%|█▎        | 54/427 [00:23<00:56,  6.66it/s]Loading weights:  14%|█▍        | 60/427 [00:24<00:33, 11.06it/s]Loading weights:  15%|█▍        | 62/427 [00:24<00:36, 10.09it/s]Loading weights:  15%|█▍        | 64/427 [00:24<00:34, 10.43it/s]Loading weights:  15%|█▌        | 66/427 [00:24<00:44,  8.12it/s]Loading weights:  16%|█▌        | 68/427 [00:25<00:54,  6.61it/s]Loading weights:  17%|█▋        | 74/427 [00:25<00:29, 11.97it/s]Loading weights:  19%|█▊        | 79/427 [00:25<00:21, 16.19it/s]Loading weights:  19%|█▉        | 82/427 [00:26<00:31, 10.96it/s]Loading weights:  21%|██        | 90/427 [00:26<00:19, 17.02it/s]Loading weights:  22%|██▏       | 94/427 [00:26<00:19, 16.85it/s]Loading weights:  23%|██▎       | 97/427 [00:27<00:24, 13.71it/s]Loading weights:  23%|██▎       | 99/427 [00:27<00:24, 13.22it/s]Loading weights:  24%|██▎       | 101/427 [00:27<00:31, 10.39it/s]Loading weights:  25%|██▌       | 107/427 [00:27<00:21, 14.74it/s]Loading weights:  27%|██▋       | 115/427 [00:28<00:16, 19.29it/s]Loading weights:  28%|██▊       | 119/427 [00:28<00:15, 19.96it/s]Loading weights:  29%|██▊       | 122/427 [00:28<00:19, 15.27it/s]Loading weights:  29%|██▉       | 125/427 [00:28<00:19, 15.41it/s]Loading weights:  31%|███       | 133/427 [00:29<00:14, 20.57it/s]Loading weights:  32%|███▏      | 136/427 [00:29<00:18, 15.83it/s]Loading weights:  33%|███▎      | 143/427 [00:29<00:12, 22.03it/s]Loading weights:  34%|███▍      | 146/427 [00:29<00:12, 22.12it/s]Loading weights:  35%|███▍      | 149/427 [00:30<00:21, 13.04it/s]Loading weights:  36%|███▌      | 152/427 [00:30<00:20, 13.67it/s]Loading weights:  36%|███▌      | 154/427 [00:30<00:25, 10.61it/s]Loading weights:  37%|███▋      | 160/427 [00:30<00:18, 14.77it/s]Loading weights:  39%|███▉      | 168/427 [00:31<00:12, 20.26it/s]Loading weights:  40%|████      | 172/427 [00:31<00:13, 19.21it/s]Loading weights:  41%|████      | 175/427 [00:31<00:16, 14.95it/s]Loading weights:  42%|████▏     | 181/427 [00:32<00:14, 17.25it/s]Loading weights:  44%|████▎     | 186/427 [00:32<00:12, 19.36it/s]Loading weights:  44%|████▍     | 189/427 [00:32<00:15, 14.97it/s]Loading weights:  46%|████▌     | 196/427 [00:32<00:10, 21.42it/s]Loading weights:  47%|████▋     | 199/427 [00:33<00:13, 17.14it/s]Loading weights:  47%|████▋     | 202/427 [00:33<00:16, 13.73it/s]Loading weights:  48%|████▊     | 205/427 [00:33<00:15, 14.24it/s]Loading weights:  48%|████▊     | 207/427 [00:34<00:20, 10.90it/s]Loading weights:  50%|████▉     | 213/427 [00:34<00:14, 15.11it/s]Loading weights:  52%|█████▏    | 221/427 [00:34<00:09, 20.88it/s]Loading weights:  53%|█████▎    | 225/427 [00:34<00:10, 19.38it/s]Loading weights:  53%|█████▎    | 228/427 [00:35<00:14, 13.44it/s]Loading weights:  55%|█████▍    | 234/427 [00:35<00:11, 17.52it/s]Loading weights:  56%|█████▌    | 238/427 [00:35<00:14, 13.10it/s]Loading weights:  56%|█████▌    | 240/427 [00:36<00:17, 10.64it/s]Loading weights:  58%|█████▊    | 249/427 [00:36<00:09, 18.56it/s]Loading weights:  59%|█████▉    | 253/427 [00:36<00:10, 16.65it/s]Loading weights:  60%|█████▉    | 256/427 [00:37<00:12, 13.54it/s]Loading weights:  61%|██████    | 259/427 [00:37<00:14, 11.79it/s]Loading weights:  61%|██████    | 261/427 [00:37<00:14, 11.55it/s]Loading weights:  62%|██████▏   | 266/427 [00:37<00:11, 14.56it/s]Loading weights:  64%|██████▍   | 274/427 [00:38<00:07, 20.46it/s]Loading weights:  65%|██████▌   | 278/427 [00:38<00:07, 19.02it/s]Loading weights:  66%|██████▌   | 281/427 [00:38<00:09, 14.74it/s]Loading weights:  67%|██████▋   | 288/427 [00:38<00:06, 21.05it/s]Loading weights:  68%|██████▊   | 291/427 [00:38<00:06, 21.53it/s]Loading weights:  69%|██████▉   | 294/427 [00:39<00:10, 12.95it/s]Loading weights:  71%|███████   | 302/427 [00:39<00:06, 20.40it/s]Loading weights:  72%|███████▏  | 306/427 [00:39<00:06, 17.71it/s]Loading weights:  72%|███████▏  | 309/427 [00:40<00:08, 14.15it/s]Loading weights:  73%|███████▎  | 312/427 [00:40<00:11, 10.37it/s]Loading weights:  75%|███████▍  | 319/427 [00:41<00:07, 14.82it/s]Loading weights:  77%|███████▋  | 327/427 [00:41<00:04, 21.31it/s]Loading weights:  78%|███████▊  | 331/427 [00:41<00:05, 18.45it/s]Loading weights:  78%|███████▊  | 334/427 [00:41<00:06, 14.73it/s]Loading weights:  80%|███████▉  | 341/427 [00:41<00:04, 20.68it/s]Loading weights:  81%|████████  | 345/427 [00:42<00:04, 19.13it/s]Loading weights:  81%|████████▏ | 348/427 [00:42<00:05, 14.78it/s]Loading weights:  83%|████████▎ | 355/427 [00:42<00:03, 19.58it/s]Loading weights:  84%|████████▍ | 359/427 [00:43<00:03, 18.67it/s]Loading weights:  85%|████████▍ | 362/427 [00:43<00:04, 14.67it/s]Loading weights:  85%|████████▌ | 364/427 [00:43<00:04, 13.88it/s]Loading weights:  86%|████████▌ | 366/427 [00:43<00:05, 10.70it/s]Loading weights:  87%|████████▋ | 372/427 [00:44<00:03, 14.99it/s]Loading weights:  89%|████████▉ | 379/427 [00:44<00:02, 19.36it/s]Loading weights:  90%|████████▉ | 384/427 [00:44<00:02, 19.82it/s]Loading weights:  91%|█████████ | 387/427 [00:45<00:02, 15.18it/s]Loading weights:  92%|█████████▏| 394/427 [00:45<00:01, 20.12it/s]Loading weights:  93%|█████████▎| 398/427 [00:45<00:01, 18.94it/s]Loading weights:  94%|█████████▍| 401/427 [00:45<00:01, 14.96it/s]Loading weights:  96%|█████████▌| 408/427 [00:46<00:00, 19.73it/s]Loading weights:  96%|█████████▋| 412/427 [00:46<00:00, 18.89it/s]Loading weights:  97%|█████████▋| 415/427 [00:46<00:00, 14.80it/s]Loading weights:  98%|█████████▊| 417/427 [00:46<00:00, 14.09it/s]Loading weights:  98%|█████████▊| 419/427 [00:47<00:00, 10.85it/s]Loading weights: 100%|█████████▉| 425/427 [00:47<00:00, 15.29it/s]Loading weights: 100%|██████████| 427/427 [00:47<00:00,  9.02it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+2026-12-09 08:59:28,101 static subsets from 16 calib sequences
+2026-12-09 09:00:29,702 chunk 1/108 (code_cpp)  62 s, eta 110 min
+2026-12-09 09:01:30,657 chunk 2/108 (code_cpp)  123 s, eta 108 min
+2026-12-09 09:02:32,002 chunk 3/108 (code_cpp)  184 s, eta 107 min
+2026-12-09 09:03:33,366 chunk 4/108 (code_cpp)  245 s, eta 106 min
+2026-12-09 09:04:34,717 chunk 5/108 (code_cpp)  307 s, eta 105 min
+2026-12-09 09:05:35,695 chunk 6/108 (code_cpp)  368 s, eta 104 min
+2026-12-09 09:06:36,593 chunk 7/108 (code_cpp)  428 s, eta 103 min
+2026-12-09 09:07:37,466 chunk 8/108 (code_cpp)  489 s, eta 102 min
+2026-12-09 09:08:38,502 chunk 9/108 (code_cpp)  550 s, eta 101 min
+2026-12-09 09:09:39,396 chunk 10/108 (code_cpp)  611 s, eta 100 min
+2026-12-09 09:10:40,378 chunk 11/108 (code_cpp)  672 s, eta 99 min
+2026-12-09 09:11:41,528 chunk 12/108 (code_cpp)  733 s, eta 98 min
+2026-12-09 09:12:42,640 chunk 13/108 (code_cpp)  795 s, eta 97 min
+2026-12-09 09:13:43,790 chunk 14/108 (code_cpp)  856 s, eta 96 min
+2026-12-09 09:14:44,986 chunk 15/108 (code_cpp)  917 s, eta 95 min
+2026-12-09 09:15:46,216 chunk 16/108 (code_cpp)  978 s, eta 94 min
+2026-12-09 09:16:47,432 chunk 17/108 (code_cpp)  1039 s, eta 93 min
+2026-12-09 09:17:48,687 chunk 18/108 (code_cpp)  1101 s, eta 92 min
+2026-12-09 09:18:49,867 chunk 19/108 (code_python)  1162 s, eta 91 min
+2026-12-09 09:19:51,013 chunk 20/108 (code_python)  1223 s, eta 90 min
+2026-12-09 09:20:52,143 chunk 21/108 (code_python)  1284 s, eta 89 min
+2026-12-09 09:21:53,331 chunk 22/108 (code_python)  1345 s, eta 88 min
+2026-12-09 09:22:54,470 chunk 23/108 (code_python)  1406 s, eta 87 min
+2026-12-09 09:23:55,601 chunk 24/108 (code_python)  1467 s, eta 86 min
+2026-12-09 09:24:56,827 chunk 25/108 (code_python)  1529 s, eta 85 min
+2026-12-09 09:25:58,052 chunk 26/108 (code_python)  1590 s, eta 84 min
+2026-12-09 09:26:59,282 chunk 27/108 (code_python)  1651 s, eta 83 min
+2026-12-09 09:28:00,483 chunk 28/108 (code_python)  1712 s, eta 82 min
+2026-12-09 09:29:01,688 chunk 29/108 (code_python)  1774 s, eta 81 min
+2026-12-09 09:30:02,858 chunk 30/108 (code_python)  1835 s, eta 80 min
+2026-12-09 09:31:04,036 chunk 31/108 (code_python)  1896 s, eta 78 min
+2026-12-09 09:32:05,221 chunk 32/108 (code_python)  1957 s, eta 77 min
+2026-12-09 09:33:06,398 chunk 33/108 (code_python)  2018 s, eta 76 min
+2026-12-09 09:34:07,559 chunk 34/108 (code_python)  2079 s, eta 75 min
+2026-12-09 09:35:08,701 chunk 35/108 (code_python)  2141 s, eta 74 min
+2026-12-09 09:36:09,888 chunk 36/108 (code_python)  2202 s, eta 73 min
+2026-12-09 09:37:11,056 chunk 37/108 (instruction)  2263 s, eta 72 min
+2026-12-09 09:38:12,306 chunk 38/108 (instruction)  2324 s, eta 71 min
+2026-12-09 09:39:13,475 chunk 39/108 (instruction)  2385 s, eta 70 min
+2026-12-09 09:40:14,717 chunk 40/108 (instruction)  2447 s, eta 69 min
+2026-12-09 09:41:15,891 chunk 41/108 (instruction)  2508 s, eta 68 min
+2026-12-09 09:42:17,058 chunk 42/108 (instruction)  2569 s, eta 67 min
+2026-12-09 09:43:18,241 chunk 43/108 (instruction)  2630 s, eta 66 min
+2026-12-09 09:44:19,439 chunk 44/108 (instruction)  2691 s, eta 65 min
+2026-12-09 09:45:20,569 chunk 45/108 (instruction)  2752 s, eta 64 min
+2026-12-09 09:46:21,707 chunk 46/108 (instruction)  2814 s, eta 63 min
+2026-12-09 09:47:22,876 chunk 47/108 (instruction)  2875 s, eta 62 min
+2026-12-09 09:48:24,077 chunk 48/108 (instruction)  2936 s, eta 61 min
+2026-12-09 09:49:25,267 chunk 49/108 (instruction)  2997 s, eta 60 min
+2026-12-09 09:50:26,402 chunk 50/108 (instruction)  3058 s, eta 59 min
+2026-12-09 09:51:27,575 chunk 51/108 (instruction)  3119 s, eta 58 min
+2026-12-09 09:52:28,769 chunk 52/108 (instruction)  3181 s, eta 57 min
+2026-12-09 09:53:29,954 chunk 53/108 (instruction)  3242 s, eta 56 min
+2026-12-09 09:54:31,084 chunk 54/108 (instruction)  3303 s, eta 55 min
+2026-12-09 09:55:32,241 chunk 55/108 (math)  3364 s, eta 54 min
+2026-12-09 09:56:33,438 chunk 56/108 (math)  3425 s, eta 53 min
+2026-12-09 09:57:34,537 chunk 57/108 (math)  3486 s, eta 52 min
+2026-12-09 09:58:35,657 chunk 58/108 (math)  3548 s, eta 51 min
+2026-12-09 09:59:36,863 chunk 59/108 (math)  3609 s, eta 50 min
+2026-12-09 10:00:38,023 chunk 60/108 (math)  3670 s, eta 49 min
+2026-12-09 10:01:39,196 chunk 61/108 (math)  3731 s, eta 48 min
+2026-12-09 10:02:40,329 chunk 62/108 (math)  3792 s, eta 47 min
+2026-12-09 10:03:41,488 chunk 63/108 (math)  3853 s, eta 46 min
+2026-12-09 10:04:42,625 chunk 64/108 (math)  3915 s, eta 45 min
+2026-12-09 10:05:43,737 chunk 65/108 (math)  3976 s, eta 44 min
+2026-12-09 10:06:44,853 chunk 66/108 (math)  4037 s, eta 43 min
+2026-12-09 10:07:45,953 chunk 67/108 (math)  4098 s, eta 42 min
+2026-12-09 10:08:47,051 chunk 68/108 (math)  4159 s, eta 41 min
+2026-12-09 10:09:48,173 chunk 69/108 (math)  4220 s, eta 40 min
+2026-12-09 10:10:49,362 chunk 70/108 (math)  4281 s, eta 39 min
+2026-12-09 10:11:50,428 chunk 71/108 (math)  4342 s, eta 38 min
+2026-12-09 10:12:51,529 chunk 72/108 (math)  4403 s, eta 37 min
+2026-12-09 10:13:52,634 chunk 73/108 (prose)  4465 s, eta 36 min
+2026-12-09 10:14:53,277 chunk 74/108 (prose)  4525 s, eta 35 min
+2026-12-09 10:15:53,483 chunk 75/108 (prose)  4585 s, eta 34 min
+2026-12-09 10:16:53,644 chunk 76/108 (prose)  4646 s, eta 33 min
+2026-12-09 10:17:53,821 chunk 77/108 (prose)  4706 s, eta 32 min
+2026-12-09 10:18:53,997 chunk 78/108 (prose)  4766 s, eta 31 min
+2026-12-09 10:19:54,128 chunk 79/108 (prose)  4826 s, eta 30 min
+2026-12-09 10:20:54,274 chunk 80/108 (prose)  4886 s, eta 29 min
+2026-12-09 10:21:54,498 chunk 81/108 (prose)  4946 s, eta 27 min
+2026-12-09 10:22:54,674 chunk 82/108 (prose)  5007 s, eta 26 min
+2026-12-09 10:23:54,859 chunk 83/108 (prose)  5067 s, eta 25 min
+2026-12-09 10:24:55,092 chunk 84/108 (prose)  5127 s, eta 24 min
+2026-12-09 10:25:55,491 chunk 85/108 (prose)  5187 s, eta 23 min
+2026-12-09 10:26:55,723 chunk 86/108 (prose)  5248 s, eta 22 min
+2026-12-09 10:27:55,909 chunk 87/108 (prose)  5308 s, eta 21 min
+2026-12-09 10:28:56,119 chunk 88/108 (prose)  5368 s, eta 20 min
+2026-12-09 10:29:56,350 chunk 89/108 (prose)  5428 s, eta 19 min
+2026-12-09 10:30:56,507 chunk 90/108 (prose)  5488 s, eta 18 min
+2026-12-09 10:31:56,664 chunk 91/108 (structured)  5549 s, eta 17 min
+2026-12-09 10:32:56,855 chunk 92/108 (structured)  5609 s, eta 16 min
+2026-12-09 10:33:57,091 chunk 93/108 (structured)  5669 s, eta 15 min
+2026-12-09 10:34:57,336 chunk 94/108 (structured)  5729 s, eta 14 min
+2026-12-09 10:35:57,528 chunk 95/108 (structured)  5789 s, eta 13 min
+2026-12-09 10:36:57,767 chunk 96/108 (structured)  5850 s, eta 12 min
+2026-12-09 10:37:57,998 chunk 97/108 (structured)  5910 s, eta 11 min
+2026-12-09 10:38:58,298 chunk 98/108 (structured)  5970 s, eta 10 min
+2026-12-09 10:39:58,527 chunk 99/108 (structured)  6030 s, eta 9 min
+2026-12-09 10:40:58,705 chunk 100/108 (structured)  6091 s, eta 8 min
+2026-12-09 10:41:58,831 chunk 101/108 (structured)  6151 s, eta 7 min
+2026-12-09 10:42:58,997 chunk 102/108 (structured)  6211 s, eta 6 min
+2026-12-09 10:43:59,207 chunk 103/108 (structured)  6271 s, eta 5 min
+2026-12-09 10:44:59,421 chunk 104/108 (structured)  6331 s, eta 4 min
+2026-12-09 10:45:59,851 chunk 105/108 (structured)  6392 s, eta 3 min
+2026-12-09 10:47:00,060 chunk 106/108 (structured)  6452 s, eta 2 min
+2026-12-09 10:48:00,229 chunk 107/108 (structured)  6512 s, eta 1 min
+2026-12-09 10:49:00,416 chunk 108/108 (structured)  6572 s, eta 0 min
+2026-12-09 10:49:00,434 neuron@0.5           KLD 0.01091 ± 0.00026  p99 0.1072  same-top 0.9640
+2026-12-09 10:49:00,434 neuron@0.75          KLD 0.00133 ± 0.00003  p99 0.0107  same-top 0.9875
+2026-12-09 10:49:00,435 griffin@0.5          KLD 0.52510 ± 0.00620  p99 5.2215  same-top 0.7599  overlap 0.741
+2026-12-09 10:49:00,435 griffin@0.625        KLD 0.32005 ± 0.00433  p99 3.5144  same-top 0.8099  overlap 0.793
+2026-12-09 10:49:00,436 griffin@0.75         KLD 0.17226 ± 0.00281  p99 2.2017  same-top 0.8607  overlap 0.852
+2026-12-09 10:49:00,436 griffin@0.875        KLD 0.07400 ± 0.00150  p99 1.0627  same-top 0.9097  overlap 0.918
+2026-12-09 10:49:00,437 griffin@0.9375       KLD 0.03295 ± 0.00077  p99 0.4543  same-top 0.9428  overlap 0.956
+2026-12-09 10:49:00,437 griffin_wd@0.5       KLD 0.53169 ± 0.00618  p99 5.1254  same-top 0.7557  overlap 0.749
+2026-12-09 10:49:00,437 griffin_wd@0.625     KLD 0.32332 ± 0.00431  p99 3.5400  same-top 0.8102  overlap 0.800
+2026-12-09 10:49:00,438 griffin_wd@0.75      KLD 0.17541 ± 0.00279  p99 2.0868  same-top 0.8590  overlap 0.857
+2026-12-09 10:49:00,438 griffin_wd@0.875     KLD 0.07554 ± 0.00147  p99 1.0825  same-top 0.9096  overlap 0.921
+2026-12-09 10:49:00,439 griffin_wd@0.9375    KLD 0.03418 ± 0.00083  p99 0.4840  same-top 0.9402  overlap 0.958
+2026-12-09 10:49:00,439 mean_contrib@0.5     KLD 0.57742 ± 0.00634  p99 5.3282  same-top 0.7427  overlap 0.741
+2026-12-09 10:49:00,440 mean_contrib@0.625   KLD 0.34177 ± 0.00431  p99 3.5639  same-top 0.8008  overlap 0.796
+2026-12-09 10:49:00,440 mean_contrib@0.75    KLD 0.18552 ± 0.00276  p99 2.1491  same-top 0.8515  overlap 0.855
+2026-12-09 10:49:00,441 mean_contrib@0.875   KLD 0.08144 ± 0.00152  p99 1.1169  same-top 0.9057  overlap 0.921
+2026-12-09 10:49:00,441 mean_contrib@0.9375  KLD 0.03739 ± 0.00095  p99 0.5370  same-top 0.9359  overlap 0.958
+2026-12-09 10:49:00,442 tail64@0.5           KLD 0.61927 ± 0.00673  p99 5.6504  same-top 0.7334  overlap 0.721
+2026-12-09 10:49:00,442 tail64@0.625         KLD 0.37494 ± 0.00464  p99 3.9152  same-top 0.7913  overlap 0.779
+2026-12-09 10:49:00,443 tail64@0.75          KLD 0.20273 ± 0.00293  p99 2.3182  same-top 0.8454  overlap 0.843
+2026-12-09 10:49:00,443 tail64@0.875         KLD 0.08971 ± 0.00166  p99 1.1719  same-top 0.8989  overlap 0.914
+2026-12-09 10:49:00,444 tail64@0.9375        KLD 0.04506 ± 0.00114  p99 0.6250  same-top 0.9309  overlap 0.954
+2026-12-09 10:49:00,444 hindsight@0.5        KLD 0.16048 ± 0.00222  p99 1.5784  same-top 0.8628
+2026-12-09 10:49:00,445 hindsight@0.625      KLD 0.09563 ± 0.00142  p99 0.9671  same-top 0.8949
+2026-12-09 10:49:00,445 hindsight@0.75       KLD 0.05252 ± 0.00088  p99 0.5584  same-top 0.9212
+2026-12-09 10:49:00,446 hindsight@0.875      KLD 0.02024 ± 0.00042  p99 0.2155  same-top 0.9529
+2026-12-09 10:49:00,446 hindsight@0.9375     KLD 0.00888 ± 0.00021  p99 0.0963  same-top 0.9678
+2026-12-09 10:49:00,447 static@0.5           KLD 0.72610 ± 0.00728  p99 5.9326  same-top 0.7063  overlap 0.675
+2026-12-09 10:49:00,447 static@0.625         KLD 0.47295 ± 0.00525  p99 4.2158  same-top 0.7611  overlap 0.744
+2026-12-09 10:49:00,447 static@0.75          KLD 0.27879 ± 0.00348  p99 2.8043  same-top 0.8133  overlap 0.820
+2026-12-09 10:49:00,448 static@0.875         KLD 0.11985 ± 0.00191  p99 1.5348  same-top 0.8780  overlap 0.904
+2026-12-09 10:49:00,448 static@0.9375        KLD 0.06010 ± 0.00115  p99 0.8414  same-top 0.9145  overlap 0.949
+2026-12-09 10:49:00,452 wrote experiments/results/request_subsets/val.json

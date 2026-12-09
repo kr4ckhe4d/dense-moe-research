@@ -6,6 +6,8 @@
   static             same k experts for every token, chosen on calibration data (structured pruning)
   neuron             top fraction of neurons per token by contribution (unstructured upper bound)
   sparse             Phase 3 block sparsity, any `SparseSpec` (sparsity/blocks.py)
+  subset             one fixed neuron subset (`subset`, bool [I]) for positions >= `subset_from`;
+                     earlier positions dense. Models a per-request subset chosen after prefill.
 All variants reuse the original weights, so one model load serves every configuration.
 """
 
@@ -41,6 +43,10 @@ class SwitchableMLP(nn.Module):
         self.sparse = SparseFFN(mlp.gate_proj.weight, mlp.up_proj.weight, mlp.down_proj.weight)
         self.record = False  # sparse mode: append per-forward mask statistics to mask_stats
         self.mask_stats: list[dict] = []
+        self.capture = False  # dense mode: keep the intermediate activations h [T, I] in `captured`
+        self.captured: torch.Tensor | None = None
+        self.subset: torch.Tensor | None = None  # subset mode: bool [I]
+        self.subset_from = 0
 
     def intermediate(self, x: torch.Tensor) -> torch.Tensor:
         return self.mlp.act_fn(self.mlp.gate_proj(x)) * self.mlp.up_proj(x)
@@ -55,9 +61,19 @@ class SwitchableMLP(nn.Module):
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         m = self.mode
-        if m.kind == "dense":
+        if m.kind == "dense" and not self.capture:
             return self.mlp(x)
         shape = x.shape
+        if m.kind == "dense":
+            h = self.intermediate(x.reshape(-1, shape[-1]))
+            self.captured = h
+            return self.mlp.down_proj(h).view(shape)
+        if m.kind == "subset":
+            # Zeroed neurons add exactly 0, so this equals running the FFN with only the kept
+            # gate/up rows and down columns.
+            h = self.intermediate(x).clone()
+            h[..., self.subset_from:, :] *= self.subset.to(h.dtype)
+            return self.mlp.down_proj(h)
         if m.kind == "sparse":
             y, info = self.sparse.forward(x.reshape(-1, shape[-1]), m.spec)
             if self.record:

@@ -525,3 +525,22 @@ q8_0 KV, MTP draft 3, decode tok/s explain / code.
   accepted).
 - Fork settings under the layer split: `--spec-draft-mtp-vocab 98304` +5-13% at draft 3; draft
   3 is best at 120K; a larger `-ub` does not help prefill.
+
+## F20. Per-request neuron subsets fail: even hindsight needs ~90% of the FFN (2026-12-09)
+
+Full report: `docs/request_subsets.md`. Qwen3.5-9B BF16, val split, 108 chunks; subset chosen
+per layer after a 256-token dense prefill, fixed for the 255 scored tokens; KLD against dense.
+
+| FFN kept | from the prompt (GRIFFIN) | static (one subset) | hindsight (from the answer) |
+|---:|---:|---:|---:|
+| 50% | 0.525 | 0.726 | 0.161 |
+| 75% | 0.172 | 0.279 | 0.053 |
+| 87.5% | 0.074 | 0.120 | 0.020 |
+| 93.75% | 0.033 | 0.060 | 0.009 |
+
+- A fixed subset would survive speculative decoding (same for every token of a verify batch),
+  but no prompt-chosen subset reaches IQ4_XS's 0.018 at any budget tested.
+- Hindsight bounds any per-request router with this ranking, a tiny LLM included: ~10% of FFN
+  bytes (~6% of decode bytes) at IQ4_XS's quality. Q8_0 -> IQ4_XS removes 46% for +0.017.
+- Per-token neuron oracle re-run as anchor: 0.0109 at 50%, 0.0013 at 75% (F5: 0.0103 / 0.0013).
+

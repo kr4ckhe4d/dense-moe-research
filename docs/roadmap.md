@@ -64,6 +64,11 @@ Done (`docs/depth.md`, F10):
   (37.8 ± 4.7, same as stock). UD-Q6_K under the tensor split leaves 589 MiB on the
   9070 XT at 128K; `-ts 2,3` leaves 3.4 GiB at 78.3 tok/s against 87.1.
 
+- **Per-context neuron subsets, per request** (`docs/request_subsets.md`, F20): candidate 2,
+  tested as one GRIFFIN-style subset per prompt. Fail: 0.033 at 94% of the FFN kept; even a
+  subset chosen from the answer itself needs ~90% to reach IQ4_XS's KLD. This also bounds a
+  tiny-LLM router at the request level. Training request-level masks back is not recommended.
+
 **Next (2026-11-12):** use the trial presets under a real agent harness for a working session,
 then the MoE presets and 256K under the tensor split. Thinking on was not tested with
 the fork or the tensor split.
