@@ -1,0 +1,6 @@
+{"domain": "code_python", "seed": 1, "predicted_n": 512, "predicted_per_second": 59.38946238008791, "draft_n": 579, "draft_n_accepted": 394}
+{"domain": "code_cpp", "seed": 1, "predicted_n": 512, "predicted_per_second": 41.99847309660824, "draft_n": 820, "draft_n_accepted": 346}
+{"domain": "prose", "seed": 1, "predicted_n": 512, "predicted_per_second": 41.0699336579921, "draft_n": 837, "draft_n_accepted": 343}
+{"domain": "math", "seed": 1, "predicted_n": 512, "predicted_per_second": 65.47239550554427, "draft_n": 528, "draft_n_accepted": 405}
+{"domain": "instruction", "seed": 1, "predicted_n": 512, "predicted_per_second": 40.228545372800134, "draft_n": 854, "draft_n_accepted": 340}
+{"domain": "json", "seed": 1, "predicted_n": 512, "predicted_per_second": 72.81368019433701, "draft_n": 472, "draft_n_accepted": 416}

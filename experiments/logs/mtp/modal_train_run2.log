@@ -1,0 +1,16 @@
+✓ Initialized. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-iVYd9az3fsoXC54IPIgZbi
+✓ Created objects.
+├── ✓ Uploaded /home/nipuna/code/dense-moe/scripts/modal_mtp_train.py
+├── ✓ Uploaded /home/nipuna/code/dense-moe/src/dense_to_moe
+└── ✓ Created Function train_mtp.
+cfg {'steps': 5, 'beta': 0.6, 'epochs': 1.0, 'lr': 3e-05, 'accum': 8, 'eval_every': 100, 'max_opt_steps': 0, 'limit': 0, 'data': 'seqs.bin', 'tau': 0.0}; train 3571 seqs, held-out 236; setup 17 s
+[eval init] {'chat': [0.7472, 0.6577, 0.6005, 0.5614, 0.5327], 'instruction': [0.7596, 0.6888, 0.6395, 0.6012, 0.5746], 'json': [0.8397, 0.7848, 0.7529, 0.7195, 0.6924], 'code': [0.9173, 0.8851, 0.8547, 0.8304, 0.8092], 'math': [0.9326, 0.9003, 0.8696, 0.8459, 0.8251], 'agent': [0.9355, 0.9169, 0.9032, 0.8904, 0.8768], 'all': [0.7876, 0.7139, 0.6642, 0.6285, 0.6018], 'ce_all': [0.7929, 1.3222, 1.7336, 2.0482, 2.3055]}
+/root/src/dense_to_moe/mtp/train.py:175: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  per_step.append((acc, hh.shape[0], float(ce)))
+step 25/446 loss 0.6076 lr 2.98e-05 176s
+step 50/446 loss 0.6067 lr 2.91e-05 334s
+step 75/446 loss 0.7552 lr 2.80e-05 496s
+step 100/446 loss 0.7022 lr 2.65e-05 652s
+[eval step 100] {'chat': [0.7431, 0.6502, 0.5931, 0.5541, 0.5274], 'instruction': [0.7547, 0.6788, 0.6239, 0.5856, 0.5613], 'json': [0.8377, 0.7815, 0.7504, 0.7121, 0.6858], 'code': [0.9131, 0.8723, 0.8374, 0.8072, 0.7818], 'math': [0.9317, 0.8989, 0.8661, 0.84, 0.8214], 'agent': [0.9269, 0.9017, 0.8787, 0.8602, 0.847], 'all': [0.7835, 0.7057, 0.6543, 0.6176, 0.5922], 'ce_all': [0.8077, 1.2432, 1.5428, 1.7547, 1.9152]}

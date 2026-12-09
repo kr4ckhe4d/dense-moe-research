@@ -1,0 +1,144 @@
+✓ Initialized. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-XChIecUdbCfj3fTTSH4LxQ
+✓ Created objects.
+├── ✓ Uploaded /home/nipuna/code/dense-moe/scripts/modal_mtp_hidden.py
+└── ✓ Created Function hidden.
+
+[1ALoading weights:   0%|          | 0/851 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/851 [00:02<31:07,  2.20s/it]
+[1ALoading weights:   1%|          | 10/851 [00:02<02:22,  5.90it/s]
+[1ALoading weights:   2%|▏         | 16/851 [00:02<01:28,  9.45it/s]
+[1ALoading weights:   3%|▎         | 23/851 [00:02<00:55, 15.02it/s]
+[1ALoading weights:   3%|▎         | 28/851 [00:02<00:44, 18.38it/s]
+[1ALoading weights:   4%|▍         | 37/851 [00:02<00:30, 26.56it/s]
+[1ALoading weights:   5%|▍         | 42/851 [00:03<00:29, 27.43it/s]
+[1ALoading weights:   6%|▌         | 47/851 [00:03<00:30, 26.54it/s]
+[1ALoading weights:   6%|▌         | 53/851 [00:03<00:26, 30.10it/s]
+[1ALoading weights:   7%|▋         | 60/851 [00:03<00:21, 37.29it/s]
+[1ALoading weights:   8%|▊         | 66/851 [00:03<00:20, 38.58it/s]
+[1ALoading weights:   9%|▉         | 76/851 [00:03<00:17, 44.43it/s]
+[1ALoading weights:  10%|▉         | 81/851 [00:04<00:19, 38.69it/s]
+[1ALoading weights:  11%|█         | 94/851 [00:04<00:14, 51.42it/s]
+[1ALoading weights:  12%|█▏        | 100/851 [00:04<00:18, 39.69it/s]
+[1ALoading weights:  12%|█▏        | 105/851 [00:04<00:18, 41.39it/s]
+[1ALoading weights:  13%|█▎        | 113/851 [00:04<00:16, 45.65it/s]
+[1ALoading weights:  14%|█▍        | 118/851 [00:04<00:20, 36.20it/s]
+[1ALoading weights:  16%|█▌        | 133/851 [00:05<00:13, 52.44it/s]
+[1ALoading weights:  16%|█▋        | 139/851 [00:05<00:14, 48.19it/s]
+[1ALoading weights:  17%|█▋        | 147/851 [00:05<00:13, 52.39it/s]
+[1ALoading weights:  18%|█▊        | 153/851 [00:05<00:17, 39.71it/s]
+[1ALoading weights:  19%|█▊        | 159/851 [00:05<00:17, 40.61it/s]
+[1ALoading weights:  20%|██        | 172/851 [00:06<00:15, 42.57it/s]
+[1ALoading weights:  22%|██▏       | 184/851 [00:06<00:11, 55.72it/s]
+[1ALoading weights:  22%|██▏       | 191/851 [00:06<00:13, 48.32it/s]
+[1ALoading weights:  24%|██▎       | 200/851 [00:06<00:13, 47.71it/s]
+[1ALoading weights:  24%|██▍       | 206/851 [00:06<00:16, 38.19it/s]
+[1ALoading weights:  26%|██▌       | 221/851 [00:06<00:11, 55.58it/s]
+[1ALoading weights:  27%|██▋       | 229/851 [00:07<00:13, 47.02it/s]
+[1ALoading weights:  28%|██▊       | 239/851 [00:07<00:11, 51.71it/s]
+[1ALoading weights:  29%|██▉       | 246/851 [00:07<00:12, 47.84it/s]
+[1ALoading weights:  30%|██▉       | 253/851 [00:07<00:11, 51.87it/s]
+[1ALoading weights:  30%|███       | 259/851 [00:07<00:14, 39.82it/s]
+[1ALoading weights:  31%|███       | 265/851 [00:08<00:14, 40.45it/s]
+[1ALoading weights:  33%|███▎      | 278/851 [00:08<00:12, 46.80it/s]
+[1ALoading weights:  33%|███▎      | 284/851 [00:08<00:12, 45.45it/s]
+[1ALoading weights:  34%|███▍      | 292/851 [00:08<00:13, 42.97it/s]
+[1ALoading weights:  36%|███▌      | 306/851 [00:08<00:09, 56.69it/s]
+[1ALoading weights:  37%|███▋      | 313/851 [00:09<00:13, 39.60it/s]
+[1ALoading weights:  38%|███▊      | 327/851 [00:09<00:09, 54.17it/s]
+[1ALoading weights:  39%|███▉      | 335/851 [00:09<00:10, 47.54it/s]
+[1ALoading weights:  41%|████      | 345/851 [00:09<00:09, 52.19it/s]
+[1ALoading weights:  41%|████▏     | 352/851 [00:09<00:10, 49.65it/s]
+[1ALoading weights:  42%|████▏     | 359/851 [00:09<00:09, 51.40it/s]
+[1ALoading weights:  43%|████▎     | 365/851 [00:10<00:12, 39.65it/s]
+[1ALoading weights:  44%|████▎     | 371/851 [00:10<00:11, 41.02it/s]
+[1ALoading weights:  45%|████▌     | 384/851 [00:10<00:09, 51.40it/s]
+[1ALoading weights:  46%|████▌     | 390/851 [00:10<00:09, 48.27it/s]
+[1ALoading weights:  47%|████▋     | 396/851 [00:10<00:09, 49.08it/s]
+[1ALoading weights:  47%|████▋     | 402/851 [00:10<00:10, 44.61it/s]
+[1ALoading weights:  48%|████▊     | 411/851 [00:11<00:08, 49.11it/s]
+[1ALoading weights:  49%|████▉     | 417/851 [00:11<00:10, 41.87it/s]
+[1ALoading weights:  50%|████▉     | 422/851 [00:11<00:10, 39.62it/s]
+[1ALoading weights:  51%|█████     | 430/851 [00:11<00:09, 45.90it/s]
+[1ALoading weights:  51%|█████▏    | 438/851 [00:11<00:08, 49.46it/s]
+[1ALoading weights:  53%|█████▎    | 447/851 [00:11<00:07, 55.95it/s]
+[1ALoading weights:  53%|█████▎    | 453/851 [00:11<00:09, 43.76it/s]
+[1ALoading weights:  54%|█████▍    | 463/851 [00:12<00:07, 51.83it/s]
+[1ALoading weights:  55%|█████▌    | 469/851 [00:12<00:09, 42.27it/s]
+[1ALoading weights:  56%|█████▌    | 474/851 [00:12<00:09, 37.77it/s]
+[1ALoading weights:  57%|█████▋    | 486/851 [00:12<00:07, 47.81it/s]
+[1ALoading weights:  58%|█████▊    | 492/851 [00:12<00:08, 42.14it/s]
+[1ALoading weights:  59%|█████▉    | 501/851 [00:13<00:07, 49.66it/s]
+[1ALoading weights:  60%|█████▉    | 507/851 [00:13<00:07, 44.86it/s]
+[1ALoading weights:  61%|██████    | 515/851 [00:13<00:06, 51.92it/s]
+[1ALoading weights:  61%|██████    | 521/851 [00:13<00:07, 43.14it/s]
+[1ALoading weights:  62%|██████▏   | 526/851 [00:13<00:08, 37.23it/s]
+[1ALoading weights:  63%|██████▎   | 538/851 [00:13<00:05, 53.22it/s]
+[1ALoading weights:  64%|██████▍   | 545/851 [00:14<00:06, 44.55it/s]
+[1ALoading weights:  65%|██████▌   | 555/851 [00:14<00:05, 52.18it/s]
+[1ALoading weights:  66%|██████▌   | 562/851 [00:14<00:05, 48.39it/s]
+[1ALoading weights:  67%|██████▋   | 569/851 [00:14<00:06, 46.41it/s]
+[1ALoading weights:  68%|██████▊   | 575/851 [00:14<00:06, 44.57it/s]
+[1ALoading weights:  68%|██████▊   | 580/851 [00:14<00:07, 38.55it/s]
+[1ALoading weights:  69%|██████▉   | 589/851 [00:14<00:06, 43.47it/s]
+[1ALoading weights:  70%|███████   | 596/851 [00:15<00:06, 40.24it/s]
+[1ALoading weights:  72%|███████▏  | 610/851 [00:15<00:04, 55.68it/s]
+[1ALoading weights:  73%|███████▎  | 617/851 [00:15<00:04, 52.18it/s]
+[1ALoading weights:  73%|███████▎  | 624/851 [00:15<00:04, 53.61it/s]
+[1ALoading weights:  74%|███████▍  | 630/851 [00:15<00:05, 40.15it/s]
+[1ALoading weights:  75%|███████▍  | 637/851 [00:16<00:04, 43.51it/s]
+[1ALoading weights:  76%|███████▌  | 648/851 [00:16<00:03, 56.11it/s]
+[1ALoading weights:  77%|███████▋  | 655/851 [00:16<00:04, 47.90it/s]
+[1ALoading weights:  78%|███████▊  | 663/851 [00:16<00:03, 51.13it/s]
+[1ALoading weights:  79%|███████▊  | 669/851 [00:16<00:03, 46.88it/s]
+[1ALoading weights:  80%|███████▉  | 677/851 [00:16<00:03, 51.95it/s]
+[1ALoading weights:  80%|████████  | 683/851 [00:17<00:04, 38.39it/s]
+[1ALoading weights:  81%|████████  | 690/851 [00:17<00:03, 41.03it/s]
+[1ALoading weights:  82%|████████▏ | 702/851 [00:17<00:02, 52.22it/s]
+[1ALoading weights:  83%|████████▎ | 708/851 [00:17<00:02, 51.10it/s]
+[1ALoading weights:  84%|████████▍ | 714/851 [00:17<00:02, 46.01it/s]
+[1ALoading weights:  84%|████████▍ | 719/851 [00:17<00:02, 45.57it/s]
+[1ALoading weights:  86%|████████▌ | 730/851 [00:17<00:02, 54.64it/s]
+[1ALoading weights:  86%|████████▋ | 736/851 [00:18<00:02, 40.07it/s]
+[1ALoading weights:  87%|████████▋ | 741/851 [00:18<00:02, 41.62it/s]
+[1ALoading weights:  88%|████████▊ | 751/851 [00:18<00:02, 47.36it/s]
+[1ALoading weights:  89%|████████▉ | 757/851 [00:18<00:02, 42.71it/s]
+[1ALoading weights:  90%|█████████ | 769/851 [00:18<00:01, 52.93it/s]
+[1ALoading weights:  91%|█████████ | 775/851 [00:18<00:01, 50.68it/s]
+[1ALoading weights:  92%|█████████▏| 781/851 [00:18<00:01, 51.81it/s]
+[1ALoading weights:  92%|█████████▏| 787/851 [00:19<00:01, 40.87it/s]
+[1ALoading weights:  93%|█████████▎| 792/851 [00:19<00:01, 36.62it/s]
+[1ALoading weights:  94%|█████████▍| 803/851 [00:19<00:00, 50.09it/s]
+[1ALoading weights:  95%|█████████▌| 809/851 [00:19<00:00, 45.80it/s]
+[1ALoading weights:  96%|█████████▌| 818/851 [00:19<00:00, 51.32it/s]
+[1ALoading weights:  97%|█████████▋| 824/851 [00:20<00:00, 41.92it/s]
+[1ALoading weights:  98%|█████████▊| 834/851 [00:20<00:00, 43.81it/s]
+[1ALoading weights:  99%|█████████▊| 839/851 [00:20<00:00, 43.99it/s]
+[1ALoading weights:  99%|█████████▉| 844/851 [00:20<00:00, 39.41it/s]
+[1ALoading weights: 100%|██████████| 851/851 [00:20<00:00, 41.38it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+0/3807 seqs, 1029 tokens, 62 s
+200/3807 seqs, 195068 tokens, 110 s
+400/3807 seqs, 385344 tokens, 147 s
+600/3807 seqs, 570785 tokens, 183 s
+800/3807 seqs, 763441 tokens, 219 s
+1000/3807 seqs, 952650 tokens, 254 s
+1200/3807 seqs, 1150997 tokens, 290 s
+1400/3807 seqs, 1278941 tokens, 327 s
+1600/3807 seqs, 1402646 tokens, 363 s
+1800/3807 seqs, 1535383 tokens, 392 s
+2000/3807 seqs, 1648317 tokens, 420 s
+2200/3807 seqs, 1712715 tokens, 443 s
+2400/3807 seqs, 1799663 tokens, 468 s
+2600/3807 seqs, 1885286 tokens, 492 s
+2800/3807 seqs, 1974587 tokens, 516 s
+3000/3807 seqs, 2062041 tokens, 539 s
+3200/3807 seqs, 2154128 tokens, 563 s
+3400/3807 seqs, 2250185 tokens, 595 s
+3600/3807 seqs, 3174219 tokens, 742 s
+3800/3807 seqs, 4074513 tokens, 870 s
+{'seqs': 3807, 'tokens': 4102920, 'load_s': 26, 'total_s': 941} checks -> /home/nipuna/code/dense-moe/cache/mtp/seqs.bin.checks.pkl
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-XChIecUdbCfj3fTTSH4LxQ

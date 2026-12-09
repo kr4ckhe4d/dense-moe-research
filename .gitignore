@@ -10,3 +10,4 @@ __pycache__/
 *.bin
 checkpoints/
 cache/
+tools/mtp_dump

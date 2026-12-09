@@ -1,0 +1,15 @@
+✓ Initialized. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-0C0eJ2VfTybl2ZHYCDPn6h
+✓ Created objects.
+├── ✓ Uploaded /home/nipuna/code/dense-moe/scripts/modal_mtp_train.py
+├── ✓ Uploaded /home/nipuna/code/dense-moe/src/dense_to_moe
+└── ✓ Created Function train_mtp.
+cfg {'steps': 5, 'beta': 0.6, 'epochs': 2.0, 'lr': 3e-05, 'accum': 8, 'eval_every': 150, 'max_opt_steps': 0, 'limit': 0, 'data': 'seqs.bin'}; train 3571 seqs, held-out 236; setup 26 s
+[eval init] {'chat': [0.7472, 0.6577, 0.6005, 0.5614, 0.5327], 'instruction': [0.7596, 0.6888, 0.6395, 0.6012, 0.5746], 'json': [0.8397, 0.7848, 0.7529, 0.7195, 0.6924], 'code': [0.9173, 0.8851, 0.8547, 0.8304, 0.8092], 'math': [0.9326, 0.9003, 0.8696, 0.8459, 0.8251], 'agent': [0.9355, 0.9169, 0.9032, 0.8904, 0.8768], 'all': [0.7876, 0.7139, 0.6642, 0.6285, 0.6018]}
+step 25/892 loss 0.7529 lr 2.99e-05 211s
+step 50/892 loss 0.7344 lr 2.98e-05 404s
+step 75/892 loss 0.9110 lr 2.95e-05 598s
+step 100/892 loss 0.8439 lr 2.91e-05 773s
+step 125/892 loss 0.8441 lr 2.86e-05 938s
+step 150/892 loss 0.7444 lr 2.80e-05 1103s
+[eval step 150] {'chat': [0.7412, 0.6487, 0.5906, 0.554, 0.5285], 'instruction': [0.7544, 0.6781, 0.6248, 0.5859, 0.5625], 'json': [0.8387, 0.7809, 0.7463, 0.7132, 0.6852], 'code': [0.9151, 0.876, 0.8405, 0.8128, 0.7883], 'math': [0.9332, 0.8988, 0.8649, 0.8425, 0.8224], 'agent': [0.9305, 0.9036, 0.8788, 0.8606, 0.8418], 'all': [0.7827, 0.7051, 0.6531, 0.6185, 0.5938]}

@@ -69,6 +69,11 @@ Done (`docs/depth.md`, F10):
   subset chosen from the answer itself needs ~90% to reach IQ4_XS's KLD. This also bounds a
   tiny-LLM router at the request level. Training request-level masks back is not recommended.
 
+- **Chain-tuning the MTP head** (`docs/mtp_chaintune.md`, F21): the Qwen4 chain-tune recipe
+  applied to the dense 27B's head, trained on Modal. Fail: no held-out gain for any kind of
+  text with soft, hard or sharpened targets; the head overfits its training answers instead.
+  Qwen already trains it multi-step. Free text keeps its short draft chains with this head.
+
 **Next (2026-11-12):** use the trial presets under a real agent harness for a working session,
 then the MoE presets and 256K under the tensor split. Thinking on was not tested with
 the fork or the tensor split.

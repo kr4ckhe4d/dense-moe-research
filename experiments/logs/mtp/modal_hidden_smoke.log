@@ -1,0 +1,371 @@
+✓ Initialized. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-KTbCr6yetHusJ8mbsi8MQg
+Building image im-Knk4LX5zrNMTQKxAq9B8qX
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install accelerate flash-linear-attention==0.6.0 numpy torch==2.14.1 transformers==5.20.2
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting accelerate
+  Downloading accelerate-1.16.0-py3-none-any.whl.metadata (19 kB)
+Collecting flash-linear-attention==0.6.0
+  Downloading flash_linear_attention-0.6.0-py3-none-any.whl.metadata (44 kB)
+Collecting numpy
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting torch==2.14.1
+  Downloading torch-2.14.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (37 kB)
+Collecting transformers==5.20.2
+  Downloading transformers-5.20.2-py3-none-any.whl.metadata (31 kB)
+Collecting fla-core==0.6.0 (from flash-linear-attention==0.6.0)
+  Downloading fla_core-0.6.0-py3-none-any.whl.metadata (44 kB)
+Collecting huggingface-hub<3.0,>=1.31.0 (from transformers==5.20.2)
+  Downloading huggingface_hub-2.6.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: packaging>=20.0 in ./usr/local/lib/python3.12/site-packages (from transformers==5.20.2) (26.3)
+Collecting pyyaml>=5.1 (from transformers==5.20.2)
+  Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting regex>=2025.10.22 (from transformers==5.20.2)
+  Downloading regex-2026.12.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Collecting tokenizers<0.24.0,>=0.23.1 (from transformers==5.20.2)
+  Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.8 kB)
+Collecting typer (from transformers==5.20.2)
+  Downloading typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+Collecting safetensors>=0.8.0 (from transformers==5.20.2)
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting tqdm>=4.60 (from transformers==5.20.2)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting filelock (from torch==2.14.1)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting typing-extensions>=4.10.0 (from torch==2.14.1)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting setuptools>=77.0.3 (from torch==2.14.1)
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch==2.14.1)
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch==2.14.1)
+  Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch==2.14.1)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch==2.14.1)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting cuda-toolkit==13.0.3 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading cuda_toolkit-13.0.3.0-py2.py3-none-any.whl.metadata (17 kB)
+Collecting cuda-bindings<14,>=13.0.3 (from torch==2.14.1)
+  Downloading cuda_bindings-13.5.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (2.5 kB)
+Collecting nvidia-cudnn-cu13==9.24.0.43 (from torch==2.14.1)
+  Downloading nvidia_cudnn_cu13-9.24.0.43-py3-none-manylinux_2_27_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cusparselt-cu13==0.8.1 (from torch==2.14.1)
+  Downloading nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl.metadata (12 kB)
+Collecting nvidia-nccl-cu13==2.30.7 (from torch==2.14.1)
+  Downloading nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl.metadata (2.1 kB)
+Collecting nvidia-nvshmem-cu13==3.4.5 (from torch==2.14.1)
+  Downloading nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.1 kB)
+Collecting triton~=3.8.0 (from torch==2.14.1)
+  Downloading triton-3.8.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (978 bytes)
+Collecting nvidia-cublas==13.1.1.3.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cublas-13.1.1.3-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-nvrtc==13.0.88.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cuda_nvrtc-13.0.88-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cuda-runtime==13.0.96.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cuda_runtime-13.0.96-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cufft==12.0.0.61.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cufft-12.0.0.61-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvjitlink<14,>=13.0.88 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_nvjitlink-13.5.79-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (968 bytes)
+Collecting nvidia-cufile==1.15.1.6.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cufile-1.15.1.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cuda-cupti==13.0.85.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cuda_cupti-13.0.85-py3-none-manylinux_2_25_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-curand==10.4.0.35.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_curand-10.4.0.35-py3-none-manylinux_2_27_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cusolver==12.0.4.66.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cusolver-12.0.4.66-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cusparse==12.6.3.3.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvtx==13.0.85.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.1)
+  Downloading nvidia_nvtx-13.0.85-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl.metadata (1.8 kB)
+Collecting einops (from fla-core==0.6.0->flash-linear-attention==0.6.0)
+  Downloading einops-0.8.2-py3-none-any.whl.metadata (13 kB)
+Collecting cuda-pathfinder>=1.4.2 (from cuda-bindings<14,>=13.0.3->torch==2.14.1)
+  Downloading cuda_pathfinder-1.9.1-py3-none-any.whl.metadata (1.9 kB)
+Collecting click<9.0.0,>=8.4.2 (from huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting hf-xet<2.0.0,>=1.8.0 (from huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpx2<3,>=2.0.0 (from huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+Collecting anyio>=4.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting httpcore2==2.18.1 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+Collecting idna>=3.18 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Collecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.20.2)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting psutil (from accelerate)
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.14.1)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.14.1)
+  Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting pydantic>=2.5.3 (from typer->transformers==5.20.2)
+  Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting shellingham>=1.3.0 (from typer->transformers==5.20.2)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=13.8.0 (from typer->transformers==5.20.2)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer->transformers==5.20.2)
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.5.3->typer->transformers==5.20.2)
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.5.3->typer->transformers==5.20.2)
+  Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+Collecting typing-inspection>=0.4.4 (from pydantic>=2.5.3->typer->transformers==5.20.2)
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers==5.20.2)
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.8.0->typer->transformers==5.20.2)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers==5.20.2)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading flash_linear_attention-0.6.0-py3-none-any.whl (403 kB)
+Downloading transformers-5.20.2-py3-none-any.whl (12.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 1.2 GB/s  0:00:00
+Downloading torch-2.14.1-cp312-cp312-manylinux_2_28_x86_64.whl (554.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 554.6/554.6 MB 1.5 GB/s  0:00:00
+Downloading cuda_toolkit-13.0.3.0-py2.py3-none-any.whl (2.5 kB)
+Downloading fla_core-0.6.0-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 1.1 GB/s  0:00:00
+Downloading nvidia_cudnn_cu13-9.24.0.43-py3-none-manylinux_2_27_x86_64.whl (553.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 553.1/553.1 MB 1.2 GB/s  0:00:00
+Downloading nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl (170.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 170.1/170.1 MB 1.1 GB/s  0:00:00
+Downloading nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl (216.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 216.0/216.0 MB 1.1 GB/s  0:00:00
+Downloading nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (60.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.4/60.4 MB 1.2 GB/s  0:00:00
+Downloading cuda_bindings-13.5.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (8.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 772.2 MB/s  0:00:00
+Downloading huggingface_hub-2.6.0-py3-none-any.whl (867 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 867.1/867.1 kB 877.0 MB/s  0:00:00
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 1.7 GB/s  0:00:00
+Downloading httpx2-2.18.1-py3-none-any.whl (99 kB)
+Downloading httpcore2-2.18.1-py3-none-any.whl (87 kB)
+Downloading nvidia_cublas-13.1.1.3-py3-none-manylinux_2_27_x86_64.whl (423.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 423.1/423.1 MB 1.2 GB/s  0:00:00
+Downloading nvidia_cuda_cupti-13.0.85-py3-none-manylinux_2_25_x86_64.whl (10.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.7/10.7 MB 832.2 MB/s  0:00:00
+Downloading nvidia_cuda_nvrtc-13.0.88-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (90.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.2/90.2 MB 1.2 GB/s  0:00:00
+Downloading nvidia_cuda_runtime-13.0.96-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 708.6 MB/s  0:00:00
+Downloading nvidia_cufft-12.0.0.61-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (214.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 214.1/214.1 MB 1.3 GB/s  0:00:00
+Downloading nvidia_cufile-1.15.1.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 496.3 MB/s  0:00:00
+Downloading nvidia_curand-10.4.0.35-py3-none-manylinux_2_27_x86_64.whl (59.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.5/59.5 MB 1.1 GB/s  0:00:00
+Downloading nvidia_cusolver-12.0.4.66-py3-none-manylinux_2_27_x86_64.whl (200.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 200.9/200.9 MB 1.1 GB/s  0:00:00
+Downloading nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (145.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 145.9/145.9 MB 1.0 GB/s  0:00:00
+Downloading nvidia_nvjitlink-13.5.79-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (47.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 47.3/47.3 MB 1.0 GB/s  0:00:00
+Downloading nvidia_nvtx-13.0.85-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (148 kB)
+Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 1.2 GB/s  0:00:00
+Downloading triton-3.8.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (248.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 248.0/248.0 MB 1.2 GB/s  0:00:00
+Downloading accelerate-1.16.0-py3-none-any.whl (389 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 1.1 GB/s  0:00:00
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading cuda_pathfinder-1.9.1-py3-none-any.whl (63 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading idna-3.21-py3-none-any.whl (69 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 765.2 MB/s  0:00:00
+Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 906.5 MB/s  0:00:00
+Downloading regex-2026.12.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (823 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 823.7/823.7 kB 968.9 MB/s  0:00:00
+Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 1.0 GB/s  0:00:00
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 832.3 MB/s  0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 726.4 MB/s  0:00:00
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading einops-0.8.2-py3-none-any.whl (65 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 1.0 GB/s  0:00:00
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 1.2 GB/s  0:00:00
+Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Installing collected packages: nvidia-nvjitlink, nvidia-cusparselt-cu13, mpmath, cuda-toolkit, typing-extensions, truststore, triton, tqdm, sympy, shellingham, setuptools, safetensors, regex, pyyaml, pygments, psutil, nvidia-nvtx, nvidia-nvshmem-cu13, nvidia-nccl-cu13, nvidia-cusparse, nvidia-curand, nvidia-cufile, nvidia-cufft, nvidia-cuda-runtime, nvidia-cuda-nvrtc, nvidia-cuda-cupti, numpy, networkx, mdurl, MarkupSafe, idna, hf-xet, h11, fsspec, filelock, einops, cuda-pathfinder, click, annotated-types, annotated-doc, typing-inspection, pydantic-core, nvidia-cublas, markdown-it-py, jinja2, httpcore2, fla-core, cuda-bindings, anyio, rich, pydantic, nvidia-cusolver, nvidia-cudnn-cu13, httpx2, typer, huggingface-hub, torch, tokenizers, transformers, accelerate, flash-linear-attention
+
+Successfully installed MarkupSafe-3.0.4 accelerate-1.16.0 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 cuda-bindings-13.5.1 cuda-pathfinder-1.9.1 cuda-toolkit-13.0.3.0 einops-0.8.2 filelock-4.4.1 fla-core-0.6.0 flash-linear-attention-0.6.0 fsspec-2026.9.0 h11-0.16.0 hf-xet-1.8.2 httpcore2-2.18.1 httpx2-2.18.1 huggingface-hub-2.6.0 idna-3.21 jinja2-3.1.6 markdown-it-py-4.3.0 mdurl-0.1.2 mpmath-1.3.0 networkx-3.7 numpy-2.5.5 nvidia-cublas-13.1.1.3 nvidia-cuda-cupti-13.0.85 nvidia-cuda-nvrtc-13.0.88 nvidia-cuda-runtime-13.0.96 nvidia-cudnn-cu13-9.24.0.43 nvidia-cufft-12.0.0.61 nvidia-cufile-1.15.1.6 nvidia-curand-10.4.0.35 nvidia-cusolver-12.0.4.66 nvidia-cusparse-12.6.3.3 nvidia-cusparselt-cu13-0.8.1 nvidia-nccl-cu13-2.30.7 nvidia-nvjitlink-13.5.79 nvidia-nvshmem-cu13-3.4.5 nvidia-nvtx-13.0.85 psutil-7.2.2 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyyaml-6.0.4 regex-2026.12.8 rich-15.0.0 safetensors-0.8.0 setuptools-84.2.1 shellingham-1.5.4 sympy-1.14.0 tokenizers-0.23.3 torch-2.14.1 tqdm-4.70.1 transformers-5.20.2 triton-3.8.0 truststore-0.10.5 typer-0.29.3 typing-extensions-4.16.0 typing-inspection-0.4.5
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 6.08s
+
+Built image im-Knk4LX5zrNMTQKxAq9B8qX in 59.74s
+
+
+Building image im-0ZA7anGesYF73gJim5Mdvg
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_XET_HIGH_PERFORMANCE=1
+Saving image...
+Image saved, took 822.42ms
+
+Built image im-0ZA7anGesYF73gJim5Mdvg in 1.96s
+
+
+✓ Created objects.
+├── ✓ Uploaded /home/nipuna/code/dense-moe/scripts/modal_mtp_hidden.py
+└── ✓ Created Function hidden.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1ALoading weights:   0%|          | 0/851 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/851 [00:02<29:41,  2.10s/it]
+[1ALoading weights:   1%|          | 10/851 [00:02<02:16,  6.16it/s]
+[1ALoading weights:   2%|▏         | 15/851 [00:02<01:32,  9.00it/s]
+[1ALoading weights:   3%|▎         | 25/851 [00:02<00:46, 17.62it/s]
+[1ALoading weights:   4%|▎         | 31/851 [00:02<00:40, 20.21it/s]
+[1ALoading weights:   5%|▍         | 41/851 [00:02<00:27, 29.03it/s]
+[1ALoading weights:   6%|▌         | 47/851 [00:03<00:30, 26.40it/s]
+[1ALoading weights:   6%|▌         | 52/851 [00:03<00:26, 29.62it/s]
+[1ALoading weights:   7%|▋         | 61/851 [00:03<00:20, 37.72it/s]
+[1ALoading weights:   8%|▊         | 67/851 [00:03<00:23, 32.81it/s]
+[1ALoading weights:   9%|▉         | 80/851 [00:03<00:16, 47.69it/s]
+[1ALoading weights:  10%|█         | 87/851 [00:03<00:16, 46.32it/s]
+[1ALoading weights:  11%|█         | 94/851 [00:04<00:16, 46.65it/s]
+[1ALoading weights:  12%|█▏        | 100/851 [00:04<00:20, 35.98it/s]
+[1ALoading weights:  12%|█▏        | 105/851 [00:04<00:19, 37.84it/s]
+[1ALoading weights:  13%|█▎        | 114/851 [00:04<00:15, 48.05it/s]
+[1ALoading weights:  14%|█▍        | 120/851 [00:04<00:18, 39.35it/s]
+[1ALoading weights:  16%|█▌        | 133/851 [00:04<00:14, 50.99it/s]
+[1ALoading weights:  16%|█▋        | 139/851 [00:05<00:15, 46.19it/s]
+[1ALoading weights:  17%|█▋        | 147/851 [00:05<00:16, 41.54it/s]
+[1ALoading weights:  18%|█▊        | 152/851 [00:05<00:16, 41.40it/s]
+[1ALoading weights:  18%|█▊        | 157/851 [00:05<00:18, 38.27it/s]
+[1ALoading weights:  20%|█▉        | 166/851 [00:05<00:15, 43.34it/s]
+[1ALoading weights:  20%|██        | 173/851 [00:05<00:14, 46.75it/s]
+[1ALoading weights:  21%|██        | 179/851 [00:06<00:13, 49.46it/s]
+[1ALoading weights:  22%|██▏       | 186/851 [00:06<00:12, 51.32it/s]
+[1ALoading weights:  23%|██▎       | 192/851 [00:06<00:13, 47.79it/s]
+[1ALoading weights:  24%|██▎       | 200/851 [00:06<00:13, 48.96it/s]
+[1ALoading weights:  24%|██▍       | 205/851 [00:06<00:16, 38.80it/s]
+[1ALoading weights:  25%|██▍       | 210/851 [00:06<00:16, 38.15it/s]
+[1ALoading weights:  26%|██▌       | 221/851 [00:06<00:12, 49.25it/s]
+[1ALoading weights:  27%|██▋       | 227/851 [00:07<00:15, 40.21it/s]
+[1ALoading weights:  28%|██▊       | 237/851 [00:07<00:11, 51.89it/s]
+[1ALoading weights:  29%|██▊       | 244/851 [00:07<00:12, 47.11it/s]
+[1ALoading weights:  29%|██▉       | 251/851 [00:07<00:11, 50.23it/s]
+[1ALoading weights:  30%|███       | 257/851 [00:07<00:14, 40.69it/s]
+[1ALoading weights:  31%|███       | 262/851 [00:08<00:16, 34.93it/s]
+[1ALoading weights:  32%|███▏      | 274/851 [00:08<00:11, 48.74it/s]
+[1ALoading weights:  33%|███▎      | 280/851 [00:08<00:14, 40.29it/s]
+[1ALoading weights:  34%|███▍      | 292/851 [00:08<00:10, 50.87it/s]
+[1ALoading weights:  35%|███▌      | 298/851 [00:08<00:11, 48.35it/s]
+[1ALoading weights:  36%|███▌      | 304/851 [00:08<00:11, 49.25it/s]
+[1ALoading weights:  36%|███▋      | 310/851 [00:09<00:13, 39.57it/s]
+[1ALoading weights:  37%|███▋      | 315/851 [00:09<00:15, 34.53it/s]
+[1ALoading weights:  38%|███▊      | 326/851 [00:09<00:11, 45.70it/s]
+[1ALoading weights:  39%|███▉      | 332/851 [00:09<00:12, 40.50it/s]
+[1ALoading weights:  40%|████      | 342/851 [00:09<00:10, 50.65it/s]
+[1ALoading weights:  41%|████      | 348/851 [00:09<00:11, 43.90it/s]
+[1ALoading weights:  42%|████▏     | 358/851 [00:09<00:08, 54.90it/s]
+[1ALoading weights:  43%|████▎     | 365/851 [00:10<00:13, 34.90it/s]
+[1ALoading weights:  45%|████▍     | 380/851 [00:10<00:09, 49.03it/s]
+[1ALoading weights:  45%|████▌     | 387/851 [00:10<00:10, 43.53it/s]
+[1ALoading weights:  46%|████▋     | 395/851 [00:10<00:09, 49.30it/s]
+[1ALoading weights:  47%|████▋     | 402/851 [00:11<00:10, 44.07it/s]
+[1ALoading weights:  48%|████▊     | 412/851 [00:11<00:08, 51.99it/s]
+[1ALoading weights:  49%|████▉     | 419/851 [00:11<00:11, 37.49it/s]
+[1ALoading weights:  51%|█████     | 430/851 [00:11<00:09, 44.74it/s]
+[1ALoading weights:  51%|█████▏    | 438/851 [00:11<00:08, 46.65it/s]
+[1ALoading weights:  53%|█████▎    | 447/851 [00:12<00:08, 49.96it/s]
+[1ALoading weights:  53%|█████▎    | 453/851 [00:12<00:09, 41.79it/s]
+[1ALoading weights:  54%|█████▍    | 463/851 [00:12<00:07, 51.62it/s]
+[1ALoading weights:  55%|█████▌    | 470/851 [00:12<00:09, 41.29it/s]
+[1ALoading weights:  56%|█████▌    | 476/851 [00:12<00:09, 39.49it/s]
+[1ALoading weights:  57%|█████▋    | 486/851 [00:12<00:07, 48.95it/s]
+[1ALoading weights:  58%|█████▊    | 492/851 [00:13<00:08, 40.49it/s]
+[1ALoading weights:  59%|█████▉    | 500/851 [00:13<00:07, 46.29it/s]
+[1ALoading weights:  59%|█████▉    | 506/851 [00:13<00:08, 42.02it/s]
+[1ALoading weights:  60%|██████    | 513/851 [00:13<00:07, 46.29it/s]
+[1ALoading weights:  61%|██████    | 519/851 [00:13<00:08, 38.62it/s]
+[1ALoading weights:  62%|██████▏   | 524/851 [00:13<00:08, 40.13it/s]
+[1ALoading weights:  62%|██████▏   | 529/851 [00:14<00:08, 37.54it/s]
+[1ALoading weights:  64%|██████▍   | 543/851 [00:14<00:05, 55.98it/s]
+[1ALoading weights:  65%|██████▍   | 550/851 [00:14<00:05, 52.09it/s]
+[1ALoading weights:  65%|██████▌   | 557/851 [00:14<00:05, 52.89it/s]
+[1ALoading weights:  66%|██████▌   | 563/851 [00:14<00:07, 41.03it/s]
+[1ALoading weights:  67%|██████▋   | 571/851 [00:14<00:07, 39.12it/s]
+[1ALoading weights:  68%|██████▊   | 577/851 [00:15<00:06, 41.50it/s]
+[1ALoading weights:  68%|██████▊   | 582/851 [00:15<00:06, 39.63it/s]
+[1ALoading weights:  70%|██████▉   | 594/851 [00:15<00:04, 54.79it/s]
+[1ALoading weights:  71%|███████   | 601/851 [00:15<00:05, 48.16it/s]
+[1ALoading weights:  72%|███████▏  | 610/851 [00:15<00:05, 45.93it/s]
+[1ALoading weights:  73%|███████▎  | 617/851 [00:15<00:04, 48.15it/s]
+[1ALoading weights:  73%|███████▎  | 624/851 [00:16<00:05, 39.23it/s]
+[1ALoading weights:  74%|███████▍  | 630/851 [00:16<00:05, 37.69it/s]
+[1ALoading weights:  76%|███████▌  | 645/851 [00:16<00:03, 52.60it/s]
+[1ALoading weights:  76%|███████▋  | 651/851 [00:16<00:04, 43.51it/s]
+[1ALoading weights:  78%|███████▊  | 662/851 [00:16<00:03, 55.45it/s]
+[1ALoading weights:  79%|███████▊  | 669/851 [00:16<00:03, 49.84it/s]
+[1ALoading weights:  79%|███████▉  | 675/851 [00:17<00:03, 50.33it/s]
+[1ALoading weights:  80%|████████  | 681/851 [00:17<00:04, 40.05it/s]
+[1ALoading weights:  81%|████████  | 686/851 [00:17<00:04, 35.58it/s]
+[1ALoading weights:  82%|████████▏ | 696/851 [00:17<00:03, 42.53it/s]
+[1ALoading weights:  83%|████████▎ | 703/851 [00:17<00:03, 43.83it/s]
+[1ALoading weights:  84%|████████▎ | 711/851 [00:17<00:02, 49.42it/s]
+[1ALoading weights:  84%|████████▍ | 717/851 [00:18<00:03, 41.09it/s]
+[1ALoading weights:  85%|████████▍ | 723/851 [00:18<00:02, 43.83it/s]
+[1ALoading weights:  86%|████████▌ | 731/851 [00:18<00:02, 40.21it/s]
+[1ALoading weights:  86%|████████▋ | 736/851 [00:18<00:02, 41.49it/s]
+[1ALoading weights:  87%|████████▋ | 743/851 [00:18<00:02, 44.63it/s]
+[1ALoading weights:  88%|████████▊ | 753/851 [00:18<00:01, 56.42it/s]
+[1ALoading weights:  89%|████████▉ | 760/851 [00:19<00:01, 50.08it/s]
+[1ALoading weights:  90%|█████████ | 766/851 [00:19<00:01, 49.34it/s]
+[1ALoading weights:  91%|█████████ | 772/851 [00:19<00:01, 42.51it/s]
+[1ALoading weights:  92%|█████████▏| 782/851 [00:19<00:01, 54.46it/s]
+[1ALoading weights:  93%|█████████▎| 789/851 [00:19<00:01, 34.10it/s]
+[1ALoading weights:  94%|█████████▍| 804/851 [00:19<00:00, 49.54it/s]
+[1ALoading weights:  95%|█████████▌| 811/851 [00:20<00:00, 42.12it/s]
+[1ALoading weights:  97%|█████████▋| 822/851 [00:20<00:00, 51.28it/s]
+[1ALoading weights:  97%|█████████▋| 829/851 [00:20<00:00, 49.97it/s]
+[1ALoading weights:  98%|█████████▊| 836/851 [00:20<00:00, 49.39it/s]
+[1ALoading weights:  99%|█████████▉| 842/851 [00:20<00:00, 39.14it/s]
+[1ALoading weights: 100%|█████████▉| 847/851 [00:21<00:00, 40.99it/s]
+[1ALoading weights: 100%|██████████| 851/851 [00:21<00:00, 40.40it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+0/20 seqs, 1029 tokens, 64 s
+{'seqs': 20, 'tokens': 16328, 'load_s': 27, 'total_s': 80} checks -> /home/nipuna/code/dense-moe/cache/mtp/seqs_smoke.bin.checks.pkl
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-KTbCr6yetHusJ8mbsi8MQg

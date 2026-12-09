@@ -544,3 +544,27 @@ per layer after a 256-token dense prefill, fixed for the 255 scored tokens; KLD 
   bytes (~6% of decode bytes) at IQ4_XS's quality. Q8_0 -> IQ4_XS removes 46% for +0.017.
 - Per-token neuron oracle re-run as anchor: 0.0109 at 50%, 0.0013 at 75% (F5: 0.0103 / 0.0013).
 
+
+## F21. Chain-tuning Qwen3.8-27B's MTP head: no held-out gain for any kind of text (2026-12-09)
+
+Full report: `docs/mtp_chaintune.md`. 3807 of the 27B's own answers (2.0M tokens, six kinds of
+text), BF16 hidden states and top-20 targets from Modal; the GGUF's MTP block (425M params,
+97.5% top-1 parity with llama.cpp) trained on chained draft steps 1-5; 236 held-out sequences.
+Expected acceptance (P_target of the head's top token) at draft positions 1 and 5:
+
+| Kind | Stock pos. 1 / 5 | Soft targets pos. 1 / 5 | Hard targets pos. 1 / 5 |
+|---|---|---|---|
+| chat | 0.747 / 0.533 | 0.741 / 0.529 | 0.743 / 0.527 |
+| code | 0.917 / 0.809 | 0.915 / 0.788 | 0.913 / 0.782 |
+| agent | 0.936 / 0.877 | 0.931 / 0.842 | 0.927 / 0.847 |
+| all six | 0.788 / 0.602 | 0.783 / 0.594 | 0.784 / 0.592 |
+
+- Every objective (soft, hard, tau 0.25) lowers held-out CE (position 5: 2.34 -> 1.90) without
+  raising acceptance: the gain is calibration, and drafts are argmax.
+- At lr 1e-4 the head gains 3-8 points on its own training sequences and loses 1-3 held-out:
+  the pipeline learns, and what it learns from 2M tokens does not generalize.
+- Qwen trains this head multi-step already (Qwen3-Next post). The Qwen4-35B-A3B chain-tune
+  result does not carry over to this dense head.
+- In llama.cpp (Q8_0, draft 5), the stock head keeps ~0.93 conditional acceptance on agent
+  turns at every position but loses most of the chain on prose, instructions and C++ (at least
+  3 accepted: .32-.36 at temperature 0).
