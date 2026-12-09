@@ -1,0 +1,28 @@
+0/596 1s
+100/596 44s
+200/596 78s
+300/596 92s
+400/596 106s
+500/596 122s
+all|both 126338 chain [1.89, 2.52] tree d5 n12 2.8975 rank<=2 at depth1 0.896
+all|t0 22245 chain [2.05, 2.76] tree d5 n12 3.1138 rank<=2 at depth1 0.932
+all|t1 104093 chain [1.86, 2.47] tree d5 n12 2.8512 rank<=2 at depth1 0.888
+agent|both 2393 chain [2.66, 4.14] tree d5 n12 4.3778 rank<=2 at depth1 0.985
+agent|t0 758 chain [2.74, 4.27] tree d5 n12 4.4987 rank<=2 at depth1 0.993
+agent|t1 1635 chain [2.63, 4.08] tree d5 n12 4.3217 rank<=2 at depth1 0.982
+chat|both 77084 chain [1.7, 2.15] tree d5 n12 2.5411 rank<=2 at depth1 0.87
+chat|t0 15525 chain [1.9, 2.44] tree d5 n12 2.8039 rank<=2 at depth1 0.917
+chat|t1 61559 chain [1.65, 2.08] tree d5 n12 2.4749 rank<=2 at depth1 0.858
+code|both 14981 chain [2.49, 3.7] tree d5 n12 4.0291 rank<=2 at depth1 0.976
+code|t0 1606 chain [2.67, 4.06] tree d5 n12 4.3406 rank<=2 at depth1 0.991
+code|t1 13375 chain [2.47, 3.65] tree d5 n12 3.9917 rank<=2 at depth1 0.974
+instruction|both 21103 chain [1.77, 2.26] tree d5 n12 2.7013 rank<=2 at depth1 0.887
+instruction|t0 2053 chain [1.9, 2.45] tree d5 n12 2.8456 rank<=2 at depth1 0.921
+instruction|t1 19050 chain [1.75, 2.24] tree d5 n12 2.6858 rank<=2 at depth1 0.883
+json|both 2163 chain [2.13, 3.03] tree d5 n12 3.4087 rank<=2 at depth1 0.927
+json|t0 421 chain [2.42, 3.56] tree d5 n12 3.8694 rank<=2 at depth1 0.969
+json|t1 1742 chain [2.06, 2.91] tree d5 n12 3.2974 rank<=2 at depth1 0.917
+math|both 8614 chain [2.57, 3.84] tree d5 n12 4.1547 rank<=2 at depth1 0.982
+math|t0 1882 chain [2.61, 3.86] tree d5 n12 4.2019 rank<=2 at depth1 0.989
+math|t1 6732 chain [2.56, 3.83] tree d5 n12 4.1416 rank<=2 at depth1 0.98
+-> /home/nipuna/code/dense-moe/experiments/results/mtp_tree/estimate.json 153s

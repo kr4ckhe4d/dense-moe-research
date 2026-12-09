@@ -1,0 +1,7709 @@
+{
+ "depth": 6,
+ "rmax": 4,
+ "starts_train": 144963,
+ "starts_held": 126338,
+ "groups": {
+  "all|both": {
+   "starts": 126338,
+   "chain": {
+    "1": 0.8091,
+    "2": 1.4259,
+    "3": 1.8903,
+    "4": 2.2454,
+    "5": 2.5233,
+    "6": 2.7427
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.8091,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.4259,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.8903,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.9774,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.0468,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.1015,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.194,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.2597,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.3078,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.3739,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.4163,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.4448,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.4725,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.8091,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.4259,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.8903,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.2454,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.3325,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.402,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.5071,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.5852,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.6499,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.7578,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.8263,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.8817,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.9527,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.8091,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.4259,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.8903,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.2454,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.5233,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.6104,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.7344,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.827,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.8975,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 3.0116,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 3.1042,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.1755,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.2812,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.8091,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.4259,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.8903,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.2454,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.5233,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.7427,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.8992,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 3.0043,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 3.0824,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 3.1998,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.3013,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.3806,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.5072,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.8091,
+     0.7284,
+     0.676,
+     0.6395,
+     0.6118,
+     0.5904
+    ],
+    "2": [
+     0.8962,
+     0.8213,
+     0.7709,
+     0.7359,
+     0.7083,
+     0.6875
+    ],
+    "3": [
+     0.9274,
+     0.8596,
+     0.8124,
+     0.7787,
+     0.7523,
+     0.7318
+    ],
+    "4": [
+     0.9439,
+     0.8816,
+     0.8371,
+     0.8045,
+     0.7793,
+     0.7587
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ]
+  },
+  "all|t0": {
+   "starts": 22245,
+   "chain": {
+    "1": 0.8622,
+    "2": 1.5381,
+    "3": 2.0521,
+    "4": 2.4481,
+    "5": 2.7611,
+    "6": 3.0122
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.8622,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.5381,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.0521,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.1223,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.1933,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.2389,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.3367,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.389,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.4392,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.4953,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.5301,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.5555,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.5806,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.8622,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.5381,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.0521,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.4481,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.5184,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.5893,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.6898,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.7713,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.8343,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.9306,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.9984,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.0479,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.1109,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.8622,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.5381,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.0521,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.4481,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.7611,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.8313,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.9479,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 3.0457,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 3.1138,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 3.2238,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 3.3175,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.3824,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.4838,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.8622,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.5381,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.0521,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.4481,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.7611,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 3.0122,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 3.1534,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 3.2539,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 3.3354,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 3.4521,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.5483,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.6277,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.7476,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.8622,
+     0.7606,
+     0.6993,
+     0.6599,
+     0.6303,
+     0.6094
+    ],
+    "2": [
+     0.9324,
+     0.8475,
+     0.7922,
+     0.7528,
+     0.7222,
+     0.6998
+    ],
+    "3": [
+     0.9552,
+     0.8837,
+     0.8318,
+     0.7953,
+     0.7659,
+     0.7433
+    ],
+    "4": [
+     0.9672,
+     0.9018,
+     0.8542,
+     0.8188,
+     0.7906,
+     0.7693
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ]
+  },
+  "all|t1": {
+   "starts": 104093,
+   "chain": {
+    "1": 0.7978,
+    "2": 1.402,
+    "3": 1.8557,
+    "4": 2.2021,
+    "5": 2.4725,
+    "6": 2.6851
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.7978,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.402,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.8557,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.9464,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.0156,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.0721,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.1635,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.232,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.2797,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.3479,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.392,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.4212,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.4494,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.7978,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.402,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.8557,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.2021,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.2928,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.3619,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.4681,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.5454,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.6105,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.7209,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.7895,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.8462,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.9189,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.7978,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.402,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.8557,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.2021,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.4725,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.5631,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.6888,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.7802,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.8512,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 2.9663,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 3.0586,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.1312,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.2379,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.7978,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.402,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.8557,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.2021,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.4725,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.6851,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.8449,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 2.951,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 3.0283,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 3.1459,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.2485,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.3278,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.4558,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.7978,
+     0.7215,
+     0.671,
+     0.6351,
+     0.6079,
+     0.5863
+    ],
+    "2": [
+     0.8884,
+     0.8157,
+     0.7664,
+     0.7323,
+     0.7053,
+     0.6849
+    ],
+    "3": [
+     0.9214,
+     0.8544,
+     0.8083,
+     0.7752,
+     0.7494,
+     0.7294
+    ],
+    "4": [
+     0.9389,
+     0.8773,
+     0.8334,
+     0.8015,
+     0.7768,
+     0.7564
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ]
+  },
+  "agent|both": {
+   "starts": 2393,
+   "chain": {
+    "1": 0.9503,
+    "2": 1.8366,
+    "3": 2.6623,
+    "4": 3.4304,
+    "5": 4.1383,
+    "6": 4.7923
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.9503,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.8366,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.6623,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.6975,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.7376,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.7714,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.8312,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.8629,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.8776,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.8968,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.9143,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.929,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.9382,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.9503,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.8366,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.6623,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.4304,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.4655,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.5056,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.5708,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.6331,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.6816,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.7438,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.7702,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.7881,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.8224,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.9503,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.8366,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.6623,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.4304,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 4.1383,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 4.1734,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 4.2474,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 4.3071,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.3778,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.4781,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.5558,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.5888,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.6318,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.9503,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.8366,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.6623,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.4304,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 4.1383,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.7923,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.8675,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.9327,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.995,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 5.1132,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 5.2098,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 5.2883,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 5.3748,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.9503,
+     0.9235,
+     0.9097,
+     0.8976,
+     0.8784,
+     0.87
+    ],
+    "2": [
+     0.9854,
+     0.9699,
+     0.9574,
+     0.9507,
+     0.9411,
+     0.9323
+    ],
+    "3": [
+     0.9912,
+     0.9808,
+     0.972,
+     0.9674,
+     0.9599,
+     0.9486
+    ],
+    "4": [
+     0.9958,
+     0.9883,
+     0.9816,
+     0.9753,
+     0.9699,
+     0.9595
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ]
+   ]
+  },
+  "agent|t0": {
+   "starts": 758,
+   "chain": {
+    "1": 0.967,
+    "2": 1.876,
+    "3": 2.7401,
+    "4": 3.5356,
+    "5": 4.2718,
+    "6": 4.9499
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.967,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.876,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.7401,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.7665,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.8074,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.8377,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.8879,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.9116,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.9169,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.9314,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.9406,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.9525,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.9617,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.967,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.876,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.7401,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.5356,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.562,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.6029,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.6623,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.7256,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.7652,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.814,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.8351,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.8483,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.8694,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.967,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.876,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.7401,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.5356,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 4.2718,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 4.2982,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 4.3694,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 4.4195,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.4987,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.5937,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.6623,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.6847,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.7164,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.967,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.876,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.7401,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.5356,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 4.2718,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.9499,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 5.0172,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 5.0765,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 5.1398,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 5.2573,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 5.347,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 5.4261,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 5.4987,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.967,
+     0.9354,
+     0.9301,
+     0.8984,
+     0.8931,
+     0.8799
+    ],
+    "2": [
+     0.9934,
+     0.9802,
+     0.9763,
+     0.9591,
+     0.9525,
+     0.9393
+    ],
+    "3": [
+     0.996,
+     0.9881,
+     0.9855,
+     0.9749,
+     0.971,
+     0.9591
+    ],
+    "4": [
+     0.9987,
+     0.9908,
+     0.9908,
+     0.9828,
+     0.9763,
+     0.9683
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ]
+   ]
+  },
+  "agent|t1": {
+   "starts": 1635,
+   "chain": {
+    "1": 0.9425,
+    "2": 1.8183,
+    "3": 2.6263,
+    "4": 3.3817,
+    "5": 4.0765,
+    "6": 4.7193
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.9425,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.8183,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.6263,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.6654,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.7052,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.7407,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.8049,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.8404,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.8593,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.8807,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.9021,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.918,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.9272,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.9425,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.8183,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.6263,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.3817,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.4208,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.4606,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.5284,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.5902,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.6428,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.7113,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.7401,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.7602,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.8006,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.9425,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.8183,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.6263,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.3817,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 4.0765,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 4.1156,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 4.1908,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 4.255,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.3217,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.4245,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.5064,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.5443,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.5927,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.9425,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.8183,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.6263,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.3817,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 4.0765,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.7193,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.7982,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.8661,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.9278,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 5.0465,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 5.1462,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 5.2245,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 5.3174,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.9425,
+     0.918,
+     0.9003,
+     0.8972,
+     0.8716,
+     0.8654
+    ],
+    "2": [
+     0.9817,
+     0.9651,
+     0.9486,
+     0.9468,
+     0.9358,
+     0.9291
+    ],
+    "3": [
+     0.989,
+     0.9774,
+     0.9657,
+     0.9639,
+     0.9547,
+     0.9437
+    ],
+    "4": [
+     0.9945,
+     0.9872,
+     0.9774,
+     0.9719,
+     0.967,
+     0.9554
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ]
+   ]
+  },
+  "chat|both": {
+   "starts": 77084,
+   "chain": {
+    "1": 0.7743,
+    "2": 1.3238,
+    "3": 1.7011,
+    "4": 1.965,
+    "5": 2.1544,
+    "6": 2.2919
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.7743,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.3238,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.7011,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.7969,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 1.8696,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 1.9265,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.0166,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.0878,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.1409,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.2158,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.2631,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.2932,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.3238,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.7743,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.3238,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.7011,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 1.965,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.0608,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.1335,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.2397,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.3175,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.3826,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.4871,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.5655,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.621,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.696,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.7743,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.3238,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.7011,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 1.965,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.1544,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.2502,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.3798,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.47,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.5411,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 2.6546,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 2.7373,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 2.809,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 2.9143,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.7743,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.3238,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.7011,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 1.965,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.1544,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.2919,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.4604,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 2.5666,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 2.6444,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 2.7676,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 2.8548,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 2.9301,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.0437,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.7743,
+     0.676,
+     0.6147,
+     0.5743,
+     0.544,
+     0.5224
+    ],
+    "2": [
+     0.8701,
+     0.7763,
+     0.7151,
+     0.674,
+     0.6432,
+     0.6206
+    ],
+    "3": [
+     0.9071,
+     0.8203,
+     0.7617,
+     0.7213,
+     0.6911,
+     0.668
+    ],
+    "4": [
+     0.9267,
+     0.8461,
+     0.7905,
+     0.7509,
+     0.7219,
+     0.698
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ]
+  },
+  "chat|t0": {
+   "starts": 15525,
+   "chain": {
+    "1": 0.8375,
+    "2": 1.4591,
+    "3": 1.8973,
+    "4": 2.2096,
+    "5": 2.4394,
+    "6": 2.6128
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.8375,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.4591,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.8973,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.9768,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.0538,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.1034,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.2029,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.2617,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.3176,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.3816,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.4222,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.4506,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.4802,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.8375,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.4591,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.8973,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.2096,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.2891,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.3662,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.471,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.5429,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.61,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.723,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.7874,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.8438,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.9163,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.8375,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.4591,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.8973,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.2096,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.4394,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.519,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.6456,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.7451,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.8039,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 2.9288,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 3.0084,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.0797,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.1809,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.8375,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.4591,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.8973,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.2096,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.4394,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.6128,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.7694,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 2.8742,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 2.9461,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 3.0761,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.1639,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.2346,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.3554,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.8375,
+     0.7183,
+     0.6474,
+     0.6028,
+     0.572,
+     0.5503
+    ],
+    "2": [
+     0.917,
+     0.8145,
+     0.7472,
+     0.7012,
+     0.6675,
+     0.6444
+    ],
+    "3": [
+     0.9447,
+     0.8565,
+     0.7921,
+     0.7497,
+     0.7156,
+     0.6924
+    ],
+    "4": [
+     0.9589,
+     0.8781,
+     0.8189,
+     0.777,
+     0.7443,
+     0.7208
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ]
+  },
+  "chat|t1": {
+   "starts": 61559,
+   "chain": {
+    "1": 0.7584,
+    "2": 1.2896,
+    "3": 1.6516,
+    "4": 1.9033,
+    "5": 2.0825,
+    "6": 2.211
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.7584,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.2896,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.6516,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.7515,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 1.8232,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 1.8818,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 1.9697,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.0439,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.0963,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.174,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.223,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.2534,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.2843,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.7584,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.2896,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.6516,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 1.9033,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.0032,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.0749,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.1813,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.2607,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.3253,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.4276,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.5095,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.5648,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.6404,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.7584,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.2896,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.6516,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 1.9033,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.0825,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.1824,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.3127,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.4006,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.4749,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 2.5854,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 2.669,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 2.7407,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 2.847,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.7584,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.2896,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.6516,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 1.9033,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.0825,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.211,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.3825,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 2.489,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 2.5683,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 2.6898,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 2.7769,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 2.8533,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 2.965,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.7584,
+     0.6654,
+     0.6064,
+     0.5671,
+     0.537,
+     0.5153
+    ],
+    "2": [
+     0.8583,
+     0.7666,
+     0.707,
+     0.6671,
+     0.6371,
+     0.6146
+    ],
+    "3": [
+     0.8976,
+     0.8111,
+     0.754,
+     0.7142,
+     0.6849,
+     0.6618
+    ],
+    "4": [
+     0.9186,
+     0.838,
+     0.7833,
+     0.7443,
+     0.7162,
+     0.6923
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ]
+  },
+  "code|both": {
+   "starts": 14981,
+   "chain": {
+    "1": 0.9226,
+    "2": 1.7548,
+    "3": 2.492,
+    "4": 3.1364,
+    "5": 3.6984,
+    "6": 4.1791
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.9226,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.7548,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.492,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.5447,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.5982,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.651,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.7315,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.7803,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.8071,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.8427,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.8669,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.8839,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.8974,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.9226,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.7548,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.492,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.1364,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.189,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.2425,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.3448,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.4255,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.4972,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.5866,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.6369,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.6688,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.7162,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.9226,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.7548,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.492,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.1364,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 3.6984,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 3.751,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 3.8574,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 3.9484,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.0291,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.1703,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.2743,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.3336,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.4133,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.9226,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.7548,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.492,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.1364,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 3.6984,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.1791,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.2852,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.3876,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.4692,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 4.629,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 4.755,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 4.8618,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 4.9922,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.9226,
+     0.8893,
+     0.8594,
+     0.8353,
+     0.816,
+     0.791
+    ],
+    "2": [
+     0.9755,
+     0.9517,
+     0.9334,
+     0.9151,
+     0.8995,
+     0.8825
+    ],
+    "3": [
+     0.9877,
+     0.9709,
+     0.9566,
+     0.9432,
+     0.9295,
+     0.9167
+    ],
+    "4": [
+     0.9927,
+     0.9798,
+     0.9686,
+     0.956,
+     0.9429,
+     0.9326
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "code|t0": {
+   "starts": 1606,
+   "chain": {
+    "1": 0.962,
+    "2": 1.858,
+    "3": 2.6675,
+    "4": 3.3979,
+    "5": 4.0635,
+    "6": 4.6538
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.962,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.858,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.6675,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.7098,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.764,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.7927,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.8481,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.8773,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.8973,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.9197,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.9346,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.9433,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.9471,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.962,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.858,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.6675,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.3979,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.4402,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.4944,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.566,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.6413,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.6874,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.7453,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.7839,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.8039,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.835,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.962,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.858,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.6675,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.3979,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 4.0635,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 4.1059,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 4.1887,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 4.2653,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.3406,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.4533,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.5199,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.5635,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.6196,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.962,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.858,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.6675,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.3979,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 4.0635,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.6538,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.7503,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.8219,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.8879,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 5.0274,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 5.1289,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 5.2204,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 5.3132,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.962,
+     0.9265,
+     0.8885,
+     0.8724,
+     0.8587,
+     0.8319
+    ],
+    "2": [
+     0.9907,
+     0.9714,
+     0.9564,
+     0.9359,
+     0.9228,
+     0.906
+    ],
+    "3": [
+     0.9975,
+     0.9813,
+     0.9707,
+     0.9564,
+     0.9446,
+     0.929
+    ],
+    "4": [
+     0.9988,
+     0.9869,
+     0.9795,
+     0.9664,
+     0.9545,
+     0.9465
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "code|t1": {
+   "starts": 13375,
+   "chain": {
+    "1": 0.9179,
+    "2": 1.7424,
+    "3": 2.471,
+    "4": 3.105,
+    "5": 3.6545,
+    "6": 4.1221
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.9179,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.7424,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.471,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.5249,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.5782,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.634,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.7175,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.7687,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.7963,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.8335,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.8588,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.8768,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.8914,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.9179,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.7424,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.471,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.105,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.1589,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.2123,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.3183,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.3996,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.4744,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.5676,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.6192,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.6526,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.7019,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.9179,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.7424,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.471,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.105,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 3.6545,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 3.7084,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 3.8176,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 3.9104,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 3.9917,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.1364,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.2449,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.3059,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.3886,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.9179,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.7424,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.471,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.105,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 3.6545,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.1221,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.2294,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.3354,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.4189,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 4.5812,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 4.7101,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 4.8188,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 4.9536,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.9179,
+     0.8849,
+     0.8559,
+     0.8309,
+     0.8109,
+     0.7861
+    ],
+    "2": [
+     0.9737,
+     0.9494,
+     0.9306,
+     0.9126,
+     0.8967,
+     0.8797
+    ],
+    "3": [
+     0.9865,
+     0.9696,
+     0.9549,
+     0.9416,
+     0.9277,
+     0.9152
+    ],
+    "4": [
+     0.992,
+     0.9789,
+     0.9673,
+     0.9548,
+     0.9415,
+     0.9309
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "instruction|both": {
+   "starts": 21103,
+   "chain": {
+    "1": 0.7814,
+    "2": 1.3539,
+    "3": 1.7653,
+    "4": 2.0563,
+    "5": 2.2647,
+    "6": 2.4158
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.7814,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.3539,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.7653,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.8705,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 1.9513,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.0197,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.1235,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.2019,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.2557,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.3338,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.3841,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.4213,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.4575,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.7814,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.3539,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.7653,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.0563,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.1616,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.2423,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.3655,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.4568,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.5312,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.6507,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.7328,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.7932,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.8794,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.7814,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.3539,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.7653,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.0563,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.2647,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.37,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.5192,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.6229,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.7013,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 2.8321,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 2.9285,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.0095,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.1308,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.7814,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.3539,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.7653,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.0563,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.2647,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.4158,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.6018,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 2.725,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 2.8162,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 2.9528,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.0575,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.1408,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.2748,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.7814,
+     0.7045,
+     0.6531,
+     0.6133,
+     0.5858,
+     0.5639
+    ],
+    "2": [
+     0.8867,
+     0.8132,
+     0.7613,
+     0.7239,
+     0.6922,
+     0.6718
+    ],
+    "3": [
+     0.9228,
+     0.8571,
+     0.8092,
+     0.7729,
+     0.7431,
+     0.72
+    ],
+    "4": [
+     0.9425,
+     0.8829,
+     0.836,
+     0.8031,
+     0.7741,
+     0.751
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3
+    ]
+   ]
+  },
+  "instruction|t0": {
+   "starts": 2053,
+   "chain": {
+    "1": 0.8329,
+    "2": 1.4515,
+    "3": 1.9016,
+    "4": 2.2221,
+    "5": 2.4481,
+    "6": 2.6064
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.8329,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.4515,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.9016,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.9898,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.0682,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.1286,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.2323,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.2991,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.3595,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.4272,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.4661,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.4939,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.5241,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.8329,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.4515,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.9016,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.2221,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.3103,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.3887,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.5056,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.5923,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.6527,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.7745,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.849,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.9118,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.9873,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.8329,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.4515,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.9016,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.2221,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.4481,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.5363,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.6751,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.7789,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.8456,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 2.9786,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 3.0682,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.1456,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.2611,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.8329,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.4515,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.9016,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.2221,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.4481,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.6064,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.773,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 2.8899,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 2.9766,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 3.1067,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.2124,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.2908,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.4311,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.8329,
+     0.7253,
+     0.6707,
+     0.6259,
+     0.5874,
+     0.5748
+    ],
+    "2": [
+     0.9211,
+     0.8242,
+     0.7696,
+     0.7287,
+     0.6946,
+     0.6663
+    ],
+    "3": [
+     0.9484,
+     0.867,
+     0.8198,
+     0.7808,
+     0.7487,
+     0.7112
+    ],
+    "4": [
+     0.9615,
+     0.8875,
+     0.8441,
+     0.8061,
+     0.7745,
+     0.7438
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3
+    ]
+   ]
+  },
+  "instruction|t1": {
+   "starts": 19050,
+   "chain": {
+    "1": 0.7759,
+    "2": 1.3434,
+    "3": 1.7506,
+    "4": 2.0385,
+    "5": 2.245,
+    "6": 2.3953
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.7759,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.3434,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 1.7506,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 1.8577,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 1.9387,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.008,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.1118,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.1914,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.2445,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.3237,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.3753,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.4134,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.4503,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.7759,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.3434,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 1.7506,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.0385,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.1456,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.2266,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.3504,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.4422,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.5181,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 2.6374,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 2.7203,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 2.7804,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 2.8678,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.7759,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.3434,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 1.7506,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.0385,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.245,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.3521,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 2.5024,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 2.6061,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 2.6858,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 2.8163,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 2.9135,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 2.9948,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.1168,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.7759,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.3434,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 1.7506,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.0385,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.245,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 2.3953,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 2.5834,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 2.7072,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 2.799,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 2.9362,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.0408,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.1247,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 3.258,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.7759,
+     0.7023,
+     0.6512,
+     0.6119,
+     0.5856,
+     0.5628
+    ],
+    "2": [
+     0.8829,
+     0.8121,
+     0.7604,
+     0.7234,
+     0.6919,
+     0.6724
+    ],
+    "3": [
+     0.9201,
+     0.856,
+     0.808,
+     0.772,
+     0.7425,
+     0.7209
+    ],
+    "4": [
+     0.9405,
+     0.8824,
+     0.8351,
+     0.8027,
+     0.774,
+     0.7518
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3
+    ]
+   ]
+  },
+  "json|both": {
+   "starts": 2163,
+   "chain": {
+    "1": 0.8521,
+    "2": 1.5506,
+    "3": 2.1327,
+    "4": 2.6214,
+    "5": 3.0342,
+    "6": 3.3773
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.8521,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.5506,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.1327,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.208,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.2783,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.3324,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.4276,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.4822,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.522,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.5761,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.6066,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.632,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.6574,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.8521,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.5506,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.1327,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.6214,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.6967,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.767,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.8719,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.9607,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.0245,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.1271,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.1808,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.227,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.2825,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.8521,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.5506,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.1327,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.6214,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 3.0342,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 3.1096,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 3.2339,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 3.3292,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 3.4087,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 3.5201,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 3.6343,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.7009,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.7855,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.8521,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.5506,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.1327,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.6214,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 3.0342,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 3.3773,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 3.5229,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 3.6278,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 3.7166,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 3.8433,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.9589,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 4.055,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 4.1859,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.8521,
+     0.7906,
+     0.7564,
+     0.7245,
+     0.699,
+     0.6833
+    ],
+    "2": [
+     0.9274,
+     0.877,
+     0.8442,
+     0.8183,
+     0.7957,
+     0.7748
+    ],
+    "3": [
+     0.9533,
+     0.9089,
+     0.877,
+     0.8521,
+     0.834,
+     0.8165
+    ],
+    "4": [
+     0.9653,
+     0.9237,
+     0.896,
+     0.871,
+     0.8548,
+     0.8377
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "json|t0": {
+   "starts": 421,
+   "chain": {
+    "1": 0.9192,
+    "2": 1.7245,
+    "3": 2.4228,
+    "4": 3.0333,
+    "5": 3.5558,
+    "6": 3.9929
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.9192,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.7245,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.4228,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.4727,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.5297,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.5843,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.6508,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.6841,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.7221,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.753,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.7672,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.7862,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.8029,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.9192,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.7245,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.4228,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.0333,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.0831,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.1401,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.228,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.3112,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.3729,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.4513,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.4846,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.5226,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.5606,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.9192,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.7245,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.4228,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.0333,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 3.5558,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 3.6057,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 3.7173,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 3.8005,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 3.8694,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 3.9715,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.0879,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.152,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.2233,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.9192,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.7245,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.4228,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.0333,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 3.5558,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 3.9929,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.0998,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.1876,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.2708,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 4.3895,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 4.5154,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 4.62,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 4.7625,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.9192,
+     0.8599,
+     0.8195,
+     0.7933,
+     0.7791,
+     0.7601
+    ],
+    "2": [
+     0.9691,
+     0.9264,
+     0.9026,
+     0.8836,
+     0.8694,
+     0.8456
+    ],
+    "3": [
+     0.9762,
+     0.9525,
+     0.924,
+     0.9074,
+     0.9097,
+     0.8812
+    ],
+    "4": [
+     0.9834,
+     0.9549,
+     0.9359,
+     0.9169,
+     0.9169,
+     0.9026
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "json|t1": {
+   "starts": 1742,
+   "chain": {
+    "1": 0.8358,
+    "2": 1.5086,
+    "3": 2.0626,
+    "4": 2.5218,
+    "5": 2.9082,
+    "6": 3.2285
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.8358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.5086,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.0626,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.1441,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.2176,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.2715,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.3737,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.4334,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.4736,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.5333,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.5677,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.5947,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.6223,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.8358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.5086,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.0626,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 2.5218,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 2.6033,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 2.6768,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 2.7859,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 2.876,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 2.9403,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.0488,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.1073,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.1556,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.2153,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.8358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.5086,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.0626,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 2.5218,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 2.9082,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 2.9897,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 3.1171,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 3.2153,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 3.2974,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 3.411,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 3.5247,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 3.5918,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 3.6797,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.8358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.5086,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.0626,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 2.5218,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 2.9082,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 3.2285,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 3.3835,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 3.4925,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 3.5827,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 3.7113,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 3.8243,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 3.9185,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 4.0465,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.8358,
+     0.7738,
+     0.7411,
+     0.7078,
+     0.6797,
+     0.6648
+    ],
+    "2": [
+     0.9173,
+     0.8651,
+     0.8301,
+     0.8025,
+     0.7778,
+     0.7577
+    ],
+    "3": [
+     0.9478,
+     0.8984,
+     0.8657,
+     0.8387,
+     0.8157,
+     0.8008
+    ],
+    "4": [
+     0.961,
+     0.9162,
+     0.8863,
+     0.8599,
+     0.8398,
+     0.822
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "math|both": {
+   "starts": 8614,
+   "chain": {
+    "1": 0.9407,
+    "2": 1.7996,
+    "3": 2.5683,
+    "4": 3.2453,
+    "5": 3.8371,
+    "6": 4.3506
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.9407,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.7996,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.5683,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.6176,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.6673,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.7087,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.7834,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.8254,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.8487,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.881,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.8997,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.9147,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.9244,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.9407,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.7996,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.5683,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.2453,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.2946,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.3443,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.4373,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.5189,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.5847,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.6614,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.7081,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.7372,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.7754,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.9407,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.7996,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.5683,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.2453,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 3.8371,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 3.8865,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 3.9877,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 4.0731,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.1547,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.2924,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.3825,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.4404,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.5142,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.9407,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.7996,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.5683,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.2453,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 3.8371,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.3506,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.4496,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.5426,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.6276,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 4.7795,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 4.91,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 5.0104,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 5.1293,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.9407,
+     0.9063,
+     0.8766,
+     0.8529,
+     0.8312,
+     0.814
+    ],
+    "2": [
+     0.9821,
+     0.9618,
+     0.9415,
+     0.9278,
+     0.9101,
+     0.8959
+    ],
+    "3": [
+     0.9912,
+     0.9779,
+     0.9635,
+     0.9495,
+     0.9357,
+     0.9292
+    ],
+    "4": [
+     0.9961,
+     0.9849,
+     0.9733,
+     0.9609,
+     0.9488,
+     0.9421
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "math|t0": {
+   "starts": 1882,
+   "chain": {
+    "1": 0.958,
+    "2": 1.8337,
+    "3": 2.6079,
+    "4": 3.2832,
+    "5": 3.8587,
+    "6": 4.3491
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.958,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.8337,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.6079,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.6605,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.7205,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.7519,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.8252,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.8629,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.8831,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.9139,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.9293,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.9453,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.9543,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.958,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.8337,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.6079,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.2832,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.3358,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.3959,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.4851,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.5781,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.6424,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.7094,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.7609,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.7906,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.8273,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.958,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.8337,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.6079,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.2832,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 3.8587,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 3.9113,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 4.0292,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 4.1089,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.2019,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.3486,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.4346,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.4899,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.5685,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.958,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.8337,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.6079,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.2832,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 3.8587,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.3491,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.4617,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.551,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.644,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 4.8039,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 4.9474,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 5.0478,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 5.1732,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.958,
+     0.9139,
+     0.8778,
+     0.8603,
+     0.8236,
+     0.8023
+    ],
+    "2": [
+     0.9894,
+     0.9687,
+     0.949,
+     0.9368,
+     0.907,
+     0.8879
+    ],
+    "3": [
+     0.9926,
+     0.9857,
+     0.9708,
+     0.9522,
+     0.9325,
+     0.9214
+    ],
+    "4": [
+     0.9984,
+     0.9926,
+     0.9766,
+     0.9639,
+     0.9479,
+     0.9362
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  "math|t1": {
+   "starts": 6732,
+   "chain": {
+    "1": 0.9358,
+    "2": 1.7901,
+    "3": 2.5572,
+    "4": 3.2347,
+    "5": 3.8311,
+    "6": 4.351
+   },
+   "trees": {
+    "d3_n1": {
+     "accepted": 0.9358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d3_n2": {
+     "accepted": 1.7901,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d3_n3": {
+     "accepted": 2.5572,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d3_n4": {
+     "accepted": 2.6056,
+     "depth": 3,
+     "nodes": 4
+    },
+    "d3_n5": {
+     "accepted": 2.6524,
+     "depth": 3,
+     "nodes": 5
+    },
+    "d3_n6": {
+     "accepted": 2.6967,
+     "depth": 3,
+     "nodes": 6
+    },
+    "d3_n8": {
+     "accepted": 2.7717,
+     "depth": 3,
+     "nodes": 8
+    },
+    "d3_n10": {
+     "accepted": 2.8149,
+     "depth": 3,
+     "nodes": 10
+    },
+    "d3_n12": {
+     "accepted": 2.8391,
+     "depth": 3,
+     "nodes": 12
+    },
+    "d3_n16": {
+     "accepted": 2.8718,
+     "depth": 3,
+     "nodes": 16
+    },
+    "d3_n20": {
+     "accepted": 2.8914,
+     "depth": 3,
+     "nodes": 20
+    },
+    "d3_n24": {
+     "accepted": 2.9061,
+     "depth": 3,
+     "nodes": 24
+    },
+    "d3_n32": {
+     "accepted": 2.9161,
+     "depth": 3,
+     "nodes": 32
+    },
+    "d4_n1": {
+     "accepted": 0.9358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d4_n2": {
+     "accepted": 1.7901,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d4_n3": {
+     "accepted": 2.5572,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d4_n4": {
+     "accepted": 3.2347,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d4_n5": {
+     "accepted": 3.2831,
+     "depth": 4,
+     "nodes": 5
+    },
+    "d4_n6": {
+     "accepted": 3.3299,
+     "depth": 4,
+     "nodes": 6
+    },
+    "d4_n8": {
+     "accepted": 3.4239,
+     "depth": 4,
+     "nodes": 8
+    },
+    "d4_n10": {
+     "accepted": 3.5024,
+     "depth": 4,
+     "nodes": 10
+    },
+    "d4_n12": {
+     "accepted": 3.5686,
+     "depth": 4,
+     "nodes": 12
+    },
+    "d4_n16": {
+     "accepted": 3.648,
+     "depth": 4,
+     "nodes": 16
+    },
+    "d4_n20": {
+     "accepted": 3.6934,
+     "depth": 4,
+     "nodes": 20
+    },
+    "d4_n24": {
+     "accepted": 3.7222,
+     "depth": 4,
+     "nodes": 24
+    },
+    "d4_n32": {
+     "accepted": 3.7608,
+     "depth": 4,
+     "nodes": 32
+    },
+    "d5_n1": {
+     "accepted": 0.9358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d5_n2": {
+     "accepted": 1.7901,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d5_n3": {
+     "accepted": 2.5572,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d5_n4": {
+     "accepted": 3.2347,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d5_n5": {
+     "accepted": 3.8311,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d5_n6": {
+     "accepted": 3.8795,
+     "depth": 5,
+     "nodes": 6
+    },
+    "d5_n8": {
+     "accepted": 3.9761,
+     "depth": 5,
+     "nodes": 8
+    },
+    "d5_n10": {
+     "accepted": 4.0631,
+     "depth": 5,
+     "nodes": 10
+    },
+    "d5_n12": {
+     "accepted": 4.1416,
+     "depth": 5,
+     "nodes": 12
+    },
+    "d5_n16": {
+     "accepted": 4.2767,
+     "depth": 5,
+     "nodes": 16
+    },
+    "d5_n20": {
+     "accepted": 4.3679,
+     "depth": 5,
+     "nodes": 20
+    },
+    "d5_n24": {
+     "accepted": 4.4266,
+     "depth": 5,
+     "nodes": 24
+    },
+    "d5_n32": {
+     "accepted": 4.499,
+     "depth": 5,
+     "nodes": 32
+    },
+    "d6_n1": {
+     "accepted": 0.9358,
+     "depth": 1,
+     "nodes": 1
+    },
+    "d6_n2": {
+     "accepted": 1.7901,
+     "depth": 2,
+     "nodes": 2
+    },
+    "d6_n3": {
+     "accepted": 2.5572,
+     "depth": 3,
+     "nodes": 3
+    },
+    "d6_n4": {
+     "accepted": 3.2347,
+     "depth": 4,
+     "nodes": 4
+    },
+    "d6_n5": {
+     "accepted": 3.8311,
+     "depth": 5,
+     "nodes": 5
+    },
+    "d6_n6": {
+     "accepted": 4.351,
+     "depth": 6,
+     "nodes": 6
+    },
+    "d6_n8": {
+     "accepted": 4.4462,
+     "depth": 6,
+     "nodes": 8
+    },
+    "d6_n10": {
+     "accepted": 4.5403,
+     "depth": 6,
+     "nodes": 10
+    },
+    "d6_n12": {
+     "accepted": 4.623,
+     "depth": 6,
+     "nodes": 12
+    },
+    "d6_n16": {
+     "accepted": 4.7727,
+     "depth": 6,
+     "nodes": 16
+    },
+    "d6_n20": {
+     "accepted": 4.8996,
+     "depth": 6,
+     "nodes": 20
+    },
+    "d6_n24": {
+     "accepted": 5.0,
+     "depth": 6,
+     "nodes": 24
+    },
+    "d6_n32": {
+     "accepted": 5.1171,
+     "depth": 6,
+     "nodes": 32
+    }
+   },
+   "true_in_topk_by_depth": {
+    "1": [
+     0.9358,
+     0.9042,
+     0.8763,
+     0.8509,
+     0.8333,
+     0.8173
+    ],
+    "2": [
+     0.9801,
+     0.9599,
+     0.9394,
+     0.9253,
+     0.911,
+     0.8981
+    ],
+    "3": [
+     0.9908,
+     0.9758,
+     0.9615,
+     0.9488,
+     0.9366,
+     0.9314
+    ],
+    "4": [
+     0.9954,
+     0.9828,
+     0.9724,
+     0.96,
+     0.949,
+     0.9437
+    ]
+   },
+   "example_tree_d5_n12": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ]
+  }
+ }
+}

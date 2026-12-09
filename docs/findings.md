@@ -568,3 +568,27 @@ Expected acceptance (P_target of the head's top token) at draft positions 1 and 
 - In llama.cpp (Q8_0, draft 5), the stock head keeps ~0.93 conditional acceptance on agent
   turns at every position but loses most of the chain on prose, instructions and C++ (at least
   3 accepted: .32-.36 at temperature 0).
+
+## F22. Draft trees from the MTP head: more tokens per step, 0-5% faster on RDNA4 (2026-12-09)
+
+Full report: `docs/mtp_tree.md`. Exact offline acceptance from the rank of the real token in the
+stock head's distribution, 6 draft steps teacher-forced, 126,338 held-out answer positions (checked:
+chain of 5 on agent text 4.14 accepted per step offline and in llama.cpp). Verify time from
+`llama-bench -p N -d 2048`; step = verify(1 + nodes) + depth x 3.6 ms.
+
+| Kind | Chain 5 accepted | Tree d5, 12 nodes accepted | Best chain tok/s | Best tree tok/s |
+|---|---|---|---|---|
+| chat | 2.15 | 2.54 | 43.2 | 44.7 |
+| instruction | 2.26 | 2.70 | 44.7 | 46.4 |
+| code | 3.70 | 4.03 | 66.9 | 66.9 |
+| agent | 4.14 | 4.38 | 74.9 | 74.9 |
+
+(tok/s: Q8_0 over both cards, stock llama.cpp, predicted.)
+
+- Verify costs about the same up to 8 tokens, then steps up at 9, 17 and 33. A 12-node tree
+  adds 12-14% tokens per step on free text and 10-12% verify time.
+- Best tree vs best chain: +3-5% on chat and instructions, 0% on agent, code, math and JSON, on
+  all four setups (Q8_0 two cards, UD-Q6_K_XL on the R9700; stock and the RDNA fork). Upper
+  bound: no tree mask or per-node DeltaNet state included.
+- Prior art: TreeFlash (ggml-org/llama.cpp PR 33583, draft) verifies trees on a hybrid
+  Nemotron-H target with per-node recurrent snapshots, CPU and CUDA only.

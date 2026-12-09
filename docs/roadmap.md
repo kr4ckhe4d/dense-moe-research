@@ -74,6 +74,10 @@ Done (`docs/depth.md`, F10):
   text with soft, hard or sharpened targets; the head overfits its training answers instead.
   Qwen already trains it multi-step. Free text keeps its short draft chains with this head.
 
+- **Draft trees from the MTP head** (`docs/mtp_tree.md`, F22): +12-14% tokens per verify step on
+  chat and instructions with 12 nodes, but verify time steps up past 8 tokens on these cards, so
+  the best tree is 0-5% faster than the best chain (0% on agent text and code). Not built.
+
 **Next (2026-11-12):** use the trial presets under a real agent harness for a working session,
 then the MoE presets and 256K under the tensor split. Thinking on was not tested with
 the fork or the tensor split.

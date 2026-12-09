@@ -1,0 +1,461 @@
+{
+ "t_draft_ms": 3.6,
+ "setups": {
+  "q8-2card-stock": {
+   "all": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 48.4,
+     "tok_step": 3.74,
+     "ms": 77.4
+    },
+    "best_tree": {
+     "depth": 5,
+     "nodes": 6,
+     "tok_s": 48.9,
+     "tok_step": 3.61,
+     "ms": 73.8
+    },
+    "gain": 0.012
+   },
+   "agent": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 74.9,
+     "tok_step": 5.79,
+     "ms": 77.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 74.9,
+     "tok_step": 5.79,
+     "ms": 77.4
+    },
+    "gain": 0.0
+   },
+   "chat": {
+    "best_chain": {
+     "depth": 5,
+     "tok_s": 43.2,
+     "tok_step": 3.15,
+     "ms": 73.1
+    },
+    "best_tree": {
+     "depth": 4,
+     "nodes": 6,
+     "tok_s": 44.7,
+     "tok_step": 3.13,
+     "ms": 70.2
+    },
+    "gain": 0.034
+   },
+   "code": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 66.9,
+     "tok_step": 5.18,
+     "ms": 77.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 66.9,
+     "tok_step": 5.18,
+     "ms": 77.4
+    },
+    "gain": 0.0
+   },
+   "instruction": {
+    "best_chain": {
+     "depth": 5,
+     "tok_s": 44.7,
+     "tok_step": 3.26,
+     "ms": 73.1
+    },
+    "best_tree": {
+     "depth": 5,
+     "nodes": 12,
+     "tok_s": 46.4,
+     "tok_step": 3.7,
+     "ms": 79.8
+    },
+    "gain": 0.038
+   },
+   "json": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 56.6,
+     "tok_step": 4.38,
+     "ms": 77.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 56.6,
+     "tok_step": 4.38,
+     "ms": 77.4
+    },
+    "gain": 0.0
+   },
+   "math": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 69.2,
+     "tok_step": 5.35,
+     "ms": 77.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 69.2,
+     "tok_step": 5.35,
+     "ms": 77.4
+    },
+    "gain": 0.0
+   }
+  },
+  "q8-2card-fork": {
+   "all": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 49.1,
+     "tok_step": 3.74,
+     "ms": 76.2
+    },
+    "best_tree": {
+     "depth": 5,
+     "nodes": 6,
+     "tok_s": 49.7,
+     "tok_step": 3.61,
+     "ms": 72.6
+    },
+    "gain": 0.012
+   },
+   "agent": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 76.0,
+     "tok_step": 5.79,
+     "ms": 76.2
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 76.0,
+     "tok_step": 5.79,
+     "ms": 76.2
+    },
+    "gain": 0.0
+   },
+   "chat": {
+    "best_chain": {
+     "depth": 5,
+     "tok_s": 43.8,
+     "tok_step": 3.15,
+     "ms": 72.0
+    },
+    "best_tree": {
+     "depth": 4,
+     "nodes": 6,
+     "tok_s": 45.4,
+     "tok_step": 3.13,
+     "ms": 69.0
+    },
+    "gain": 0.036
+   },
+   "code": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 68.0,
+     "tok_step": 5.18,
+     "ms": 76.2
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 68.0,
+     "tok_step": 5.18,
+     "ms": 76.2
+    },
+    "gain": 0.0
+   },
+   "instruction": {
+    "best_chain": {
+     "depth": 5,
+     "tok_s": 45.3,
+     "tok_step": 3.26,
+     "ms": 72.0
+    },
+    "best_tree": {
+     "depth": 5,
+     "nodes": 12,
+     "tok_s": 47.0,
+     "tok_step": 3.7,
+     "ms": 78.7
+    },
+    "gain": 0.037
+   },
+   "json": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 57.4,
+     "tok_step": 4.38,
+     "ms": 76.2
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 57.4,
+     "tok_step": 4.38,
+     "ms": 76.2
+    },
+    "gain": 0.0
+   },
+   "math": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 70.2,
+     "tok_step": 5.35,
+     "ms": 76.2
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 70.2,
+     "tok_step": 5.35,
+     "ms": 76.2
+    },
+    "gain": 0.0
+   }
+  },
+  "q6-r9700-stock": {
+   "all": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 51.9,
+     "tok_step": 3.74,
+     "ms": 72.1
+    },
+    "best_tree": {
+     "depth": 5,
+     "nodes": 12,
+     "tok_s": 53.0,
+     "tok_step": 3.9,
+     "ms": 73.6
+    },
+    "gain": 0.021
+   },
+   "agent": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 80.3,
+     "tok_step": 5.79,
+     "ms": 72.1
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 80.3,
+     "tok_step": 5.79,
+     "ms": 72.1
+    },
+    "gain": 0.0
+   },
+   "chat": {
+    "best_chain": {
+     "depth": 5,
+     "tok_s": 46.4,
+     "tok_step": 3.15,
+     "ms": 68.1
+    },
+    "best_tree": {
+     "depth": 4,
+     "nodes": 12,
+     "tok_s": 48.3,
+     "tok_step": 3.38,
+     "ms": 70.0
+    },
+    "gain": 0.042
+   },
+   "code": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 71.8,
+     "tok_step": 5.18,
+     "ms": 72.1
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 71.8,
+     "tok_step": 5.18,
+     "ms": 72.1
+    },
+    "gain": 0.0
+   },
+   "instruction": {
+    "best_chain": {
+     "depth": 5,
+     "tok_s": 48.0,
+     "tok_step": 3.26,
+     "ms": 68.1
+    },
+    "best_tree": {
+     "depth": 4,
+     "nodes": 12,
+     "tok_s": 50.4,
+     "tok_step": 3.53,
+     "ms": 70.0
+    },
+    "gain": 0.052
+   },
+   "json": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 60.7,
+     "tok_step": 4.38,
+     "ms": 72.1
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 12,
+     "tok_s": 61.1,
+     "tok_step": 4.72,
+     "ms": 77.2
+    },
+    "gain": 0.007
+   },
+   "math": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 74.2,
+     "tok_step": 5.35,
+     "ms": 72.1
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 74.2,
+     "tok_step": 5.35,
+     "ms": 72.1
+    },
+    "gain": 0.0
+   }
+  },
+  "q6-r9700-fork": {
+   "all": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 53.9,
+     "tok_step": 3.74,
+     "ms": 69.4
+    },
+    "best_tree": {
+     "depth": 5,
+     "nodes": 6,
+     "tok_s": 54.9,
+     "tok_step": 3.61,
+     "ms": 65.8
+    },
+    "gain": 0.017
+   },
+   "agent": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 83.4,
+     "tok_step": 5.79,
+     "ms": 69.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 83.4,
+     "tok_step": 5.79,
+     "ms": 69.4
+    },
+    "gain": 0.0
+   },
+   "chat": {
+    "best_chain": {
+     "depth": 4,
+     "tok_s": 49.0,
+     "tok_step": 2.96,
+     "ms": 60.5
+    },
+    "best_tree": {
+     "depth": 4,
+     "nodes": 6,
+     "tok_s": 50.4,
+     "tok_step": 3.13,
+     "ms": 62.2
+    },
+    "gain": 0.028
+   },
+   "code": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 74.6,
+     "tok_step": 5.18,
+     "ms": 69.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 74.6,
+     "tok_step": 5.18,
+     "ms": 69.4
+    },
+    "gain": 0.0
+   },
+   "instruction": {
+    "best_chain": {
+     "depth": 4,
+     "tok_s": 50.5,
+     "tok_step": 3.06,
+     "ms": 60.5
+    },
+    "best_tree": {
+     "depth": 4,
+     "nodes": 6,
+     "tok_s": 52.1,
+     "tok_step": 3.24,
+     "ms": 62.2
+    },
+    "gain": 0.031
+   },
+   "json": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 63.1,
+     "tok_step": 4.38,
+     "ms": 69.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 63.1,
+     "tok_step": 4.38,
+     "ms": 69.4
+    },
+    "gain": 0.0
+   },
+   "math": {
+    "best_chain": {
+     "depth": 6,
+     "tok_s": 77.1,
+     "tok_step": 5.35,
+     "ms": 69.4
+    },
+    "best_tree": {
+     "depth": 6,
+     "nodes": 6,
+     "tok_s": 77.1,
+     "tok_step": 5.35,
+     "ms": 69.4
+    },
+    "gain": 0.0
+   }
+  }
+ }
+}
