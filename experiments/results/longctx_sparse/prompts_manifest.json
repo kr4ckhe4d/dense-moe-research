@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "code-32k",
+  "kind": "code",
+  "target_len": 32000,
+  "context_len": 31878,
+  "questions": [
+   {
+    "qid": "explain",
+    "qkind": "task",
+    "text": "Explain in detail what the last three functions in the code above do, including how they interact with the rest of the file and any edge cases they handle.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 41
+   },
+   {
+    "qid": "outline",
+    "qkind": "task",
+    "text": "Give an outline of all the code above: list its main structs, classes and functions in the order they appear, with one line on what each does.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 40
+   }
+  ]
+ },
+ {
+  "id": "prose-32k",
+  "kind": "prose",
+  "target_len": 32000,
+  "context_len": 31888,
+  "questions": [
+   {
+    "qid": "summary",
+    "qkind": "task",
+    "text": "Summarize the story above chapter by chapter, one sentence per chapter.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 24
+   },
+   {
+    "qid": "characters",
+    "qkind": "task",
+    "text": "Which characters appear in the first chapter of the text above, and what has become of each of them by the end of the text?",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 36
+   }
+  ]
+ },
+ {
+  "id": "agent-32k",
+  "kind": "agent",
+  "target_len": 32000,
+  "n_tool_calls": 5,
+  "context_len": 31408,
+  "questions": [
+   {
+    "qid": "patch",
+    "qkind": "task",
+    "text": "Stop reading files now. Based on what you have read, explain how a rejected draft is rolled back for the linear-attention layers, point to the responsible code with file paths and line numbers, and write the patch that fixes the problem.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 57
+   }
+  ]
+ },
+ {
+  "id": "probe-code-32k",
+  "kind": "probe-code",
+  "target_len": 32000,
+  "needles": [
+   [
+    0.05,
+    "One of the special magic numbers for hollow-gazebo is: 6249615."
+   ],
+   [
+    0.08332819405058271,
+    "VAR IUXXF = 51885"
+   ],
+   [
+    0.16999999999999998,
+    "One of the special magic numbers for grand-dune is: 9961844."
+   ],
+   [
+    0.25550491973383693,
+    "VAR MBQMV = VAR IUXXF"
+   ],
+   [
+    0.29,
+    "One of the special magic numbers for jolly-beacon is: 4380111."
+   ],
+   [
+    0.41,
+    "One of the special magic numbers for fuzzy-prairie is: 3337780."
+   ],
+   [
+    0.47565965849962566,
+    "VAR HSUZT = VAR MBQMV"
+   ],
+   [
+    0.48350301007442625,
+    "VAR VTDBR = VAR HSUZT"
+   ],
+   [
+    0.5081480288497131,
+    "One of the special magic numbers for icy-island is: 8263934."
+   ],
+   [
+    0.53,
+    "One of the special magic numbers for frozen-falcon is: 6518759."
+   ],
+   [
+    0.582982644986181,
+    "One of the special magic numbers for icy-island is: 5516405."
+   ],
+   [
+    0.6013828092726275,
+    "One of the special magic numbers for icy-island is: 5297012."
+   ],
+   [
+    0.6237747591368322,
+    "VAR MKRKU = VAR VTDBR"
+   ],
+   [
+    0.65,
+    "One of the special magic numbers for hollow-prairie is: 8222041."
+   ],
+   [
+    0.7361231013733335,
+    "One of the special magic numbers for icy-island is: 3670949."
+   ],
+   [
+    0.77,
+    "One of the special magic numbers for jolly-anchor is: 7301240."
+   ],
+   [
+    0.89,
+    "One of the special magic numbers for quiet-island is: 5216025."
+   ]
+  ],
+  "context_len": 31862,
+  "questions": [
+   {
+    "qid": "niah0",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6249615"
+    ],
+    "text": "What is the special magic number for hollow-gazebo mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah1",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "9961844"
+    ],
+    "text": "What is the special magic number for grand-dune mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah2",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "4380111"
+    ],
+    "text": "What is the special magic number for jolly-beacon mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah3",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3337780"
+    ],
+    "text": "What is the special magic number for fuzzy-prairie mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah4",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6518759"
+    ],
+    "text": "What is the special magic number for frozen-falcon mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah5",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "8222041"
+    ],
+    "text": "What is the special magic number for hollow-prairie mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah6",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "7301240"
+    ],
+    "text": "What is the special magic number for jolly-anchor mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah7",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "5216025"
+    ],
+    "text": "What is the special magic number for quiet-island mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "mv",
+    "qkind": "mv",
+    "max_new": 64,
+    "expect": [
+     "8263934",
+     "5516405",
+     "5297012",
+     "3670949"
+    ],
+    "text": "What are all the special magic numbers for icy-island mentioned in the provided text? Answer with the numbers only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 36
+   },
+   {
+    "qid": "vt",
+    "qkind": "vt",
+    "max_new": 64,
+    "expect": [
+     "IUXXF",
+     "MBQMV",
+     "HSUZT",
+     "VTDBR",
+     "MKRKU"
+    ],
+    "text": "Find all variables that are assigned the value 51885 in the text above, directly or through a chain of other variables. Answer with the variable names only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 48
+   }
+  ]
+ },
+ {
+  "id": "probe-prose-32k",
+  "kind": "probe-prose",
+  "target_len": 32000,
+  "needles": [
+   [
+    0.05,
+    "One of the special magic numbers for humble-ember is: 4416158."
+   ],
+   [
+    0.12727014625999922,
+    "One of the special magic numbers for golden-orchard is: 3041894."
+   ],
+   [
+    0.16999999999999998,
+    "One of the special magic numbers for rusty-island is: 6972846."
+   ],
+   [
+    0.21462602179584367,
+    "One of the special magic numbers for golden-orchard is: 3792410."
+   ],
+   [
+    0.29,
+    "One of the special magic numbers for eager-kettle is: 3623837."
+   ],
+   [
+    0.3835440287794838,
+    "One of the special magic numbers for golden-orchard is: 3694809."
+   ],
+   [
+    0.41,
+    "One of the special magic numbers for silent-marble is: 1494424."
+   ],
+   [
+    0.41471697343009734,
+    "VAR UMNRT = 42579"
+   ],
+   [
+    0.53,
+    "One of the special magic numbers for silent-walrus is: 1545245."
+   ],
+   [
+    0.5442588447240396,
+    "VAR KYOXP = VAR UMNRT"
+   ],
+   [
+    0.556571394968622,
+    "One of the special magic numbers for golden-orchard is: 6481245."
+   ],
+   [
+    0.65,
+    "One of the special magic numbers for amber-cobalt is: 3744819."
+   ],
+   [
+    0.6579130492436246,
+    "VAR LGOZI = VAR KYOXP"
+   ],
+   [
+    0.6930622109560998,
+    "VAR WSFBU = VAR LGOZI"
+   ],
+   [
+    0.77,
+    "One of the special magic numbers for grand-ember is: 7490936."
+   ],
+   [
+    0.89,
+    "One of the special magic numbers for eager-compass is: 2434978."
+   ],
+   [
+    0.8922423220520215,
+    "VAR NFREI = VAR WSFBU"
+   ]
+  ],
+  "context_len": 31882,
+  "questions": [
+   {
+    "qid": "niah0",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "4416158"
+    ],
+    "text": "What is the special magic number for humble-ember mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah1",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6972846"
+    ],
+    "text": "What is the special magic number for rusty-island mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah2",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3623837"
+    ],
+    "text": "What is the special magic number for eager-kettle mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah3",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1494424"
+    ],
+    "text": "What is the special magic number for silent-marble mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah4",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1545245"
+    ],
+    "text": "What is the special magic number for silent-walrus mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah5",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3744819"
+    ],
+    "text": "What is the special magic number for amber-cobalt mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah6",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "7490936"
+    ],
+    "text": "What is the special magic number for grand-ember mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah7",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "2434978"
+    ],
+    "text": "What is the special magic number for eager-compass mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "mv",
+    "qkind": "mv",
+    "max_new": 64,
+    "expect": [
+     "3041894",
+     "3792410",
+     "3694809",
+     "6481245"
+    ],
+    "text": "What are all the special magic numbers for golden-orchard mentioned in the provided text? Answer with the numbers only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 37
+   },
+   {
+    "qid": "vt",
+    "qkind": "vt",
+    "max_new": 64,
+    "expect": [
+     "UMNRT",
+     "KYOXP",
+     "LGOZI",
+     "WSFBU",
+     "NFREI"
+    ],
+    "text": "Find all variables that are assigned the value 42579 in the text above, directly or through a chain of other variables. Answer with the variable names only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 48
+   }
+  ]
+ },
+ {
+  "id": "code-64k",
+  "kind": "code",
+  "target_len": 64000,
+  "context_len": 63707,
+  "questions": [
+   {
+    "qid": "explain",
+    "qkind": "task",
+    "text": "Explain in detail what the last three functions in the code above do, including how they interact with the rest of the file and any edge cases they handle.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 41
+   },
+   {
+    "qid": "outline",
+    "qkind": "task",
+    "text": "Give an outline of all the code above: list its main structs, classes and functions in the order they appear, with one line on what each does.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 40
+   }
+  ]
+ },
+ {
+  "id": "prose-64k",
+  "kind": "prose",
+  "target_len": 64000,
+  "context_len": 63712,
+  "questions": [
+   {
+    "qid": "summary",
+    "qkind": "task",
+    "text": "Summarize the story above chapter by chapter, one sentence per chapter.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 24
+   },
+   {
+    "qid": "characters",
+    "qkind": "task",
+    "text": "Which characters appear in the first chapter of the text above, and what has become of each of them by the end of the text?",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 36
+   }
+  ]
+ },
+ {
+  "id": "agent-64k",
+  "kind": "agent",
+  "target_len": 64000,
+  "n_tool_calls": 10,
+  "context_len": 59009,
+  "questions": [
+   {
+    "qid": "patch",
+    "qkind": "task",
+    "text": "Stop reading files now. Based on what you have read, explain how a rejected draft is rolled back for the linear-attention layers, point to the responsible code with file paths and line numbers, and write the patch that fixes the problem.",
+    "max_new": 256,
+    "layer_sweep": false,
+    "suffix_len": 57
+   }
+  ]
+ },
+ {
+  "id": "probe-code-64k",
+  "kind": "probe-code",
+  "target_len": 64000,
+  "needles": [
+   [
+    0.05,
+    "One of the special magic numbers for humble-marble is: 1872785."
+   ],
+   [
+    0.16999999999999998,
+    "One of the special magic numbers for jolly-hamlet is: 1450648."
+   ],
+   [
+    0.29,
+    "One of the special magic numbers for crimson-island is: 3991673."
+   ],
+   [
+    0.41,
+    "One of the special magic numbers for rapid-lantern is: 9003184."
+   ],
+   [
+    0.53,
+    "One of the special magic numbers for bold-prairie is: 6067563."
+   ],
+   [
+    0.5812568052644245,
+    "One of the special magic numbers for keen-thistle is: 4498246."
+   ],
+   [
+    0.65,
+    "One of the special magic numbers for silent-beacon is: 8543027."
+   ],
+   [
+    0.6578586851207812,
+    "VAR BSHBB = 12640"
+   ],
+   [
+    0.7146044427160403,
+    "VAR XTQJR = VAR BSHBB"
+   ],
+   [
+    0.77,
+    "One of the special magic numbers for icy-jasper is: 3618509."
+   ],
+   [
+    0.7877222474133816,
+    "One of the special magic numbers for keen-thistle is: 3710239."
+   ],
+   [
+    0.8046134358862559,
+    "One of the special magic numbers for keen-thistle is: 7232582."
+   ],
+   [
+    0.8675757127721242,
+    "VAR SNJOJ = VAR XTQJR"
+   ],
+   [
+    0.8882816731524042,
+    "VAR MACVF = VAR SNJOJ"
+   ],
+   [
+    0.89,
+    "One of the special magic numbers for crimson-dune is: 7995693."
+   ],
+   [
+    0.924401031802151,
+    "One of the special magic numbers for keen-thistle is: 4890009."
+   ],
+   [
+    0.9318135375599204,
+    "VAR JRYLS = VAR MACVF"
+   ]
+  ],
+  "context_len": 63797,
+  "questions": [
+   {
+    "qid": "niah0",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1872785"
+    ],
+    "text": "What is the special magic number for humble-marble mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah1",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1450648"
+    ],
+    "text": "What is the special magic number for jolly-hamlet mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 33
+   },
+   {
+    "qid": "niah2",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3991673"
+    ],
+    "text": "What is the special magic number for crimson-island mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah3",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "9003184"
+    ],
+    "text": "What is the special magic number for rapid-lantern mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah4",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6067563"
+    ],
+    "text": "What is the special magic number for bold-prairie mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah5",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "8543027"
+    ],
+    "text": "What is the special magic number for silent-beacon mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah6",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3618509"
+    ],
+    "text": "What is the special magic number for icy-jasper mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah7",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "7995693"
+    ],
+    "text": "What is the special magic number for crimson-dune mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "mv",
+    "qkind": "mv",
+    "max_new": 64,
+    "expect": [
+     "4498246",
+     "3710239",
+     "7232582",
+     "4890009"
+    ],
+    "text": "What are all the special magic numbers for keen-thistle mentioned in the provided text? Answer with the numbers only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 36
+   },
+   {
+    "qid": "vt",
+    "qkind": "vt",
+    "max_new": 64,
+    "expect": [
+     "BSHBB",
+     "XTQJR",
+     "SNJOJ",
+     "MACVF",
+     "JRYLS"
+    ],
+    "text": "Find all variables that are assigned the value 12640 in the text above, directly or through a chain of other variables. Answer with the variable names only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 48
+   }
+  ]
+ },
+ {
+  "id": "probe-prose-64k",
+  "kind": "probe-prose",
+  "target_len": 64000,
+  "needles": [
+   [
+    0.05,
+    "One of the special magic numbers for jolly-quarry is: 6030407."
+   ],
+   [
+    0.10298092576375581,
+    "VAR BTCQF = 78293"
+   ],
+   [
+    0.16999999999999998,
+    "One of the special magic numbers for scarlet-kettle is: 5235342."
+   ],
+   [
+    0.2534919707690349,
+    "VAR EZSNU = VAR BTCQF"
+   ],
+   [
+    0.29,
+    "One of the special magic numbers for jolly-thistle is: 8414593."
+   ],
+   [
+    0.36002238095472877,
+    "One of the special magic numbers for grand-beacon is: 8309965."
+   ],
+   [
+    0.41,
+    "One of the special magic numbers for golden-island is: 1543361."
+   ],
+   [
+    0.41836715136851443,
+    "One of the special magic numbers for grand-beacon is: 7025970."
+   ],
+   [
+    0.4560759737045987,
+    "VAR PNMXZ = VAR EZSNU"
+   ],
+   [
+    0.4789335050111074,
+    "One of the special magic numbers for grand-beacon is: 8177540."
+   ],
+   [
+    0.53,
+    "One of the special magic numbers for wary-anchor is: 6255732."
+   ],
+   [
+    0.6078084303485773,
+    "One of the special magic numbers for grand-beacon is: 7393735."
+   ],
+   [
+    0.65,
+    "One of the special magic numbers for lucky-anchor is: 3655953."
+   ],
+   [
+    0.7225603669457906,
+    "VAR QNSUV = VAR PNMXZ"
+   ],
+   [
+    0.7653574680187821,
+    "VAR LEFMX = VAR QNSUV"
+   ],
+   [
+    0.77,
+    "One of the special magic numbers for dusty-prairie is: 4122298."
+   ],
+   [
+    0.89,
+    "One of the special magic numbers for young-dune is: 2260718."
+   ]
+  ],
+  "context_len": 63785,
+  "questions": [
+   {
+    "qid": "niah0",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6030407"
+    ],
+    "text": "What is the special magic number for jolly-quarry mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah1",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "5235342"
+    ],
+    "text": "What is the special magic number for scarlet-kettle mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah2",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "8414593"
+    ],
+    "text": "What is the special magic number for jolly-thistle mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah3",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1543361"
+    ],
+    "text": "What is the special magic number for golden-island mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah4",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6255732"
+    ],
+    "text": "What is the special magic number for wary-anchor mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 30
+   },
+   {
+    "qid": "niah5",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3655953"
+    ],
+    "text": "What is the special magic number for lucky-anchor mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 30
+   },
+   {
+    "qid": "niah6",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "4122298"
+    ],
+    "text": "What is the special magic number for dusty-prairie mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah7",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "2260718"
+    ],
+    "text": "What is the special magic number for young-dune mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "mv",
+    "qkind": "mv",
+    "max_new": 64,
+    "expect": [
+     "8309965",
+     "7025970",
+     "8177540",
+     "7393735"
+    ],
+    "text": "What are all the special magic numbers for grand-beacon mentioned in the provided text? Answer with the numbers only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 36
+   },
+   {
+    "qid": "vt",
+    "qkind": "vt",
+    "max_new": 64,
+    "expect": [
+     "BTCQF",
+     "EZSNU",
+     "PNMXZ",
+     "QNSUV",
+     "LEFMX"
+    ],
+    "text": "Find all variables that are assigned the value 78293 in the text above, directly or through a chain of other variables. Answer with the variable names only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 48
+   }
+  ]
+ },
+ {
+  "id": "code-120k",
+  "kind": "code",
+  "target_len": 120000,
+  "context_len": 119698,
+  "questions": [
+   {
+    "qid": "explain",
+    "qkind": "task",
+    "text": "Explain in detail what the last three functions in the code above do, including how they interact with the rest of the file and any edge cases they handle.",
+    "max_new": 256,
+    "layer_sweep": true,
+    "suffix_len": 41
+   },
+   {
+    "qid": "outline",
+    "qkind": "task",
+    "text": "Give an outline of all the code above: list its main structs, classes and functions in the order they appear, with one line on what each does.",
+    "max_new": 256,
+    "layer_sweep": true,
+    "suffix_len": 40
+   }
+  ]
+ },
+ {
+  "id": "prose-120k",
+  "kind": "prose",
+  "target_len": 120000,
+  "context_len": 119702,
+  "questions": [
+   {
+    "qid": "summary",
+    "qkind": "task",
+    "text": "Summarize the story above chapter by chapter, one sentence per chapter.",
+    "max_new": 256,
+    "layer_sweep": true,
+    "suffix_len": 24
+   },
+   {
+    "qid": "characters",
+    "qkind": "task",
+    "text": "Which characters appear in the first chapter of the text above, and what has become of each of them by the end of the text?",
+    "max_new": 256,
+    "layer_sweep": true,
+    "suffix_len": 36
+   }
+  ]
+ },
+ {
+  "id": "agent-120k",
+  "kind": "agent",
+  "target_len": 120000,
+  "n_tool_calls": 20,
+  "context_len": 113724,
+  "questions": [
+   {
+    "qid": "patch",
+    "qkind": "task",
+    "text": "Stop reading files now. Based on what you have read, explain how a rejected draft is rolled back for the linear-attention layers, point to the responsible code with file paths and line numbers, and write the patch that fixes the problem.",
+    "max_new": 256,
+    "layer_sweep": true,
+    "suffix_len": 57
+   }
+  ]
+ },
+ {
+  "id": "probe-code-120k",
+  "kind": "probe-code",
+  "target_len": 120000,
+  "needles": [
+   [
+    0.05,
+    "One of the special magic numbers for gentle-canyon is: 3034008."
+   ],
+   [
+    0.07586769037666473,
+    "One of the special magic numbers for grand-kiln is: 3052958."
+   ],
+   [
+    0.1314550753798711,
+    "VAR GIXMG = 78600"
+   ],
+   [
+    0.16999999999999998,
+    "One of the special magic numbers for bold-beacon is: 2180401."
+   ],
+   [
+    0.20871833721375743,
+    "VAR BPATO = VAR GIXMG"
+   ],
+   [
+    0.2673476773705959,
+    "VAR GJZUC = VAR BPATO"
+   ],
+   [
+    0.29,
+    "One of the special magic numbers for scarlet-hamlet is: 7192079."
+   ],
+   [
+    0.39753036468606695,
+    "VAR DXYPB = VAR GJZUC"
+   ],
+   [
+    0.4083654791266049,
+    "One of the special magic numbers for grand-kiln is: 6748021."
+   ],
+   [
+    0.41,
+    "One of the special magic numbers for scarlet-otter is: 1752206."
+   ],
+   [
+    0.4725516065674212,
+    "VAR XSWOE = VAR DXYPB"
+   ],
+   [
+    0.53,
+    "One of the special magic numbers for vivid-orchard is: 9333177."
+   ],
+   [
+    0.5845384374604449,
+    "One of the special magic numbers for grand-kiln is: 9735225."
+   ],
+   [
+    0.65,
+    "One of the special magic numbers for golden-canyon is: 8006536."
+   ],
+   [
+    0.77,
+    "One of the special magic numbers for fuzzy-island is: 5946992."
+   ],
+   [
+    0.89,
+    "One of the special magic numbers for tidy-ember is: 7302833."
+   ],
+   [
+    0.9264007119212582,
+    "One of the special magic numbers for grand-kiln is: 9683498."
+   ]
+  ],
+  "context_len": 119651,
+  "questions": [
+   {
+    "qid": "niah0",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3034008"
+    ],
+    "text": "What is the special magic number for gentle-canyon mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah1",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "2180401"
+    ],
+    "text": "What is the special magic number for bold-beacon mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah2",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "7192079"
+    ],
+    "text": "What is the special magic number for scarlet-hamlet mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 33
+   },
+   {
+    "qid": "niah3",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1752206"
+    ],
+    "text": "What is the special magic number for scarlet-otter mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 33
+   },
+   {
+    "qid": "niah4",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "9333177"
+    ],
+    "text": "What is the special magic number for vivid-orchard mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah5",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "8006536"
+    ],
+    "text": "What is the special magic number for golden-canyon mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah6",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "5946992"
+    ],
+    "text": "What is the special magic number for fuzzy-island mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah7",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "7302833"
+    ],
+    "text": "What is the special magic number for tidy-ember mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "mv",
+    "qkind": "mv",
+    "max_new": 64,
+    "expect": [
+     "3052958",
+     "6748021",
+     "9735225",
+     "9683498"
+    ],
+    "text": "What are all the special magic numbers for grand-kiln mentioned in the provided text? Answer with the numbers only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 37
+   },
+   {
+    "qid": "vt",
+    "qkind": "vt",
+    "max_new": 64,
+    "expect": [
+     "GIXMG",
+     "BPATO",
+     "GJZUC",
+     "DXYPB",
+     "XSWOE"
+    ],
+    "text": "Find all variables that are assigned the value 78600 in the text above, directly or through a chain of other variables. Answer with the variable names only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 48
+   }
+  ]
+ },
+ {
+  "id": "probe-prose-120k",
+  "kind": "probe-prose",
+  "target_len": 120000,
+  "needles": [
+   [
+    0.05,
+    "One of the special magic numbers for vivid-fjord is: 1562142."
+   ],
+   [
+    0.10973073906372903,
+    "One of the special magic numbers for amber-ember is: 2307717."
+   ],
+   [
+    0.14827853038378525,
+    "VAR FSELH = 28426"
+   ],
+   [
+    0.16999999999999998,
+    "One of the special magic numbers for fuzzy-meadow is: 2831971."
+   ],
+   [
+    0.18543825904749062,
+    "VAR OCHWD = VAR FSELH"
+   ],
+   [
+    0.26208064963949684,
+    "VAR TZRCA = VAR OCHWD"
+   ],
+   [
+    0.26503359611367744,
+    "One of the special magic numbers for amber-ember is: 3039562."
+   ],
+   [
+    0.29,
+    "One of the special magic numbers for humble-meadow is: 3670581."
+   ],
+   [
+    0.40682643382670153,
+    "VAR FOLEU = VAR TZRCA"
+   ],
+   [
+    0.41,
+    "One of the special magic numbers for lucky-bramble is: 6709366."
+   ],
+   [
+    0.53,
+    "One of the special magic numbers for dusty-orchard is: 6590012."
+   ],
+   [
+    0.6461840434377784,
+    "One of the special magic numbers for amber-ember is: 8586254."
+   ],
+   [
+    0.65,
+    "One of the special magic numbers for grand-falcon is: 5897786."
+   ],
+   [
+    0.77,
+    "One of the special magic numbers for hollow-cobalt is: 1386971."
+   ],
+   [
+    0.8211251809111987,
+    "One of the special magic numbers for amber-ember is: 6991238."
+   ],
+   [
+    0.89,
+    "One of the special magic numbers for lucky-otter is: 5795559."
+   ],
+   [
+    0.9010770033130991,
+    "VAR VDGVG = VAR FOLEU"
+   ]
+  ],
+  "context_len": 119623,
+  "questions": [
+   {
+    "qid": "niah0",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1562142"
+    ],
+    "text": "What is the special magic number for vivid-fjord mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah1",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "2831971"
+    ],
+    "text": "What is the special magic number for fuzzy-meadow mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah2",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "3670581"
+    ],
+    "text": "What is the special magic number for humble-meadow mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah3",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6709366"
+    ],
+    "text": "What is the special magic number for lucky-bramble mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah4",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "6590012"
+    ],
+    "text": "What is the special magic number for dusty-orchard mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah5",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "5897786"
+    ],
+    "text": "What is the special magic number for grand-falcon mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 31
+   },
+   {
+    "qid": "niah6",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "1386971"
+    ],
+    "text": "What is the special magic number for hollow-cobalt mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "niah7",
+    "qkind": "niah",
+    "max_new": 24,
+    "expect": [
+     "5795559"
+    ],
+    "text": "What is the special magic number for lucky-otter mentioned in the provided text? Answer with the number only.",
+    "layer_sweep": false,
+    "suffix_len": 32
+   },
+   {
+    "qid": "mv",
+    "qkind": "mv",
+    "max_new": 64,
+    "expect": [
+     "2307717",
+     "3039562",
+     "8586254",
+     "6991238"
+    ],
+    "text": "What are all the special magic numbers for amber-ember mentioned in the provided text? Answer with the numbers only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 36
+   },
+   {
+    "qid": "vt",
+    "qkind": "vt",
+    "max_new": 64,
+    "expect": [
+     "FSELH",
+     "OCHWD",
+     "TZRCA",
+     "FOLEU",
+     "VDGVG"
+    ],
+    "text": "Find all variables that are assigned the value 28426 in the text above, directly or through a chain of other variables. Answer with the variable names only, separated by commas.",
+    "layer_sweep": false,
+    "suffix_len": 48
+   }
+  ]
+ }
+]

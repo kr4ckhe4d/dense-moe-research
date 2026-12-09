@@ -1,0 +1,93 @@
+loaded Qwen3_5ForCausalLM in 28s, 50.1 GiB
+15 prompts, 75 questions, 28 configs + 16 per-layer, attention layers [3, 7, 11, 15, 19, 23, 27, 31, 35, 39, 43, 47, 51, 55, 59, 63]
+code-120k: prefill 119698 tokens in 80.2s
+  explain: 256 tok, match 0.996, gen 32s cfg 37s | sdpa=0.0002 oracle-layer-1024=0.0038 oracle-layer-4096=0.0018 quest16-layer-2048=0.1419
+  outline: 256 tok, match 0.988, gen 17s cfg 37s | sdpa=0.0002 oracle-layer-1024=0.0102 oracle-layer-4096=0.0031 quest16-layer-2048=0.1081
+prose-120k: prefill 119702 tokens in 22.9s
+  summary: 256 tok, match 1.000, gen 17s cfg 37s | sdpa=0.0004 oracle-layer-1024=0.0408 oracle-layer-4096=0.0128 quest16-layer-2048=0.1084
+  characters: 256 tok, match 1.000, gen 16s cfg 37s | sdpa=0.0003 oracle-layer-1024=0.0139 oracle-layer-4096=0.0049 quest16-layer-2048=0.0720
+agent-120k: prefill 113724 tokens in 20.6s
+  patch: 108 tok, match 0.991, gen 11s cfg 18s | sdpa=0.0003 oracle-layer-1024=0.0083 oracle-layer-4096=0.0033 quest16-layer-2048=0.0692
+code-64k: prefill 63707 tokens in 16.9s
+  explain: 256 tok, match 0.996, gen 26s cfg 16s | sdpa=0.0003 oracle-layer-1024=0.0081 oracle-layer-4096=0.0022 quest16-layer-2048=0.1649
+  outline: 256 tok, match 0.996, gen 16s cfg 16s | sdpa=0.0003 oracle-layer-1024=0.0093 oracle-layer-4096=0.0025 quest16-layer-2048=0.2624
+prose-64k: prefill 63712 tokens in 9.1s
+  summary: 256 tok, match 0.992, gen 17s cfg 16s | sdpa=0.0004 oracle-layer-1024=0.0231 oracle-layer-4096=0.0053 quest16-layer-2048=0.0888
+  characters: 256 tok, match 0.996, gen 16s cfg 16s | sdpa=0.0003 oracle-layer-1024=0.0135 oracle-layer-4096=0.0038 quest16-layer-2048=0.0424
+agent-64k: prefill 59009 tokens in 17.8s
+  patch: 108 tok, match 1.000, gen 13s cfg 9s | sdpa=0.0003 oracle-layer-1024=0.0062 oracle-layer-4096=0.0019 quest16-layer-2048=0.0569
+code-32k: prefill 31878 tokens in 3.6s
+  explain: 256 tok, match 1.000, gen 31s cfg 10s | sdpa=0.0003 oracle-layer-1024=0.0031 oracle-layer-4096=0.0010 quest16-layer-2048=0.0656
+  outline: 256 tok, match 1.000, gen 16s cfg 10s | sdpa=0.0002 oracle-layer-1024=0.0063 oracle-layer-4096=0.0011 quest16-layer-2048=0.0724
+prose-32k: prefill 31888 tokens in 3.6s
+  summary: 256 tok, match 0.992, gen 16s cfg 10s | sdpa=0.0004 oracle-layer-1024=0.0128 oracle-layer-4096=0.0022 quest16-layer-2048=0.0601
+  characters: 256 tok, match 0.984, gen 18s cfg 10s | sdpa=0.0004 oracle-layer-1024=0.0096 oracle-layer-4096=0.0022 quest16-layer-2048=0.0261
+agent-32k: prefill 31408 tokens in 3.5s
+  patch: 136 tok, match 1.000, gen 14s cfg 7s | sdpa=0.0002 oracle-layer-1024=0.0037 oracle-layer-4096=0.0011 quest16-layer-2048=0.0600
+probe-code-120k: prefill 119651 tokens in 23.1s
+  niah0: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.5306 | correct=True
+  niah1: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.2990 | correct=True
+  niah2: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.7030 | correct=True
+  niah3: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.4995 | correct=True
+  niah4: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=2.1458 | correct=True
+  niah5: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.1890 | correct=True
+  niah6: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.6810 | correct=True
+  niah7: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.7289 | correct=True
+  mv: 34 tok, match 1.000, gen 3s cfg 6s | sdpa=0.0000 oracle-layer-1024=0.0001 oracle-layer-4096=0.0001 quest16-layer-2048=1.3565 | correct=True
+  vt: 19 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0001 oracle-layer-1024=0.0011 oracle-layer-4096=0.0004 quest16-layer-2048=1.1355 | correct=True
+probe-prose-120k: prefill 119623 tokens in 22.9s
+  niah0: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 3s cfg 6s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0001 | correct=True
+  vt: 19 tok, match 1.000, gen 1s cfg 5s | sdpa=0.0001 oracle-layer-1024=0.0019 oracle-layer-4096=0.0011 quest16-layer-2048=0.0074 | correct=True
+probe-code-64k: prefill 63797 tokens in 9.1s
+  niah0: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.1671 | correct=True
+  niah1: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.0839 | correct=True
+  niah2: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.8537 | correct=True
+  niah3: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.7212 | correct=True
+  niah4: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.9696 | correct=True
+  niah5: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.2218 | correct=True
+  niah6: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.1430 | correct=True
+  niah7: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.3248 | correct=True
+  mv: 34 tok, match 1.000, gen 2s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0003 oracle-layer-4096=0.0000 quest16-layer-2048=1.6227 | correct=True
+  vt: 18 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0003 oracle-layer-4096=0.0001 quest16-layer-2048=0.0139 | correct=True
+probe-prose-64k: prefill 63785 tokens in 9.2s
+  niah0: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 2s cfg 5s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  vt: 19 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0001 oracle-layer-4096=0.0000 quest16-layer-2048=0.0001 | correct=True
+probe-code-32k: prefill 31862 tokens in 3.6s
+  niah0: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0478 | correct=True
+  niah1: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.6772 | correct=True
+  niah2: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.5833 | correct=True
+  niah3: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.2963 | correct=True
+  niah4: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.5099 | correct=True
+  niah5: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=1.1539 | correct=True
+  niah6: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.7663 | correct=True
+  niah7: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.6726 | correct=True
+  mv: 34 tok, match 1.000, gen 3s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0003 oracle-layer-4096=0.0002 quest16-layer-2048=0.6762 | correct=True
+  vt: 19 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0001 oracle-layer-4096=0.0000 quest16-layer-2048=0.1971 | correct=True
+probe-prose-32k: prefill 31882 tokens in 3.5s
+  niah0: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 1s cfg 3s | sdpa=-0.0000 oracle-layer-1024=0.0000 oracle-layer-4096=-0.0000 quest16-layer-2048=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 2s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0001 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+  vt: 19 tok, match 1.000, gen 1s cfg 4s | sdpa=0.0000 oracle-layer-1024=0.0001 oracle-layer-4096=0.0000 quest16-layer-2048=0.0000 | correct=True
+done in 1169s, peak 77.3 GiB

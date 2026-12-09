@@ -78,6 +78,12 @@ Done (`docs/depth.md`, F10):
   chat and instructions with 12 nodes, but verify time steps up past 8 tokens on these cards, so
   the best tree is 0-5% faster than the best chain (0% on agent text and code). Not built.
 
+- **Sparse attention at long context** (`docs/sparse_attention.md`, F23): the quality ceiling, on
+  Modal, for reading only part of the KV cache in the 16 attention layers. Stop: even exact top-k
+  costs 7x the KLD of a q8_0 cache at 4,096 keys of 120K, and gets under that bar only at about a
+  quarter of the cache. Quest is 9-12x worse, and needle probes see none of it. On the patched
+  build the most it could save at 120K is 14%. Not built.
+
 **Next (2026-11-12):** use the trial presets under a real agent harness for a working session,
 then the MoE presets and 256K under the tensor split. Thinking on was not tested with
 the fork or the tensor split.

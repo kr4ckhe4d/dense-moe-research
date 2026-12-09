@@ -592,3 +592,43 @@ chain of 5 on agent text 4.14 accepted per step offline and in llama.cpp). Verif
   bound: no tree mask or per-node DeltaNet state included.
 - Prior art: TreeFlash (ggml-org/llama.cpp PR 33583, draft) verifies trees on a hybrid
   Nemotron-H target with per-node recurrent snapshots, CPU and CUDA only.
+
+## F23. Sparse attention at long context: exact top-k costs more than a q8_0 KV cache (2026-12-09)
+
+Full report: `docs/sparse_attention.md`.
+
+**Setup.** Qwen3.8-27B in BF16 on a Modal H200. The 16 full-attention layers keep B rows per
+query, 16 sinks and the 64 most recent included; the 48 DeltaNet layers are unchanged. Dense
+greedy answers are teacher-forced under each config. KLD is against fp32 full attention, the mean
+of 5 natural questions per length (code, prose, agent). 60 RULER-style probes were run as well.
+
+| Config | 32K | 64K | 120K |
+|---|---|---|---|
+| exact top-1,024, one set per layer | 0.0071 | 0.0120 | 0.0154 |
+| exact top-4,096, one set per layer | 0.0015 | 0.0031 | 0.0052 |
+| exact top-8,192, one set per layer | 0.0006 | 0.0014 | 0.0026 |
+| exact top-4,096, one set per KV head | 0.0011 | 0.0023 | 0.0037 |
+| Quest, 16-key pages, 4,096 | 0.0295 | 0.0687 | 0.0460 |
+| StreamingLLM, 8,192 | 0.7334 | 0.8117 | 0.7186 |
+| all keys, bf16 SDPA (floor) | 0.0003 | 0.0003 | 0.0003 |
+
+(Yardsticks, measured in llama.cpp: q8_0 KV cache 0.0007, UD-Q6_K weights 0.0020.)
+
+- **Exact selection gets under the q8_0-KV bar only at about a quarter of the cache.**
+  - At 120K, 4,096 keys (3.4%) cost 7x the bar. No question is under it at 8,192 keys.
+  - The budget needed for a given KLD grows almost in proportion to the context.
+- **Needle probes are blind to it.** All 60 answers are identical under exact selection at every
+  budget, 256 keys included.
+- **Granularity.** One set per KV head is worth about 1.4x the budget of one set per layer, the
+  form llama.cpp's CUDA/HIP sparse path takes. One set per query head reads 2.6-2.9x the rows.
+- **Kind of text.** Prose costs 3-4x as much as code or agent text.
+- **Quest is 9-12x worse than exact selection** at the same budget, and loses needles in code.
+  StreamingLLM fails.
+- **Per layer, at 120K with one layer at top-512:** each layer alone costs 0.0007-0.0025, and the
+  costs add (sum 0.0233, all at once 0.0252). The diffuse early layers are the least sensitive,
+  so budgeting by attention concentration is backwards here.
+- **Speed bound on the patched build** (MTP, q8_0 KV, R9700):
+  - At most +14% at 120K with a free selector, about +6% with exact scoring, which reads all of
+    K.
+  - At most +3% at 32K.
+- **Verdict: not worth building for this model.**

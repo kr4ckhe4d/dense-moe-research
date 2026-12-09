@@ -82,6 +82,9 @@ Follow-up tests are listed in [docs/roadmap.md](docs/roadmap.md).
   head is already trained multi-step ([docs/mtp_chaintune.md](docs/mtp_chaintune.md)).
 - **Drafting a tree instead of a chain is 0-5% faster on these cards**: verify time steps up past
   8 tokens and eats the extra accepted tokens ([docs/mtp_tree.md](docs/mtp_tree.md)).
+- **Sparse attention at long context costs more than it saves on this model**: even the exact top
+  4,096 keys of a 120K cache cost 7x the KLD of a q8_0 KV cache, and needle tests can't see it
+  ([docs/sparse_attention.md](docs/sparse_attention.md)).
 - **What does pay off, all lossless except the quant itself:**
   - Quantize until the model fits in VRAM.
   - Turn on speculative decoding: the model's MTP head, or a trained DFlash drafter when the model
@@ -335,12 +338,13 @@ benchmarks/gguf_mtp.sh 0 Q8_0 IQ4_XS && .venv/bin/python scripts/gguf_summary.py
 
 | Doc | Contents |
 |---|---|
-| [docs/findings.md](docs/findings.md) | All measured results (F0 to F19) |
+| [docs/findings.md](docs/findings.md) | All measured results (F0 to F23) |
 | [docs/writeup.md](docs/writeup.md) | Result summary and a runbook of every command run |
 | [docs/phase3_findings.md](docs/phase3_findings.md) | Phase 3: block granularity, TEAL/WINA/CATS predictors, MTP union, speed ceilings |
 | [docs/request_subsets.md](docs/request_subsets.md) | Per-request neuron subsets (GRIFFIN): one subset per prompt, the bound for any per-request router |
 | [docs/mtp_chaintune.md](docs/mtp_chaintune.md) | Chain-tuning Qwen3.8-27B's MTP head on Modal; draft acceptance per kind of text in llama.cpp |
 | [docs/mtp_tree.md](docs/mtp_tree.md) | Draft trees from the MTP head: exact offline acceptance per kind of text, verify cost by batch size, predicted speed |
+| [docs/sparse_attention.md](docs/sparse_attention.md) | Sparse attention at 32K-120K on Modal: exact top-k, Quest and StreamingLLM against full attention, per layer and per kind of text; needle probes; speed bound |
 | [docs/conclusions.md](docs/conclusions.md) | Closing summary: answers, what to run per GPU size, limits |
 | [docs/depth.md](docs/depth.md) | Decode speed at 2K-120K context: attention cost, q8_0 vs f16 KV, MTP at depth; attention kernel patches for small batches and q8_0 / q4_0 KV; MMVQ patch on b12164 |
 | [docs/prior_work.md](docs/prior_work.md) | Earlier papers, llama.cpp PRs and the RDNA fork that already had these methods (searched 2026-11-12) |
