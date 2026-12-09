@@ -30,6 +30,33 @@ def default_configs() -> list[Cfg]:
     return cs
 
 
+def tail_configs() -> list[Cfg]:
+    """Run 2: exact top-k with the tail estimated instead of dropped, against exact top-k alone."""
+    cs = [Cfg("oracle-group-1024", "oracle", 1024, "group"), Cfg("oracle-group-4096", "oracle", 4096, "group"),
+          Cfg("oracle-layer-4096", "oracle", 4096, "layer"),
+          Cfg("kvq8", "quant", kv="q8_0"), Cfg("kvq4", "quant", kv="q4_0")]
+    for tail, x in (("exact", "x"), ("mean", "c"), ("var", "v")):
+        cs += [Cfg(f"tail{x}16-group-{b}", "oracle", b, "group", 16, tail=tail) for b in (1024, 4096)]
+    cs += [Cfg("tailx16-group-8192", "oracle", 8192, "group", 16, tail="exact"),
+           Cfg("tailc16-group-8192", "oracle", 8192, "group", 16, tail="mean"),
+           Cfg("tailg16-group-4096", "oracle", 4096, "group", 16, tail="gauss"),
+           Cfg("q4sel-group-4096", "oracle", 4096, "group", score="q4_0"),
+           Cfg("tailq16-group-1024", "oracle", 1024, "group", 16, tail="exact", score="q4_0"),
+           Cfg("tailq16-group-4096", "oracle", 4096, "group", 16, tail="exact", score="q4_0"),
+           Cfg("mixq4-group-1024", "oracle", 1024, "group", tail="rows", score="q4_0"),
+           Cfg("mixq4-group-4096", "oracle", 4096, "group", tail="rows", score="q4_0"),
+           Cfg("tailx64-group-4096", "oracle", 4096, "group", 64, tail="exact"),
+           Cfg("tailc64-group-4096", "oracle", 4096, "group", 64, tail="mean"),
+           Cfg("tailc16-layer-4096", "oracle", 4096, "layer", 16, tail="mean")]
+    for tail, x in (("unif", "u"), ("prop", "p")):
+        cs += [Cfg(f"samp{x}-group-{b}-1024", "oracle", b, "group", tail=tail, samples=1024) for b in (1024, 4096)]
+    cs += [Cfg("pageo16-group-4096", "pages", 4096, "group", 16, tail="mean", psel="oracle"),
+           Cfg("pagec16-group-1024", "pages", 1024, "group", 16, tail="mean", psel="mean"),
+           Cfg("pagec16-group-4096", "pages", 4096, "group", 16, tail="mean", psel="mean"),
+           Cfg("pagec64-group-4096", "pages", 4096, "group", 64, tail="mean", psel="mean")]
+    return cs
+
+
 def layer_configs(attn_layers: list[int], budget: int = 512) -> list[Cfg]:
     return [Cfg(f"only{li}-oracle-layer-{budget}", "oracle", budget, "layer", only=li) for li in attn_layers]
 
@@ -88,6 +115,8 @@ def layer_summary(stats: dict) -> dict:
         if st.get("n"):
             d.update(mass=st["mass"] / st["n"], lt90=st["lt90"] / st["n"], lt50=st["lt50"] / st["n"],
                      rows=st["rows"] / st["rows_n"])
+        if st.get("tail_true"):
+            d["tail_ratio"] = st["tail_est"] / st["tail_true"]
         if st.get("prof_n"):
             d.update({k: v / st["prof_n"] for k, v in st.items() if k.startswith("top_")})
             nq = st["prof_n"] / len(st["perhead_1024"])  # queries seen, per head
@@ -96,19 +125,20 @@ def layer_summary(stats: dict) -> dict:
     return out
 
 
-def run_question(R: Runner, cache0, ctx_len: int, q: dict, configs: list[Cfg]) -> dict:
+def run_question(R: Runner, cache0, ctx_len: int, q: dict, configs: list[Cfg], profile: bool = True) -> dict:
+    """q["answer_ids"], when present (an earlier run's dense answer), is fed instead of decoding again."""
     t0 = time.time()
     cq, first = R.prefill(q["suffix_ids"], cache=clone_cache(cache0), start=ctx_len)
     start = ctx_len + len(q["suffix_ids"])
-    ans = R.greedy(clone_cache(cq), first, start, q["max_new"])
+    ans = q.get("answer_ids") or R.greedy(clone_cache(cq), first, start, q["max_new"])
     t_gen = time.time() - t0
     n = len(ans) - (1 if ans[-1] in R.eos else 0)
-    res = {"answer_ids": ans, "n_cmp": n, "t_gen": t_gen}
+    res = {"answer_ids": ans, "n_cmp": n, "t_gen": t_gen, "first_match": int(first.argmax()) == ans[0]}
     if n < 1:
         return res
     feed, targets = ans[:n], ans[1:]
     t0 = time.time()
-    STATE.profile = True
+    STATE.profile = profile
     ref, st = R.teacher(clone_cache(cq), feed, start, FULL)
     STATE.profile = False
     tgt = torch.tensor(targets, device=ref.device)
@@ -129,7 +159,7 @@ def run_question(R: Runner, cache0, ctx_len: int, q: dict, configs: list[Cfg]) -
 
 
 def run_items(R: Runner, items: list[dict], configs: list[Cfg], layer_cfgs: list[Cfg], out_path: str,
-              decode=None, log=print, on_item=None) -> None:
+              decode=None, log=print, on_item=None, profile: bool = True) -> None:
     done = set()
     try:
         for line in open(out_path):
@@ -148,7 +178,7 @@ def run_items(R: Runner, items: list[dict], configs: list[Cfg], layer_cfgs: list
         log(f"{it['id']}: prefill {len(ctx)} tokens in {t_pre:.1f}s")
         for q in todo:
             cfgs = configs + (layer_cfgs if q.get("layer_sweep") else [])
-            res = run_question(R, cache0, len(ctx), q, cfgs)
+            res = run_question(R, cache0, len(ctx), q, cfgs, profile)
             res.update(item=it["id"], kind=it["kind"], target_len=it["target_len"], ctx_len=len(ctx),
                        qid=q["qid"], qkind=q["qkind"], expect=q.get("expect"), t_prefill=t_pre)
             if decode is not None:
@@ -158,8 +188,9 @@ def run_items(R: Runner, items: list[dict], configs: list[Cfg], layer_cfgs: list
             with open(out_path, "a") as fh:
                 fh.write(json.dumps(res) + "\n")
             c = res.get("configs", {})
-            brief = " ".join(f"{k}={c[k]['kld']:.4f}" for k in ("sdpa", "oracle-layer-1024", "oracle-layer-4096",
-                                                                  "quest16-layer-2048") if k in c)
+            brief = " ".join(f"{k}={c[k]['kld']:.4f}" for k in (
+                "sdpa", "oracle-layer-1024", "oracle-layer-4096", "quest16-layer-2048", "oracle-group-4096",
+                "tailx16-group-4096", "tailc16-group-4096", "sampp-group-4096-1024", "pagec16-group-4096") if k in c)
             log(f"  {q['qid']}: {res['n_cmp']} tok, match {res.get('greedy_match', 0):.3f}, "
                 f"gen {res['t_gen']:.0f}s cfg {res.get('t_cfg', 0):.0f}s | {brief}"
                 + (f" | correct={res['correct']}" if "correct" in res else ""))

@@ -612,10 +612,13 @@ of 5 natural questions per length (code, prose, agent). 60 RULER-style probes we
 | StreamingLLM, 8,192 | 0.7334 | 0.8117 | 0.7186 |
 | all keys, bf16 SDPA (floor) | 0.0003 | 0.0003 | 0.0003 |
 
-(Yardsticks, measured in llama.cpp: q8_0 KV cache 0.0007, UD-Q6_K weights 0.0020.)
+(Yardsticks, measured in llama.cpp: q8_0 KV cache 0.0007, UD-Q6_K weights 0.0020. Measured in
+this harness, q8_0 KV costs 0.0003: F24.)
 
-- **Exact selection gets under the q8_0-KV bar only at about a quarter of the cache.**
-  - At 120K, 4,096 keys (3.4%) cost 7x the bar. No question is under it at 8,192 keys.
+- **Exact selection gets under the q8_0-KV bar only at about a quarter of the cache,** by
+  llama.cpp's figure; by the same-protocol one (F24), at no budget tested.
+  - At 120K, 4,096 keys (3.4%) cost 7x the bar (17x the same-protocol q8_0). No question is
+    under it at 8,192 keys.
   - The budget needed for a given KLD grows almost in proportion to the context.
 - **Needle probes are blind to it.** All 60 answers are identical under exact selection at every
   budget, 256 keys included.
@@ -632,3 +635,44 @@ of 5 natural questions per length (code, prose, agent). 60 RULER-style probes we
     K.
   - At most +3% at 32K.
 - **Verdict: not worth building for this model.**
+
+## F24. Estimating the dropped attention tail: 3-4x better than top-k alone, still 3x a q8_0 cache; q4_0 with the top rows exact matches q8_0 (2026-12-09)
+
+Full report: `docs/sparse_attention.md`, run 2 (sections 7-12).
+
+**Setup.** As F23, with the same 75 questions and dense answers. Exact top-B rows, one set per KV
+head, plus an estimate of the dropped rows: page sums of the dropped keys and values (pages of
+16), samples, or q4_0 copies of K and V. q8_0 and q4_0 KV caches were measured in the same
+harness.
+
+| Config, KLD against full attention | Bytes read at 120K, share of f16 | 32K | 64K | 120K |
+|---|---:|---:|---:|---:|
+| q8_0 KV, every row | 53% | 0.00031 | 0.00030 | 0.00030 |
+| q4_0 KV, every row | 28% | 0.00281 | 0.00267 | 0.00242 |
+| exact top-4,096, rest dropped | 3% + selector | 0.00113 | 0.00234 | 0.00379 |
+| + exact page weights (diagnostic) | 55% | 0.00038 | 0.00055 | 0.00088 |
+| + mean-key tail | 10% + selector | 0.00047 | 0.00091 | 0.00128 |
+| + 1,024 uniform samples | 4% + selector | 0.00029 | 0.00040 | 0.00050 |
+| q4_0-ranked top-4,096 + page tail | 21% | 0.00036 | 0.00056 | 0.00089 |
+| q4_0-ranked top-1,024 exact, rest q4_0 | 29% | 0.00031 | 0.00033 | 0.00030 |
+
+- **q8_0 KV costs 0.0003 in this harness,** the same as bf16 attention against fp32, and 2.5x
+  below the llama.cpp wikitext figure F23 used. Exact top-4,096 at 120K costs 12.6x it per KV head
+  and 17x per layer, not 7x. No exact budget tested gets under it.
+- **Page summaries cut exact top-k's KLD 2.7-3.7x** and leave 120K at 3-4x q8_0, with every 120K
+  question above it.
+  - The page-mean values are the limit: exact page weights still give 2.9x.
+  - The mean key gets a third to a half of the tail mass; a per-channel variance term fixes the
+    mass but barely the KLD.
+  - A Gaussian model of a page's scores overshoots the mass by 10^6-10^9.
+- **Sampling gets closer:** 1,024 uniform samples give 1.7x; sampling by the true weight, which
+  no real sampler has, gives 1.1x.
+- **A q4_0 copy of K selects as well as exact scores** (the same KLD within 1%). Whole 16-key
+  pages chosen by their mean keys are 4x worse than exact top-k with no tail.
+- **q4_0 for every row except the top 1,024 per KV head, read exactly, matches q8_0** at every
+  length and kind, from 55% of q8_0's bytes.
+  - It needs the full-precision cache in memory as well: 2.4x q8_0's memory.
+  - The speed it can buy is a q4_0 cache's: at most about 6% at 120K on the patched build.
+- **The probes stay blind,** and dropping the tail makes later layers' attention more diffuse.
+- **Verdict: sparse attention stays closed for this model.** The one scheme at q8_0 quality is a
+  precision trick with a small prize. Cost: about $2.20 of Modal credit.

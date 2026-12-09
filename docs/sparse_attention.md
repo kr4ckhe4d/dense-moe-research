@@ -1,14 +1,28 @@
-# Sparse attention at long context: exact top-k on Qwen3.8-27B costs more than a q8_0 KV cache (2026-12-09)
+# Sparse attention at long context on Qwen3.8-27B: exact top-k costs more than a q8_0 KV cache, even with the dropped tail estimated (2026-12-09)
 
-**Bottom line: stop. A perfect selector costs too much quality, and the most it could save is small.**
-The test kept only the most-attended cache entries in Qwen3.8-27B's 16 full-attention layers,
-choosing them exactly from the true attention scores. That still loses more quality than a q8_0
-KV cache does.
+**Bottom line: stop. A perfect selector costs too much quality, estimating what it drops does not
+close the gap, and the most it could save is small.** The test kept only the most-attended cache
+entries in Qwen3.8-27B's 16 full-attention layers, choosing them exactly from the true attention
+scores. That still loses more quality than a q8_0 KV cache does.
 
 At 120K context the test kept the exact top 4,096 keys per query (3.4% of the cache). One set per
 layer, as llama.cpp's sparse attention kernel takes them, gives KLD 0.0052 against full attention.
-That is 7x what a q8_0 KV cache costs (0.0007) and 2.6x the KLD of UD-Q6_K weights. Exact selection
-gets under the q8_0-KV bar only when it keeps about a quarter of the cache.
+A q8_0 KV cache measured the same way costs 0.0003 (run 2), so that is 17x. Against llama.cpp's
+own q8_0 figure, from wikitext (0.0007), it is 7x, and it is 2.6x the KLD of UD-Q6_K weights. No
+exact selection tested gets under the same-protocol q8_0 bar: a quarter of the cache (8,192 keys
+at 32K) still costs 1.4-2x as much.
+
+**Estimating the dropped tail (run 2) cuts the loss 3-4x, not enough.** Keep the same 4,096 keys
+per KV head and estimate the other 10% of the attention from per-page sums of the dropped keys
+and values: 120K gets 0.0009-0.0013, 3-4x q8_0, and every 120K question stays above q8_0. 1,024
+sampled rows on top get to 1.7x. By the bar set before the run (llama.cpp's 0.0007), only a tail
+estimate on 8,192 keys, or the sampled tail, gets under.
+
+**What does match q8_0 is a precision fix, not sparsity.** Read every row from a q4_0 copy of the
+cache except the top 1,024 per KV head, which are ranked by the q4_0 scores and read at full
+precision. KLD is 0.0003 at every length, the same as q8_0, from 55% of q8_0's bytes; q4_0 alone
+costs 8x. It needs the full-precision cache kept as well, and it buys what a q4_0 cache would: at
+most about 6% at 120K on the patched build.
 
 Quest, a practical selector, is 9-12x worse than exact selection at the same budget, and
 StreamingLLM fails. The needle probes see none of this: with exact selection all 60 needle
@@ -26,10 +40,11 @@ slower, and the attention kernel accounts for about 8.2 ms of that. A free selec
 about 6%.
 
 Code: `src/dense_to_moe/longctx/` (attention hook and runner), `scripts/longctx_prompts.py`,
-`scripts/modal_longctx_sparse.py`, `scripts/longctx_analyze.py`, `scripts/longctx_local.py`
-(local dry runs on Qwen3.5-9B), `tests/test_longctx_sparse.py`. Raw:
-`experiments/results/longctx_sparse/results.jsonl` (one line per question), `summary.json`,
-`prompts_manifest.json`. Logs: `experiments/logs/longctx_sparse/`.
+`scripts/modal_longctx_sparse.py`, `scripts/longctx_analyze.py`, `scripts/longctx_tail_analyze.py`
+(run 2), `scripts/longctx_local.py` (local dry runs on Qwen3.5-9B), `tests/test_longctx_sparse.py`.
+Raw: `experiments/results/longctx_sparse/results.jsonl` (run 1, one line per question),
+`results_tail.jsonl` (run 2), `summary.json`, `summary_tail.json`, `prompts_manifest.json`. Logs:
+`experiments/logs/longctx_sparse/`.
 
 Prior work:
 - **The selectors tested.** Quest ([arXiv 2406.10774](https://arxiv.org/abs/2406.10774)) scores
@@ -39,7 +54,14 @@ Prior work:
 - **Probes.** They follow RULER ([arXiv 2404.06654](https://arxiv.org/abs/2404.06654)).
 - **The tail.** MagicPIG ([arXiv 2410.16179](https://arxiv.org/abs/2410.16179)) argues that
   top-k attention is biased when attention is not sparse enough, and samples keys instead. The
-  long tail measured here is that effect.
+  long tail measured here is that effect. Run 2 tests sampling and page summaries for it.
+- **Low precision instead of dropping.** MiKV ([arXiv 2402.18096](https://arxiv.org/abs/2402.18096))
+  keeps the entries an eviction policy would drop, at low precision. Run 2's mixed scheme does that
+  per query. QuantSpec ([arXiv 2502.10424](https://arxiv.org/abs/2502.10424)) stores a 4-bit cache
+  plus a 4-bit residual, so either 4 or 8 bits can be read.
+- **Approximate keys as the selector.** ShadowKV
+  ([arXiv 2410.21465](https://arxiv.org/abs/2410.21465)) ranks chunks with a compressed copy of K
+  and reads the chosen ones exactly. Run 2's q4_0 copy of K is the plain version of that.
 - **llama.cpp.** Upstream has sparse flash attention for models trained with it.
   - A fused top-k mask for QSA layers
     ([ggml-org/llama.cpp PR 30640](https://github.com/ggml-org/llama.cpp/pull/30640)).
@@ -95,8 +117,9 @@ Prior work:
   - *bf16 SDPA* over all rows: the numerical floor of this setup against the fp32 reference.
   - *Per-layer sweep* (natural questions at 120K): one layer at exact top-512, the other 15
     full.
-- **Yardsticks.** These were measured elsewhere, in llama.cpp on wikitext. Different text and
-  setup, so they give the scale, not a same-protocol comparison.
+- **Yardsticks.** Run 2 measured q8_0 and q4_0 KV caches in this same harness (section 7): q8_0
+  costs 0.0003 and q4_0 0.0024-0.0028. The others were measured elsewhere, in llama.cpp on
+  wikitext. Different text and setup, so they give the scale, not a same-protocol comparison.
   - q8_0 KV cache 0.0007 and q4_0 KV 0.0039, against f16 KV (27B UD-Q3_K_XL, 32K context,
     local-llm-benchmarks `turboquant.md`).
   - UD-Q6_K weights 0.0020 and UD-IQ4_XS 0.018, against BF16 (local-llm-benchmarks README).
@@ -118,17 +141,19 @@ Mean KLD against full attention, natural questions, exact top-B chosen per layer
 | 4,096 (3.4%) | 0.0015 | 0.0031 | 0.0052 | 0.984 |
 | 8,192 (6.8%) | 0.0006 | 0.0014 | 0.0026 | 0.990 |
 | all keys, bf16 SDPA | 0.0003 | 0.0003 | 0.0003 | 0.996 |
+| all keys, q8_0 K and V (run 2) | 0.0003 | 0.0003 | 0.0003 | 0.998 |
 
-- **Under the q8_0-KV bar only at about a quarter of the cache.** At 32K, 8,192 keys (25%) gives
-  0.0006. At 120K, extrapolating the last doubling gives about 0.0007 at 32K keys, which is 27%
-  of the cache.
+- **Not under the q8_0-KV bar at any budget run.** Measured the same way (run 2), a q8_0 cache
+  costs 0.0003 at every length. At 32K, 8,192 keys (25%) gives 0.0006, twice that. Against
+  llama.cpp's wikitext figure (0.0007) it would pass at about a quarter of the cache: at 120K,
+  extrapolating the last doubling gives about 0.0007 at 32K keys, which is 27% of the cache.
 - **The budget has to grow with the context.** At a fixed number of keys the KLD rises 1.6-4.3x
   from 32K to 120K. At a fixed share of the cache it barely moves: 3.1-3.4% of the cache gives
   0.0071, 0.0063 and 0.0052 at 32K, 64K and 120K. Holding KLD at 0.0026 takes about 2,600 keys at
   32K (interpolated) and 8,192 at 120K. The keys that matter grow almost in proportion to the
   context. They do not settle on a fixed set.
-- **Every question agrees.** No question is under the bar at 8,192 keys at 120K; the best is
-  0.0012:
+- **Every question agrees.** No question at 120K is under even llama.cpp's q8_0 figure at 8,192
+  keys; the best is 0.0012:
 
 | Question at 120K | Answer tokens | 1,024 | 2,048 | 4,096 | 8,192 | 95th pct at 8,192 | Max at 8,192 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -236,9 +261,9 @@ At 120K, with only one layer at exact top-512 and the other 15 full:
 | 59 | 0.0014 | 0.761 | 0.0059 |
 | 63 | 0.0010 | 0.788 | 0.0048 |
 
-- **No layer is free.** Each layer alone at 512 keys costs 0.0007-0.0025. The most tolerant
-  layers (3, 7 and 19, at 0.00068-0.00070) each use about the whole q8_0-KV budget (0.00074) on
-  their own.
+- **No layer is free.** Each layer alone at 512 keys costs 0.0007-0.0025, 2-8x what a q8_0 cache
+  costs in all 16 layers at once (0.0003, run 2). Even the most tolerant layers (3, 7 and 19, at
+  0.00068-0.00070) each cost about llama.cpp's whole q8_0 figure (0.00074) on their own.
 - **The costs add.** The 16 single-layer KLDs sum to 0.0233. All 16 layers sparse at once give
   0.0252.
 - **Concentration does not predict sensitivity.** Early layers 3-15 spread their attention the
@@ -248,6 +273,148 @@ At 120K, with only one layer at exact top-512 and the other 15 full:
   −0.66.
 - **So budget by concentration is backwards here.** Top-p selection, or giving more keys where
   attention is spread, would put the keys in the layers that need them least.
+
+## Run 2: estimating the dropped tail
+
+Exact top-4,096 at 120K keeps 83% of the attention mass in layer 3, the first attention layer,
+and 90% averaged over all 16. The rest is spread over the other 116K keys, and it is what costs
+the KLD. Run 2 keeps the same top rows and estimates the rest. It uses the same 75 questions,
+the same dense answers (reused from run 1) and the same harness: 30 configs
+(`runner.tail_configs`), one 18-minute H200 run.
+
+**Estimators.** The kept rows are always exact. Except where noted, the rows below the 64 most
+recent are cut into pages of 16. A page's dropped rows are replaced by their mean value, with an
+estimated total weight. Their mean key and value come from stored page sums minus the kept rows,
+so a kernel would read only the page sums and the kept rows.
+- *Exact page weights* (diagnostic): each page's true dropped attention, with the mean value. It
+  shows what page-mean values cost when the weights are right. It needs every exact score, so it
+  reads all of K.
+- *Mean key:* weight n·exp(q·k̄) for a page's n dropped rows with mean key k̄. Since exp is
+  convex, this underestimates.
+- *Mean key and variance:* also × exp(½·Σ q_d²σ_d²), the lognormal correction with the page's
+  per-channel key variance.
+- *Exact score variance* (diagnostic): × exp(½σ²) with the true variance of the dropped scores,
+  as if the scores in a page were Gaussian.
+- *q4_0 selector:* rows ranked by scores from a copy of K rounded through llama.cpp's q4_0
+  blocks. The dropped rows' weights come from the same scores, their values from page means. No
+  oracle.
+- *q4_0 for the rest:* rows ranked by the q4_0 scores, the kept rows read exactly, and every
+  other row read from q4_0 copies of K and V. No oracle.
+- *Sampling:* 1,024 dropped rows drawn at random, uniformly or (diagnostic) in proportion to
+  their true weight, each weighted by 1 / its chance of being drawn, as in MagicPIG.
+- *Whole pages:* pages chosen by the softmax of their mean keys, or (diagnostic) by their true
+  attention, plus the mean-key tail.
+- *Yardsticks in this harness:* full attention over K and V rounded through q8_0 or q4_0 blocks
+  (32 values, an fp16 scale). Like the sparse configs, they apply to the answer tokens; the
+  prefill is exact.
+
+*Bytes read* is the share of an f16 cache that one query reads in one attention layer at 120K:
+the kept rows, page sums (a sixteenth of K or V each) and q4_0 copies (18 bytes per 32 values,
+28% of f16), as each config needs them. A *free* selector is exact top-k taken as given; its own
+cost is not counted.
+
+Mean KLD against full attention, natural questions, one set of kept rows per KV head:
+
+| Config | Selector | Bytes read at 120K | 32K | 64K | 120K | × q8_0 at 120K |
+|---|---|---:|---:|---:|---:|---:|
+| q8_0 KV, every row | none | 53.1% | 0.00031 | 0.00030 | 0.00030 | 1.0 |
+| q4_0 KV, every row | none | 28.1% | 0.00281 | 0.00267 | 0.00242 | 8.0 |
+| exact top-1,024, rest dropped | free | 0.9% | 0.00549 | 0.00947 | 0.0122 | 40.6 |
+| exact top-4,096, rest dropped | free | 3.4% | 0.00113 | 0.00234 | 0.00379 | 12.6 |
+| exact top-4,096 + exact page weights | exact scores | 54.8% | 0.00038 | 0.00055 | 0.00088 | 2.9 |
+| exact top-8,192 + exact page weights | exact scores | 56.6% | 0.00030 | 0.00038 | 0.00048 | 1.6 |
+| exact top-1,024 + mean-key tail | free | 7.1% | 0.00186 | 0.00374 | 0.00497 | 16.5 |
+| exact top-4,096 + mean-key tail | free | 9.7% | 0.00047 | 0.00091 | 0.00128 | 4.3 |
+| exact top-8,192 + mean-key tail | free | 13.1% | 0.00034 | 0.00048 | 0.00069 | 2.3 |
+| exact top-4,096 + mean key and variance | free | 12.8% | 0.00043 | 0.00061 | 0.00092 | 3.1 |
+| exact top-4,096 + exact score variance | diagnostic | | 0.0245 | 0.0743 | 0.1977 | 658 |
+| exact top-4,096 + 1,024 uniform samples | free | 4.3% | 0.00029 | 0.00040 | 0.00050 | 1.7 |
+| exact top-4,096 + 1,024 samples by true weight | diagnostic | 4.3% | 0.00028 | 0.00032 | 0.00034 | 1.1 |
+| q4_0-ranked top-4,096, rest dropped | q4_0 copy of K | 17.5% | 0.00112 | 0.00230 | 0.00380 | 12.6 |
+| q4_0-ranked top-4,096 + page tail | q4_0 copy of K | 20.6% | 0.00036 | 0.00056 | 0.00089 | 3.0 |
+| q4_0-ranked top-1,024 exact, rest q4_0 | q4_0 copy of K | 29.0% | 0.00031 | 0.00033 | 0.00030 | 1.0 |
+| q4_0-ranked top-4,096 exact, rest q4_0 | q4_0 copy of K | 31.6% | 0.00029 | 0.00031 | 0.00027 | 0.9 |
+| pages by mean key, 4,096 + mean-key tail | page mean keys | 9.7% | 0.00761 | 0.0104 | 0.0155 | 51 |
+| pages by true attention, 4,096 + mean-key tail | diagnostic | 9.7% | 0.00182 | 0.00445 | 0.00676 | 22 |
+
+The full table, with pages of 64, one set per layer and top-1 agreement, is printed by
+`scripts/longctx_tail_analyze.py`.
+
+### 7. A q8_0 cache costs 0.0003 here, the bf16 floor
+
+- **The same at every length.** Rounding K and V through q8_0 costs 0.00030-0.00031 at 32K, 64K
+  and 120K (at 120K: code 0.00021, prose 0.00040, agent 0.00028). That is what computing all-key
+  attention in bf16 instead of fp32 costs (0.0003, run 1). q4_0 costs 8-9x as much.
+- **Lower than llama.cpp's figure.** llama.cpp's q8_0 KLD on wikitext (0.0007) is 2.5x this. It
+  also covers the quantized prefill, and llama.cpp quantizes Q for the dot products. This harness
+  rounds only the cache the answer tokens read, as it applies every sparse config.
+- **So the bar is lower than run 1 assumed.** Exact top-4,096 at 120K costs 12.6x q8_0 per KV
+  head and 17x per layer, not 7x. Exact selection gets under it at no budget run (section 1).
+
+### 8. Page summaries cut the loss 3-4x, not enough
+
+- **Not under q8_0 at 4,096 keys.** Per question, the tail estimate cuts exact top-4,096's KLD
+  by a median 3.7x with exact page weights and 2.7x with mean keys. At 120K that leaves
+  0.0009-0.0013, and every 120K question stays above q8_0 (1.6-5.8x).
+- **The page-mean values are the limit.** With every page's exact dropped weight, 4,096 keys
+  give 0.00088 (2.9x q8_0) and 8,192 give 0.00048 (1.6x). What is lost is the spread of the
+  values inside a page.
+- **The weight estimate matters less.** The mean key gets 27-52% of the true tail mass, yet
+  lands within 1.5x of exact weights (0.00128 against 0.00088 at 120K). The variance correction
+  gets 74-110% of the mass and 0.00092, about what exact weights give.
+- **The scores in a page are far from Gaussian.** With the exact variance of the dropped scores,
+  the lognormal formula overshoots the tail mass by a factor of 10^6-10^9, and the KLD reaches
+  0.20 at 120K: the variance comes from rows that carry little weight. The per-channel
+  correction works because it is much smaller than the true variance.
+- **Page size and granularity.** Pages of 64 are about 1.2x worse (0.00104 and 0.00156 at
+  120K). One set per layer is 1.45x worse than one per KV head with the mean-key tail (0.00186).
+
+### 9. Sampling gets closer, not under
+
+- **1,024 uniform samples** on top of the exact 4,096 give 0.00050 at 120K (1.7x q8_0), reading
+  4.3% of the cache. 4 of the 15 questions get under q8_0, none of them at 120K.
+- **Sampling by the true weight,** which no real sampler has (MagicPIG approximates it with
+  locality-sensitive hashing), gives 0.00034 (1.1x). On top of only 1,024 exact keys it still
+  gives 0.00039, where uniform samples give 0.0019.
+
+### 10. A q4_0 copy of K selects as well as exact scores; whole pages do not
+
+- **The selector is not the problem.** Ranking rows by q4_0 scores gives the same KLD as exact
+  ranking (median ratio 0.99 per question, range 0.91-1.12); in layer 3 it keeps 99.9% of the
+  attention that exact ranking keeps. With the page tail added it gives 0.00089, against 0.00088 with exact weights. The q4_0
+  copy reads 14% of an f16 cache.
+- **Whole pages are too coarse.** 16-key pages chosen by their mean keys keep 75% of layer 3's
+  attention with the same number of rows, where the exact top rows keep 83%. With the tail
+  estimate that costs 0.0155 at 120K, 4x exact top-k with no tail at all. Even pages chosen by
+  their true attention give 0.0068.
+
+### 11. q4_0 for all but the top rows matches q8_0
+
+- **Same KLD as q8_0.** With the top 1,024 rows per KV head exact and every other row from q4_0
+  copies, the KLD is 0.00030 at 120K, the same as q8_0 (median ratio 1.00 per question, range
+  0.90-1.47; 0.96-1.09 at 120K). With the top 4,096 it is 0.00027, under q8_0 on 11 of 15
+  questions. Top-1 agreement is 99.5-99.9%.
+- **A few rows carry q4_0's error.** q4_0 alone costs 8x q8_0. Reading the top 1,024 rows
+  exactly, 0.9% of the cache at 120K, brings it down to q8_0's level: a row's quantization error
+  counts in proportion to the attention it gets.
+- **Bytes and memory.** It reads 29% of an f16 cache at 120K (q4_0 K and V plus the exact rows),
+  55% of what q8_0 reads. The exact rows have to be stored somewhere, though: next to an f16
+  cache the q4_0 copy makes 1.28x f16's memory, 2.4x q8_0's. Whether top rows at 8-bit precision
+  (a q8_0 main cache, or a 4-bit residual as in QuantSpec) keep q8_0 quality was not tested.
+- **Prior art.** This is MiKV's idea, low precision instead of dropping, applied per query, with
+  the exact rows chosen again for each token from the q4_0 scores.
+
+### 12. Dropped tails compound, and the probes still see nothing
+
+- **Errors spread attention in later layers.** At the same 1,024 rows, layer 63's top rows hold
+  79% of its attention when the rest is dropped and 85% when the rest is read at q4_0. In layer
+  3, before any sparse layer, they hold 75% either way. Dropping the tail makes the later layers'
+  attention more diffuse, so they lose more mass at the same budget.
+- **Probes.** All 60 probe answers stay identical under every config except two: the
+  exact-variance diagnostic (18 of 20 at 120K) and 64-key pages chosen by mean key (19 of 20 at
+  64K and at 120K).
+- **Run 1 reproduces.** The three exact top-k configs, run again, give the same KLD within 2% at
+  every length.
 
 ## What it could buy
 
@@ -263,28 +430,39 @@ for about 8.2 ms of the 11.6 ms.
 - **At 32K** the whole prize is under 2 ms per step (+3%).
 - **The RDNA4 sparse kernel on this machine's branch would not engage** at the budget the q8_0
   bar needs, about a quarter of the cache.
-- **Bytes against quality.**
-  - Exact top-4,096 at 120K reads all of K plus 3.4% of V, about half the cache's f16 bytes, at
-    0.0052. A q8_0 cache reads 53% of the bytes at 0.0007.
-  - Quest at 4,096 reads about 10% of the bytes (page bounds, plus 3.4% of K and V) at 0.046.
-    q4_0 KV reads 28% at 0.0039.
+- **The mixed q4_0 scheme of section 11** reads 55% of q8_0's bytes at q8_0's KLD. That is what a
+  q4_0 cache would save: at most about 4 ms per step at 120K (+6%) and about 1 ms (+1.5%) at 32K,
+  before the cost of the ranking pass and the gather. It needs a two-pass attention kernel and
+  the full-precision cache in memory.
+- **Bytes against quality** at 120K, as shares of an f16 cache's bytes, with run 2's
+  same-protocol yardsticks:
+  - A q8_0 cache reads 53% at 0.0003. q4_0 reads 28% at 0.0024.
+  - Exact top-4,096 per layer reads all of K plus 3.4% of V, about half, at 0.0052.
+  - Quest at 4,096 reads about 10% (page bounds, plus 3.4% of K and V) at 0.046.
+  - A q4_0 copy of K ranking the rows, plus the top 4,096 and a page-mean tail, reads 21% at
+    0.0009: fewer bytes than q4_0 at a third of its KLD, but 3x q8_0's.
+  - The same ranking with every other row read at q4_0 reads 29% at 0.0003.
 
-  With the caveat that the yardsticks come from another setup: on this model, quantizing the
-  cache costs less quality per byte saved than any selector measured here, the exact one
-  included.
+  On this model nothing that reads less of the cache matches q8_0, except reading all of it at
+  lower precision with the most-attended rows exact.
 
 ## What this means
 
 1. **Retrofitting sparse attention onto Qwen3.8-27B for speed is not worth it.** At any budget
-   where it could pay, even a perfect selector costs more quality than q8_0 KV. On the patched
+   where it could pay, even a perfect selector costs more quality than q8_0 KV, and estimating
+   the dropped tail from page summaries or samples (run 2) does not close the gap. On the patched
    build the most it could save at 120K is 14%.
 2. **Sparse attention works when the model is trained for it.** QSA layers keep about 2,000
    cells per query at decode. This dense-trained model, given the exact 2,048 best keys at 120K,
    loses KLD 0.009.
-3. **To test a KV-cache approximation, measure KLD on long natural tasks.** Needle and
-   multi-value probes saturate: summaries, explanations and agent turns show the loss; needles
-   do not.
-4. **For post-hoc selectors in general:**
+3. **The top rows are worth reading exactly, and the rest at low precision.** q4_0 everywhere
+   except the 1,024 rows a q4_0 copy of K ranks highest matches q8_0 at 55% of its bytes. That is
+   a precision scheme, and it saves what a q4_0 cache saves: at most 6% at 120K here.
+4. **To test a KV-cache approximation, measure KLD on long natural tasks, and measure the
+   yardsticks the same way.** Needle and multi-value probes saturate: summaries, explanations and
+   agent turns show the loss; needles do not. And in this harness q8_0 KV costs 0.0003, not the
+   0.0007 llama.cpp reports on wikitext, which more than doubled the gap run 1 reported.
+5. **For post-hoc selectors in general:**
    - Choose per KV head, not per layer. It is worth about 1.4x the budget, and llama.cpp's
      CUDA/HIP sparse path takes only the per-layer form.
    - Do not hand out budget by attention concentration: here the diffuse layers are the least
@@ -292,10 +470,11 @@ for about 8.2 ms of the 11.6 ms.
 
 ## What would change the answer
 
-- **A selector that estimates the dropped tail instead of discarding it.** Exact top-k bounds
-  only the methods that drop the tail. At 4,096 keys the dropped 12% of the attention mass is
-  what costs the KLD. Sampling (MagicPIG), or page summaries for the unselected keys, could do
-  better. Not tested.
+- **For the mixed scheme, a two-level cache.** It reads the top rows at full precision, so it
+  keeps the f16 cache as well. A q4_0 cache plus a 4-bit residual, QuantSpec's layout, needs
+  q8_0's memory: every row's 4-bit part is read, and the residual only for the top rows. Whether
+  8-bit top rows keep q8_0 quality is untested; one more run of this harness would tell. It would
+  not change the speed bound.
 - **Training the attention layers for sparsity,** as models with QSA or DSA layers are trained.
   That is a training project, not a decode setting.
 - **A build where long context costs more.** On stock llama.cpp, MTP at 120K runs at 29.1 tok/s
@@ -305,27 +484,33 @@ for about 8.2 ms of the 11.6 ms.
 ## Limits
 
 - **Sample.** One model, BF16, in transformers. 15 natural questions (3,424 answer positions), 5
-  per length, 3 kinds.
+  per length, 3 kinds. Run 2 reuses the same answers.
   - The large effects (about 2x per doubling of the budget, 9x for Quest) point the same way for
     every question.
   - Differences of 20-30%, such as per layer against per KV head, rest on 5 questions per length.
 - **Length and content are mixed.** Each length has its own prompt, built from the same sources,
   so the length trend mixes context length with content.
 - **What the bound covers.** Exact top-k chooses by the true probabilities of each query. It is a
-  bound for selectors that drop the tail, not for every sparse method.
+  bound for selectors that drop the tail, not for every sparse method. Run 2 adds estimates of
+  the tail; nothing here covers attention trained to be sparse.
+- **Run 2's diagnostics.** Exact page weights, the exact score variance, sampling by true weight
+  and pages chosen by true attention use quantities a real kernel does not have. They locate the
+  loss; they are not designs.
 - **Quest's granularity.** Quest was run with one page set per layer or per KV head. Its paper
   chooses pages per head, on models without grouped-query attention.
-- **Yardsticks.** They come from llama.cpp on wikitext, at 512 tokens (weights) and 32K (KV
-  cache), on other files. They give the scale.
+- **Yardsticks.** llama.cpp's come from wikitext, at 512 tokens (weights) and 32K (KV cache), on
+  other files; they give the scale. Run 2's q8_0 and q4_0 round K and V the way llama.cpp's
+  blocks do, but not Q, and only in the cache the answers read; a real quantized cache also
+  changes the prefill.
 - **Speed.** The speed figures are bounds derived from measured kernel timings. No sparse kernel
-  was run.
+  was run, and run 2's bytes read are a model.
 - **Per-layer sweep.** It covers one budget (512 keys) and the natural questions at 120K only.
 
 ## Cost
 
-Modal: about $2.15; the month's metered cost went from $7.76 to $9.91. That covers one
-19.5-minute H200 run (peak 77 GiB of GPU memory) and the image build. Locally, the R9700 ran the
-tests and the Qwen3.5-9B dry runs.
+Modal: about $2.15 for run 1; the month's metered cost went from $7.76 to $9.91. That covers one
+19.5-minute H200 run (peak 77 GiB of GPU memory) and the image build. Run 2 cost about $2.20 more:
+one 18-minute run, peak 80 GiB. Locally, the R9700 ran the tests and the Qwen3.5-9B dry runs.
 
 ## Reproduce
 
@@ -357,5 +542,19 @@ modal volume get longctx-sparse run1/results.jsonl experiments/results/longctx_s
 .venv/bin/python scripts/longctx_analyze.py experiments/results/longctx_sparse/results.jsonl
 ```
 
-The run takes 19.5 minutes on one H200. A 120K prefill takes 21-23 s once the kernels are
-compiled.
+Run 2 reuses run 1's answers, which are on the volume:
+
+```bash
+modal run --detach scripts/modal_longctx_sparse.py --run run2 --suite tail --answers-from run1
+```
+
+```bash
+modal volume get longctx-sparse run2/results.jsonl experiments/results/longctx_sparse/results_tail.jsonl
+```
+
+```bash
+.venv/bin/python scripts/longctx_tail_analyze.py experiments/results/longctx_sparse/results_tail.jsonl experiments/results/longctx_sparse/results.jsonl
+```
+
+Run 1 takes 19.5 minutes on one H200, run 2 18 minutes. A 120K prefill takes 21-23 s once the
+kernels are compiled.

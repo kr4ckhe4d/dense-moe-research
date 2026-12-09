@@ -1,0 +1,105 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-C5XcSUdV6zaKcdK4PbCnaI
+✓ Created objects.
+├── ✓ Uploaded /home/nipuna/code/dense-moe/scripts/modal_longctx_sparse.py
+├── ✓ Uploaded /home/nipuna/code/dense-moe/src/dense_to_moe
+└── ✓ Created Function check.
+
+loaded Qwen3_5ForCausalLM in 27s, 50.1 GiB
+15 prompts, 75 questions, 30 configs + 0 per-layer, attention layers [3, 7, 11, 15, 19, 23, 27, 31, 35, 39, 43, 47, 51, 55, 59, 63], 75 answers from run1
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+code-120k: prefill 119698 tokens in 82.7s
+  explain: 256 tok, match 0.992, gen 8s cfg 39s | oracle-layer-4096=0.0017 oracle-group-4096=0.0013 tailx16-group-4096=0.0004 tailc16-group-4096=0.0005 sampp-group-4096-1024=0.0002 pagec16-group-4096=0.0045
+  outline: 256 tok, match 0.988, gen 0s cfg 39s | oracle-layer-4096=0.0029 oracle-group-4096=0.0022 tailx16-group-4096=0.0005 tailc16-group-4096=0.0008 sampp-group-4096-1024=0.0002 pagec16-group-4096=0.0125
+prose-120k: prefill 119702 tokens in 23.9s
+  summary: 256 tok, match 0.996, gen 0s cfg 39s | oracle-layer-4096=0.0129 oracle-group-4096=0.0084 tailx16-group-4096=0.0016 tailc16-group-4096=0.0028 sampp-group-4096-1024=0.0005 pagec16-group-4096=0.0333
+  characters: 256 tok, match 1.000, gen 0s cfg 39s | oracle-layer-4096=0.0051 oracle-group-4096=0.0039 tailx16-group-4096=0.0011 tailc16-group-4096=0.0013 sampp-group-4096-1024=0.0004 pagec16-group-4096=0.0154
+agent-120k: prefill 113724 tokens in 21.5s
+  patch: 108 tok, match 0.991, gen 1s cfg 20s | oracle-layer-4096=0.0033 oracle-group-4096=0.0031 tailx16-group-4096=0.0008 tailc16-group-4096=0.0011 sampp-group-4096-1024=0.0003 pagec16-group-4096=0.0116
+code-64k: prefill 63707 tokens in 18.8s
+  explain: 256 tok, match 0.996, gen 1s cfg 23s | oracle-layer-4096=0.0022 oracle-group-4096=0.0017 tailx16-group-4096=0.0005 tailc16-group-4096=0.0006 sampp-group-4096-1024=0.0003 pagec16-group-4096=0.0069
+  outline: 256 tok, match 0.996, gen 0s cfg 23s | oracle-layer-4096=0.0024 oracle-group-4096=0.0020 tailx16-group-4096=0.0005 tailc16-group-4096=0.0007 sampp-group-4096-1024=0.0004 pagec16-group-4096=0.0071
+prose-64k: prefill 63712 tokens in 9.4s
+  summary: 256 tok, match 1.000, gen 1s cfg 23s | oracle-layer-4096=0.0047 oracle-group-4096=0.0036 tailx16-group-4096=0.0007 tailc16-group-4096=0.0014 sampp-group-4096-1024=0.0004 pagec16-group-4096=0.0194
+  characters: 256 tok, match 0.996, gen 0s cfg 23s | oracle-layer-4096=0.0041 oracle-group-4096=0.0026 tailx16-group-4096=0.0005 tailc16-group-4096=0.0010 sampp-group-4096-1024=0.0003 pagec16-group-4096=0.0094
+agent-64k: prefill 59009 tokens in 17.3s
+  patch: 108 tok, match 1.000, gen 1s cfg 12s | oracle-layer-4096=0.0017 oracle-group-4096=0.0017 tailx16-group-4096=0.0006 tailc16-group-4096=0.0008 sampp-group-4096-1024=0.0002 pagec16-group-4096=0.0093
+code-32k: prefill 31878 tokens in 3.6s
+  explain: 256 tok, match 1.000, gen 1s cfg 14s | oracle-layer-4096=0.0009 oracle-group-4096=0.0008 tailx16-group-4096=0.0003 tailc16-group-4096=0.0004 sampp-group-4096-1024=0.0003 pagec16-group-4096=0.0030
+  outline: 256 tok, match 0.992, gen 0s cfg 14s | oracle-layer-4096=0.0011 oracle-group-4096=0.0008 tailx16-group-4096=0.0003 tailc16-group-4096=0.0004 sampp-group-4096-1024=0.0002 pagec16-group-4096=0.0068
+prose-32k: prefill 31888 tokens in 3.7s
+  summary: 256 tok, match 0.992, gen 1s cfg 14s | oracle-layer-4096=0.0022 oracle-group-4096=0.0017 tailx16-group-4096=0.0006 tailc16-group-4096=0.0006 sampp-group-4096-1024=0.0004 pagec16-group-4096=0.0159
+  characters: 256 tok, match 0.992, gen 0s cfg 14s | oracle-layer-4096=0.0021 oracle-group-4096=0.0016 tailx16-group-4096=0.0004 tailc16-group-4096=0.0006 sampp-group-4096-1024=0.0003 pagec16-group-4096=0.0093
+agent-32k: prefill 31408 tokens in 3.7s
+  patch: 136 tok, match 1.000, gen 1s cfg 10s | oracle-layer-4096=0.0010 oracle-group-4096=0.0008 tailx16-group-4096=0.0003 tailc16-group-4096=0.0004 sampp-group-4096-1024=0.0002 pagec16-group-4096=0.0031
+probe-code-120k: prefill 119651 tokens in 23.6s
+  niah0: 7 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 0s cfg 11s | oracle-layer-4096=0.0002 oracle-group-4096=0.0002 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0001 | correct=True
+  vt: 19 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0006 oracle-group-4096=0.0004 tailx16-group-4096=0.0001 tailc16-group-4096=0.0001 sampp-group-4096-1024=0.0001 pagec16-group-4096=0.0056 | correct=True
+probe-prose-120k: prefill 119623 tokens in 23.8s
+  niah0: 7 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=-0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 0s cfg 8s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 0s cfg 9s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 0s cfg 11s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  vt: 19 tok, match 1.000, gen 0s cfg 10s | oracle-layer-4096=0.0007 oracle-group-4096=0.0008 tailx16-group-4096=0.0003 tailc16-group-4096=0.0003 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0047 | correct=True
+probe-code-64k: prefill 63797 tokens in 9.3s
+  niah0: 7 tok, match 1.000, gen 1s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=-0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 0s cfg 7s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0001 | correct=True
+  vt: 18 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0002 oracle-group-4096=0.0001 tailx16-group-4096=0.0001 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0002 | correct=True
+probe-prose-64k: prefill 63785 tokens in 9.3s
+  niah0: 7 tok, match 1.000, gen 1s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 0s cfg 6s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 0s cfg 7s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  vt: 19 tok, match 1.000, gen 0s cfg 7s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0002 | correct=True
+probe-code-32k: prefill 31862 tokens in 3.7s
+  niah0: 7 tok, match 1.000, gen 1s cfg 5s | oracle-layer-4096=-0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=-0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=-0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0001 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  vt: 19 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+probe-prose-32k: prefill 31882 tokens in 3.7s
+  niah0: 7 tok, match 1.000, gen 1s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah1: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=-0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah2: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah3: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah4: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=-0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah5: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=-0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah6: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=-0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  niah7: 7 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=-0.0000 oracle-group-4096=-0.0000 tailx16-group-4096=-0.0000 tailc16-group-4096=-0.0000 sampp-group-4096-1024=-0.0000 pagec16-group-4096=0.0000 | correct=True
+  mv: 34 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0000 | correct=True
+  vt: 19 tok, match 1.000, gen 0s cfg 5s | oracle-layer-4096=0.0000 oracle-group-4096=0.0000 tailx16-group-4096=0.0000 tailc16-group-4096=0.0000 sampp-group-4096-1024=0.0000 pagec16-group-4096=0.0001 | correct=True
+done in 1078s, peak 80.2 GiB
+{'seconds': 1079.4640715122223, 'peak_gib': 80.17571115493774}
+✓ App completed. View run at 
+https://modal.com/apps/WORKSPACE/main/ap-C5XcSUdV6zaKcdK4PbCnaI
